@@ -4,6 +4,8 @@ import { type Metadata } from "next";
 import { Geist } from "next/font/google";
 
 import { ThemeProvider } from "~/components/ThemeProvider";
+import { SiteFooter } from "~/components/site/site-footer";
+import { SiteHeader } from "~/components/site/site-header";
 import { TRPCReactProvider } from "~/trpc/react";
 
 export const metadata: Metadata = {
@@ -11,15 +13,15 @@ export const metadata: Metadata = {
     process.env.NEXT_PUBLIC_APP_URL ?? "http://localhost:3000",
   ),
   title: {
-    default: "ton-quartier-se-la-raconte",
-    template: "%s | ton-quartier-se-la-raconte",
+    default: "Ton quartier se la raconte",
+    template: "%s | Ton quartier se la raconte",
   },
   description:
     "Balades à pied commentées pour découvrir l'histoire de votre quartier : parcours courts, lieux, anecdotes et sources citées. D'abord à Lyon 3e et 7e.",
   openGraph: {
     type: "website",
     locale: "fr_FR",
-    siteName: "ton-quartier-se-la-raconte",
+    siteName: "Ton quartier se la raconte",
     images: [
       {
         url: "/og-image.png",
@@ -64,7 +66,9 @@ export default function RootLayout({
                 }),
               }}
             />
+            <SiteHeader />
             {children}
+            <SiteFooter />
           </TRPCReactProvider>
         </ThemeProvider>
       </body>

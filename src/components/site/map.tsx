@@ -2,10 +2,12 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import {
+  Layer,
   Map,
   Marker,
   NavigationControl,
   Popup,
+  Source,
   type MapRef,
 } from "react-map-gl/maplibre";
 // Worker MapLibre (v6) : voir maplibre-worker.ts, que toute carte doit importer.
@@ -37,6 +39,8 @@ export interface MapMarkerData {
   lng: number;
   label: string;
   description?: string;
+  /** Numéro affiché dans le repère (ordre du lieu dans la balade). Sans numéro : repère simple. */
+  order?: number;
 }
 
 interface MapViewProps {
@@ -62,6 +66,10 @@ interface MapViewProps {
   height?: number | string;
   /** Extra className for the outer wrapper. */
   className?: string;
+  /** Tracé de la balade, positions [lng, lat] dans l'ordre de marche. Inclus dans le cadrage. */
+  route?: [number, number][];
+  /** Couleur du tracé et des repères. Défaut : accent rose (mode clair). */
+  accentColor?: string;
 }
 
 /**
@@ -105,7 +113,14 @@ export function MapView({
   scrollZoom = false,
   height = 420,
   className,
+  route,
+  accentColor = "#be185d",
 }: MapViewProps) {
+  // Le cadrage englobe les lieux ET le tracé.
+  const framePoints = [
+    ...markers,
+    ...(route ?? []).map(([lng, lat]) => ({ lat, lng })),
+  ];
   const mapRef = useRef<MapRef | null>(null);
   const containerRef = useRef<HTMLDivElement | null>(null);
   const [selected, setSelected] = useState<MapMarkerData | null>(null);
@@ -141,21 +156,22 @@ export function MapView({
 
   // ─── Re-fit bounds when the marker set changes (e.g. filters) ────────
   useEffect(() => {
-    if (!fitToMarkers || markers.length < 2 || !mapRef.current) return;
-    const bounds = computeBounds(markers);
+    if (!fitToMarkers || framePoints.length < 2 || !mapRef.current) return;
+    const bounds = computeBounds(framePoints);
     if (!bounds) return;
     mapRef.current.fitBounds(bounds, {
       padding: fitPadding,
       duration: 600,
       maxZoom: maxFitZoom,
     });
-  }, [markers, fitToMarkers, fitPadding, maxFitZoom]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- framePoints dérive de markers + route
+  }, [markers, route, fitToMarkers, fitPadding, maxFitZoom]);
 
   // ─── On first map load: resize + fit ─────────────────────────────────
   const handleLoad = useCallback(() => {
     mapRef.current?.resize();
-    if (fitToMarkers && markers.length >= 2) {
-      const bounds = computeBounds(markers);
+    if (fitToMarkers && framePoints.length >= 2) {
+      const bounds = computeBounds(framePoints);
       if (bounds) {
         mapRef.current?.fitBounds(bounds, {
           padding: fitPadding,
@@ -164,7 +180,8 @@ export function MapView({
         });
       }
     }
-  }, [fitToMarkers, fitPadding, maxFitZoom, markers]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- framePoints dérive de markers + route
+  }, [fitToMarkers, fitPadding, maxFitZoom, markers, route]);
 
   return (
     <div
@@ -191,6 +208,31 @@ export function MapView({
       >
         <NavigationControl position="top-right" />
 
+        {route && route.length >= 2 && (
+          <Source
+            id="walk-route"
+            type="geojson"
+            data={{
+              type: "Feature",
+              properties: {},
+              geometry: { type: "LineString", coordinates: route },
+            }}
+          >
+            <Layer
+              id="walk-route-casing"
+              type="line"
+              layout={{ "line-join": "round", "line-cap": "round" }}
+              paint={{ "line-color": "#ffffff", "line-width": 8 }}
+            />
+            <Layer
+              id="walk-route-line"
+              type="line"
+              layout={{ "line-join": "round", "line-cap": "round" }}
+              paint={{ "line-color": accentColor, "line-width": 5 }}
+            />
+          </Source>
+        )}
+
         {markers.map((m) => (
           <Marker
             key={m.id}
@@ -204,13 +246,33 @@ export function MapView({
               setSelected(m);
             }}
           >
-            <span
-              role="img"
-              aria-label={m.label}
-              style={{ fontSize: 28, cursor: "pointer", lineHeight: 1 }}
-            >
-              📍
-            </span>
+            {m.order !== undefined ? (
+              <button
+                type="button"
+                aria-label={`Lieu ${m.order} : ${m.label}`}
+                style={{
+                  width: 32,
+                  height: 32,
+                  borderRadius: "50%",
+                  border: "2px solid #ffffff",
+                  background: accentColor,
+                  color: "#ffffff",
+                  fontWeight: 700,
+                  fontSize: 15,
+                  cursor: "pointer",
+                }}
+              >
+                {m.order}
+              </button>
+            ) : (
+              <span
+                role="img"
+                aria-label={m.label}
+                style={{ fontSize: 28, cursor: "pointer", lineHeight: 1 }}
+              >
+                📍
+              </span>
+            )}
           </Marker>
         ))}
 
