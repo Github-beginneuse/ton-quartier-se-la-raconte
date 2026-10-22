@@ -1,0 +1,33 @@
+[
+  {
+    "key": "vercel",
+    "name": "Vercel Inc.",
+    "address": "440 N Barranca Ave #4133, Covina, CA 91723, USA",
+    "country": "US",
+    "purpose": "Hébergement du site et exécution des fonctions serveur (région Frankfurt - fra1)",
+    "dataTypes": [
+      "Adresses IP",
+      "Logs serveur",
+      "Cookies de session"
+    ],
+    "retention": "30 jours pour les logs",
+    "legalBasis": "Intérêt légitime (art. 6.1.f RGPD)",
+    "isEUResident": false,
+    "transferMechanism": "Clauses contractuelles types (CCT). Fonctions exécutées en UE (Frankfurt) mais entité juridique américaine",
+    "privacyUrl": "https://vercel.com/legal/privacy-policy",
+    "dpaUrl": "https://vercel.com/legal/dpa",
+    "i18n": {
+      "en": {
+        "purpose": "Hosting and serverless function execution (Frankfurt region - fra1)",
+        "dataTypes": [
+          "IP addresses",
+          "Server logs",
+          "Session cookies"
+        ],
+        "retention": "30 days for logs",
+        "legalBasis": "Legitimate interest (Art. 6.1.f GDPR)",
+        "transferMechanism": "Standard Contractual Clauses (SCC). Functions run in the EU (Frankfurt) but legal entity is US-based"
+      }
+    }
+  }
+]

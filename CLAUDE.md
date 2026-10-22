@@ -1,0 +1,79 @@
+# ton-quartier-se-la-raconte
+
+Balades à pied commentées pour découvrir l'histoire de votre quartier : parcours courts, lieux, anecdotes et sources citées. D'abord à Lyon 3e et 7e.
+
+## Stack
+- **Framework**: Next.js 15 (App Router) - T3 Stack
+- **Langage**: TypeScript
+- **Styling**: Tailwind CSS v4 + shadcn/ui (composants dans `src/components/ui/`)
+- **Fonts**: Geist Sans (via `next/font/google` dans `src/app/layout.tsx`)
+- **API**: tRPC v11
+- **ORM**: Drizzle
+- **Déploiement**: Vercel
+
+## Project structure
+```
+src/
+├── app/             ← App Router (pages, layouts)
+├── server/
+│   ├── api/         ← tRPC routers (root.ts + routers/*.ts)
+│   └── db/          ← Drizzle schema + connection
+├── components/ui/   ← shadcn/ui + LinkButton
+├── styles/          ← globals.css (Tailwind + CSS vars + Geist wiring)
+└── trpc/            ← tRPC client setup
+```
+
+## Key Commands
+- `pnpm dev` - dev server (port 3000). **Ne pas lancer `pnpm db:studio`** - outil de debug avancé, pas nécessaire en usage normal.
+- `pnpm lint` - ESLint
+- `pnpm tsc --noEmit` - type-check sans émettre
+
+## Conventions
+
+<!-- hypervibe:project-rules -->
+### Règles Hypervibe (projet)
+
+Bloc tenu par le plugin Hypervibe : ces règles valent pour ce projet (Next.js, Neon, déploiement). Une règle que vous éditez devient la vôtre et n'est plus touchée.
+
+<!-- rule:security-before-prod sha:db608335b91d -->
+- Sécurité : avant un déploiement en production, lancer `/security` (secrets, routes, en-têtes, RGPD et audit des dépendances). L'audit seul : `pnpm audit --prod` sur un projet pnpm, `npm audit --omit=dev` sur un projet npm ; corriger les vulnérabilités critiques et hautes avec `pnpm update <pkg>@<version-sûre>`.
+<!-- rule:cursor-pointer-hover sha:32554b4a72d7 -->
+- UX : tous les liens et éléments cliquables doivent avoir `cursor-pointer` au hover.
+<!-- rule:image-placeholders-picsum sha:690bab603ce9 -->
+- Placeholders d'images : jamais de chemin local inventé (`/images/hero.jpg` sans le fichier = 404). Défaut = Lorem Picsum avec seed : `https://picsum.photos/seed/<keyword>/<w>/<h>` (URL déterministe, même image entre rebuilds). Toujours wrapper dans `<Image>` de `next/image` avec un `alt` descriptif.
+<!-- rule:responsive-mobile-first sha:99f435a449b9 -->
+- Responsive : tous les composants et pages doivent être responsive, mobile-first. Toujours vérifier que le layout fonctionne sur mobile (< 640px) et desktop.
+<!-- rule:typescript-no-any sha:8cbb9575f155 -->
+- TypeScript : ne jamais utiliser `any`. Typer correctement toutes les fonctions, variables et props.
+<!-- rule:no-em-dash-in-ui sha:4cc36a9b3b1b -->
+- Typographie : ne jamais utiliser le tiret cadratin (le long tiret, dit « em dash ») dans les textes affichés à l'utilisateur. Utiliser un tiret normal (-) ou reformuler la phrase.
+<!-- rule:jsx-apostrophe sha:ad702eaed218 -->
+- JSX / apostrophes : dans le texte libre JSX (`<p>l'IA</p>`), ne jamais utiliser l'apostrophe ASCII `'` - elle casse `next build` via la règle ESLint `react/no-unescaped-entities` (erreur bloquante), et `pnpm tsc --noEmit` ne la détecte pas. Toujours l'apostrophe typographique `’` (U+2019), un vrai caractère UTF-8 accepté par la règle ET conforme à l'interdiction des entités HTML (donc jamais `&rsquo;` / `&apos;` non plus). Vérifier tout edit `.tsx` avec `pnpm lint` en plus de `pnpm tsc --noEmit`.
+<!-- rule:urls-slugs-kebab-case sha:5551ba4a062d -->
+- URLs/slugs (SEO) : toutes les routes en kebab-case ASCII (`/mon-article`, jamais `/monArticle` ni `/mon_article` ni `/MonArticle`). Courtes (3-5 mots max) et descriptives avec le mot-clé principal. Pas d'IDs numériques dans l'URL (`/blog/mon-titre` plutôt que `/blog/123`). Pour les routes dynamiques Next.js, préférer `[slug]` à `[id]`. Éviter les mots vides.
+<!-- rule:db-egress-reads sha:2fc1acadc502 -->
+- Lectures en base : l'egress (trafic sortant) est le quota qui saute en premier sur le plan gratuit Neon : 5 Go par mois et par projet, après quoi la base du projet est suspendue jusqu'au mois suivant. Il ne dépend pas de la taille de la base mais du nombre de lectures multiplié par ce que chacune renvoie : une base de 40 Mo lue 100 fois envoie 4 Go, donc même une base minuscule peut crever son quota. Dans tout code qui lit en base : (1) ne sélectionner que les colonnes réellement affichées (jamais de `.select()` nu, jamais de `findMany()` sans `columns`) et toujours borner une liste par un `limit` - une colonne large non affichée (texte long, JSON, logs) reste hors de la requête ; (2) préférer un événement ou un rafraîchissement déclenché par l'utilisateur au polling, et si le polling est inévitable, l'arrêter dès qu'il n'y a plus rien en cours (`refetchInterval` en fonction qui renvoie `false`) et ne jamais descendre sous 30 s au repos ; (3) sur une page ou une route adossée à la base, `revalidate` >= 600 et jamais de `force-dynamic` - la base se suspend après 5 min sans requête, tout ce qui la sollicite plus souvent la garde éveillée 24/7 et brûle les 100 h de calcul mensuelles ; la fraîcheur immédiate se fait par `revalidatePath()`/`revalidateTag()` dans la mutation qui publie, pas en raccourcissant l'intervalle ; (4) ne jamais stocker ni servir de binaire (images, PDF, gros JSON) depuis la base, ça va sur le stockage objet. Avant de proposer une fonctionnalité temps réel (collaboration, live update, présence), le signaler explicitement avec un ordre de grandeur du volume sortant.
+<!-- rule:neon-rest-vault sha:63e544e59714 -->
+- Neon : provisioning + gestion via l'API REST `https://console.neon.tech/api/v2/...` avec la clé `NEON.api_key` rangée dans le coffre-fort (Bitwarden). Exécution de SQL via le helper `scripts/neon/run-sql.mjs` du plugin (SQL-over-HTTP, pas besoin de psql) : `node run-sql.mjs "SELECT ..."` lit `DATABASE_URL` du `.env` du projet ; ne jamais passer la chaîne de connexion en argument, elle resterait dans la liste des processus et l'historique du shell. Le SQL destructeur (DROP, TRUNCATE, DELETE/UPDATE sans WHERE) est refusé sans le drapeau `--destructif`.
+<!-- /hypervibe:project-rules -->
+- **Design** : toujours lire `src/styles/globals.css` avant de créer un composant - les CSS variables de palette, fonts et espacements y sont définies. Ne jamais utiliser de couleurs Tailwind par défaut. Police par défaut : Geist Sans.
+- **UI** : toujours utiliser les composants shadcn/ui de `~/components/ui/` avant de créer des composants custom. Installer de nouveaux composants avec `npx shadcn@latest add <name>` (toujours `npx`, jamais `pnpm dlx` - ce dernier échoue avec ERR_PNPM_NO_IMPORTER_MANIFEST_FOUND).
+- **Boutons-liens** : utiliser `<LinkButton href="..." variant="...">` depuis `~/components/ui/link-button`. JAMAIS `<Button asChild><Link>...</Link></Button>` - shadcn v4 n'expose pas `asChild` et ça casse le build.
+- **Police Geist** : Geist (via `next/font/google`) est wirée dans `<html className={geist.variable}>` (`src/app/layout.tsx`) + rule `--font-sans` dans `globals.css`. Ne JAMAIS retirer ces éléments en modifiant `layout.tsx` ou `globals.css` - sans ça, l'app tombe sur Times New Roman. Pour changer la police, remplacer Geist explicitement par une autre Google Font via `next/font` en préservant la structure (import → instance → variable sur html → rule CSS).
+- **Images** : toujours utiliser le composant `<Image>` de `next/image` au lieu de `<img>`. Toujours inclure un attribut `alt` descriptif.
+- **Feedback** : utiliser les composants `toast` / `sonner` de shadcn/ui pour les messages de succès, erreur, et information. Ne jamais utiliser `alert()` ou `window.confirm()`.
+- **Formulaires** : toute route tRPC publique qui accepte des données utilisateur (formulaire de contact, inscription, etc.) doit utiliser `rateLimitedProcedure` au lieu de `publicProcedure`.
+- **API** : toute communication client-serveur passe par tRPC (routeurs dans `src/server/api/routers/`, enregistrés dans `root.ts`). Ne jamais créer de route API Next.js (`src/app/api/`) sauf pour les webhooks de services externes (Stripe, OAuth callbacks).
+- **Server vs client tRPC** : server components → `import { api } from "~/trpc/server"` puis `await api.router.procedure()`. Client components → `import { api } from "~/trpc/react"` puis hooks `api.router.procedure.useQuery()`.
+
+## Deploy
+`git push` déclenche le déploiement automatique sur Vercel. Ne jamais utiliser `vercel --prod` directement.
+
+## Pousser des variables d'environnement
+Pour tout ajout/modification d'env var (local `.env` + Vercel), invoquer la skill interne `_push-env-vars`. Elle gère le `.env` local ET Vercel (production / preview / development) en une seule opération, de façon idempotente, et évite le piège `echo` (qui ajoute un `\n` invisible).
+Ne JAMAIS invoquer `vercel env add` directement.
+Vérifier en fin de chaîne : `vercel env pull .env.check --environment=production --yes` puis inspecter, puis `rm .env.check`.
+
+## Variables d'environnement
+- `DATABASE_URL` - placeholder pour l'instant. Remplacé par la vraie URL Neon quand `/add-db` est invoqué.
+- `NEXT_PUBLIC_APP_URL` - URL publique du site (https://ton-quartier-se-la-raconte.vercel.app en prod/preview, http://localhost:3000 en dev).

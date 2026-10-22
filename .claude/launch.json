@@ -1,0 +1,16 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "ton-quartier-se-la-raconte",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": [
+        "/c",
+        "pnpm dev"
+      ],
+      "cwd": ".",
+      "port": 3000,
+      "autoPort": true
+    }
+  ]
+}
