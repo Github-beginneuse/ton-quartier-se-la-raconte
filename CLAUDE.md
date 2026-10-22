@@ -10,6 +10,9 @@ Balades à pied commentées pour découvrir l'histoire de votre quartier : parco
 - **API**: tRPC v11
 - **ORM**: Drizzle
 - **Déploiement**: Vercel
+- **Dark mode**: next-themes (clair / sombre / système, défaut système) + Tailwind v4 `@custom-variant dark`
+- **Cartes** : MapLibre GL JS + OpenFreeMap (fonds de carte). Composant : `src/components/site/map.tsx` (client) enveloppé par `map-loader.tsx` (SSR-safe).
+- **Database**: Neon PostgreSQL (Frankfurt, projet `billowing-mode-49690046`)
 
 ## Project structure
 ```
@@ -27,6 +30,7 @@ src/
 - `pnpm dev` - dev server (port 3000). **Ne pas lancer `pnpm db:studio`** - outil de debug avancé, pas nécessaire en usage normal.
 - `pnpm lint` - ESLint
 - `pnpm tsc --noEmit` - type-check sans émettre
+- `pnpm db:push` - Push schema to Neon
 
 ## Conventions
 
@@ -56,6 +60,9 @@ Bloc tenu par le plugin Hypervibe : ces règles valent pour ce projet (Next.js, 
 <!-- rule:neon-rest-vault sha:63e544e59714 -->
 - Neon : provisioning + gestion via l'API REST `https://console.neon.tech/api/v2/...` avec la clé `NEON.api_key` rangée dans le coffre-fort (Bitwarden). Exécution de SQL via le helper `scripts/neon/run-sql.mjs` du plugin (SQL-over-HTTP, pas besoin de psql) : `node run-sql.mjs "SELECT ..."` lit `DATABASE_URL` du `.env` du projet ; ne jamais passer la chaîne de connexion en argument, elle resterait dans la liste des processus et l'historique du shell. Le SQL destructeur (DROP, TRUNCATE, DELETE/UPDATE sans WHERE) est refusé sans le drapeau `--destructif`.
 <!-- /hypervibe:project-rules -->
+- **Couleurs** : utiliser les tokens sémantiques (`bg-background`, `text-foreground`, `border-border`, `bg-card`...) plutôt que des couleurs en dur. Le bloc `.dark` de `globals.css` les surcharge en mode sombre. Tester tout nouveau composant en clair ET en sombre.
+- **`suppressHydrationWarning`** sur `<html>` est voulu (requis par next-themes). Ne pas le retirer.
+- **Data** : Optimistic UI - l'interface se met à jour tout de suite, la base se synchronise en arrière-plan. Ne jamais bloquer l'interface en attendant la réponse du serveur.
 - **Design** : toujours lire `src/styles/globals.css` avant de créer un composant - les CSS variables de palette, fonts et espacements y sont définies. Ne jamais utiliser de couleurs Tailwind par défaut. Police par défaut : Geist Sans.
 - **UI** : toujours utiliser les composants shadcn/ui de `~/components/ui/` avant de créer des composants custom. Installer de nouveaux composants avec `npx shadcn@latest add <name>` (toujours `npx`, jamais `pnpm dlx` - ce dernier échoue avec ERR_PNPM_NO_IMPORTER_MANIFEST_FOUND).
 - **Boutons-liens** : utiliser `<LinkButton href="..." variant="...">` depuis `~/components/ui/link-button`. JAMAIS `<Button asChild><Link>...</Link></Button>` - shadcn v4 n'expose pas `asChild` et ça casse le build.
@@ -75,5 +82,24 @@ Ne JAMAIS invoquer `vercel env add` directement.
 Vérifier en fin de chaîne : `vercel env pull .env.check --environment=production --yes` puis inspecter, puis `rm .env.check`.
 
 ## Variables d'environnement
-- `DATABASE_URL` - placeholder pour l'instant. Remplacé par la vraie URL Neon quand `/add-db` est invoqué.
+- `DATABASE_URL` - Neon PostgreSQL connection string (secret, jamais affiché).
 - `NEXT_PUBLIC_APP_URL` - URL publique du site (https://ton-quartier-se-la-raconte.vercel.app en prod/preview, http://localhost:3000 en dev).
+
+## Backups
+Sauvegardes automatiques de la base Neon via l'horloge partagée Cloudflare (`hypervibe-jobs`).
+- **Calendrier** : le 1er et le 15 du mois à 3 h UTC (~toutes les 2 semaines), cadence partagée par tous les projets sauvegardés
+- **Rétention** : 2 copies récentes + jusqu'à 3 copies d'archive (une tous les ~3 mois, gardées 9 mois max)
+- **Branches Neon** : 5 max par projet
+- **Registre des tâches** : `~/.hypervibe-jobs/jobs.js` (versionné ; tâche `neon-backups`)
+- **Journaux** : `cd ~/.hypervibe-jobs && npx wrangler tail`
+
+## Cartes - MapLibre + OpenFreeMap
+La carte est rendue par <MapLoader /> (import dynamique, ssr: false) : le composant touche `window`, il ne peut pas être rendu côté serveur.
+
+**Fonds de carte** : OpenFreeMap (gratuit, sans clé, sans cookie, serveurs UE, financé par dons, pas de SLA). Le navigateur du visiteur charge les tuiles chez OpenFreeMap, qui reçoit donc son adresse IP (déclaré dans la politique de confidentialité). En cas de panne, changer la constante `TILE_STYLE_URL` en haut de `src/components/site/map.tsx` (solutions de repli documentées en commentaire).
+
+**Tracé des balades** : chaque balade porte son propre tracé, dessiné une fois à la création (liste de positions stockée en base), affiché en couche GeoJSON ligne. Pas de calcul d'itinéraire à la volée, pas de position du visiteur.
+
+**SEO + accessibilité** : toute page avec une carte a un `<noscript>` listant les lieux + lien `google.com/maps/search/?api=1&query=lat,lng`.
+
+**Worker MapLibre (v6)** : `public/maplibre/` est recopié depuis node_modules par `scripts/copy-maplibre-worker.mjs` (hooks predev, prebuild, prepreview) et ignoré par git. Toute nouvelle carte commence par `import "~/components/site/maplibre-worker";`. Ne jamais redescendre maplibre-gl sous 6.4.1 (faille XSS) ni react-map-gl sous 8.1.2.

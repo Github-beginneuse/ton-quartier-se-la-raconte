@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "project": "ton-quartier-se-la-raconte",
+  "about": "Cloud resources this project owns, recorded when they are created. Read by /save-project and /delete-project. Identifiers only - never secrets.",
+  "updatedAt": "2026-10-22T14:40:43.650Z",
+  "resources": [
+    {
+      "kind": "cf-worker",
+      "name": "hypervibe-jobs",
+      "shared": true,
+      "note": "shared Hypervibe clock - never deleted with this project",
+      "addedBy": "add-backup-db",
+      "addedAt": "2026-10-22"
+    },
+    {
+      "kind": "db-backup",
+      "name": "ton-quartier-se-la-raconte",
+      "worker": "hypervibe-jobs",
+      "addedBy": "add-backup-db",
+      "addedAt": "2026-10-22"
+    },
+    {
+      "kind": "github-repo",
+      "name": "Github-beginneuse/ton-quartier-se-la-raconte",
+      "addedBy": "bootstrap",
+      "addedAt": "2026-10-22"
+    },
+    {
+      "kind": "neon-project",
+      "id": "billowing-mode-49690046",
+      "name": "ton-quartier-se-la-raconte",
+      "host": "ep-small-flower-batqx256.c-8.eu-central-1.aws.neon.tech",
+      "region": "aws-eu-central-1",
+      "addedBy": "add-db",
+      "addedAt": "2026-10-22"
+    },
+    {
+      "kind": "vercel-project",
+      "id": "prj_bBZJ36mJQf8xdGwSjx8dBAMWfq3f",
+      "name": "ton-quartier-se-la-raconte",
+      "orgId": "team_BLhwxDYD6qcWQGaU2gRgxpIa",
+      "addedBy": "bootstrap",
+      "addedAt": "2026-10-22"
+    }
+  ]
+}

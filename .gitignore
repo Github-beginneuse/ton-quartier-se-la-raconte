@@ -44,3 +44,8 @@ yarn-error.log*
 
 # idea files
 .idea
+.vercel
+.env*
+
+# MapLibre worker, recopié depuis node_modules par scripts/copy-maplibre-worker.mjs
+/public/maplibre/

@@ -29,5 +29,60 @@
         "transferMechanism": "Standard Contractual Clauses (SCC). Functions run in the EU (Frankfurt) but legal entity is US-based"
       }
     }
+  },
+  {
+    "key": "neon",
+    "name": "Databricks, Inc. (Neon)",
+    "address": "160 Spear Street, 13th Floor, San Francisco, CA 94105, USA",
+    "country": "US",
+    "purpose": "Hébergement de la base de données PostgreSQL",
+    "dataTypes": [
+      "Toutes les données applicatives stockées en base"
+    ],
+    "retention": "Durée de vie du compte (suppression sur demande)",
+    "legalBasis": "Exécution du contrat (art. 6.1.b RGPD)",
+    "isEUResident": false,
+    "transferMechanism": "Clauses contractuelles types (CCT). Région de la base configurable (eu-central-1 disponible)",
+    "privacyUrl": "https://neon.tech/privacy-policy",
+    "dpaUrl": "https://neon.tech/dpa",
+    "i18n": {
+      "en": {
+        "purpose": "PostgreSQL database hosting",
+        "dataTypes": [
+          "All application data stored in the database"
+        ],
+        "retention": "Account lifetime (deletion on request)",
+        "legalBasis": "Contract performance (Art. 6.1.b GDPR)",
+        "transferMechanism": "Standard Contractual Clauses (SCC). Database region configurable (eu-central-1 available)"
+      }
+    }
+  },
+  {
+    "key": "openfreemap",
+    "name": "OpenFreeMap",
+    "address": "Projet open source, serveurs dédiés en Hongrie (UE)",
+    "country": "HU",
+    "purpose": "Affichage des cartes : les tuiles vectorielles sont chargées directement par le navigateur du visiteur",
+    "dataTypes": [
+      "Adresse IP du visiteur",
+      "Zone géographique consultée sur la carte"
+    ],
+    "retention": "Aucune conservation annoncée au-delà des journaux techniques du serveur",
+    "legalBasis": "Intérêt légitime (art. 6.1.f RGPD)",
+    "isEUResident": true,
+    "transferMechanism": "Aucun transfert hors UE. Projet open source sans contrat de sous-traitance formel : aucune donnée ne lui est transmise volontairement, seule l'adresse IP du visiteur lui parvient, comme pour toute ressource chargée depuis un autre domaine",
+    "privacyUrl": "https://openfreemap.org/",
+    "i18n": {
+      "en": {
+        "purpose": "Map rendering: vector tiles are loaded directly by the visitor's browser",
+        "dataTypes": [
+          "Visitor IP address",
+          "Map area being viewed"
+        ],
+        "retention": "No retention announced beyond the server's technical logs",
+        "legalBasis": "Legitimate interest (Art. 6.1.f GDPR)",
+        "transferMechanism": "No transfer outside the EU. Open source project with no formal data processing agreement: no data is sent to it deliberately, only the visitor's IP reaches it, as with any resource loaded from another domain"
+      }
+    }
   }
 ]
