@@ -2,6 +2,8 @@
 
 Balades à pied commentées pour découvrir l'histoire de votre quartier : parcours courts, lieux, anecdotes et sources citées. D'abord à Lyon 3e et 7e.
 
+**Spec**: `cahier-des-charges.md` - read this file for the full project context.
+
 ## Stack
 - **Framework**: Next.js 15 (App Router) - T3 Stack
 - **Langage**: TypeScript
@@ -62,6 +64,8 @@ Bloc tenu par le plugin Hypervibe : ces règles valent pour ce projet (Next.js, 
 <!-- /hypervibe:project-rules -->
 - **Couleurs** : utiliser les tokens sémantiques (`bg-background`, `text-foreground`, `border-border`, `bg-card`...) plutôt que des couleurs en dur. Le bloc `.dark` de `globals.css` les surcharge en mode sombre. Tester tout nouveau composant en clair ET en sombre.
 - **`suppressHydrationWarning`** sur `<html>` est voulu (requis par next-themes). Ne pas le retirer.
+- Communication: the user of this app is NON-TECHNICAL. In all your summaries (what was done, what remains, problems encountered, manual steps), explain in clear and understandable language, **with the corresponding technical term in parentheses when possible** - the user learns the vocabulary along the way. Keep the bare jargon only in the code and the code comments.
+- **Contenu des balades** : uniquement des faits sourcés (table `source`), rédigés en brouillon (`status = draft`) et publiés seulement sur demande de l’éditrice. Script de saisie : `scripts/seed-walk-*.mjs`.
 - **Data** : Optimistic UI - l'interface se met à jour tout de suite, la base se synchronise en arrière-plan. Ne jamais bloquer l'interface en attendant la réponse du serveur.
 - **Design** : toujours lire `src/styles/globals.css` avant de créer un composant - les CSS variables de palette, fonts et espacements y sont définies. Ne jamais utiliser de couleurs Tailwind par défaut. Police par défaut : Geist Sans.
 - **UI** : toujours utiliser les composants shadcn/ui de `~/components/ui/` avant de créer des composants custom. Installer de nouveaux composants avec `npx shadcn@latest add <name>` (toujours `npx`, jamais `pnpm dlx` - ce dernier échoue avec ERR_PNPM_NO_IMPORTER_MANIFEST_FOUND).

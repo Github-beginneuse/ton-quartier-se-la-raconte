@@ -1,12 +1,12 @@
 import { SUBPROCESSORS } from "~/lib/subprocessors";
 
 export const metadata = {
-  title: "Politique de confidentialité | ton-quartier-se-la-raconte",
+  title: "Politique de confidentialité",
   description: "Politique de confidentialité et traitement des données personnelles.",
 };
 
 const LAST_UPDATED = "2026-10-22";
-const CONTACT_EMAIL = "contact@example.com";
+const CONTACT_EMAIL = "ballandj@lavache.com";
 
 export default function PrivacyPolicyPage() {
   return (
@@ -20,17 +20,13 @@ export default function PrivacyPolicyPage() {
         <Section title="1. Responsable du traitement">
           <p>
             Le responsable du traitement des données collectées via ce site est{" "}
-            <strong>{"ton-quartier-se-la-raconte"}</strong>.
+            <strong>{"l’éditrice du site, Joséphine B."}</strong>.
           </p>
           <p>
             Pour toute question relative à vos données personnelles :{" "}
             <a href={`mailto:${CONTACT_EMAIL}`} className="underline underline-offset-2">
               {CONTACT_EMAIL}
             </a>.
-          </p>
-          <p className="text-sm text-muted-foreground">
-            Pensez à remplacer cette adresse par votre adresse de contact réelle avant la mise en
-            production.
           </p>
         </Section>
 

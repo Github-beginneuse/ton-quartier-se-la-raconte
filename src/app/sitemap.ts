@@ -13,6 +13,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Add every public page here as it's created. Exclude noindex pages (e.g. admin, preferences).
   const pages = [
     { path: "", changeFrequency: "weekly" as const, priority: 1.0 },
+    { path: "/mentions-legales", changeFrequency: "yearly" as const, priority: 0.2 },
+    { path: "/politique-de-confidentialite", changeFrequency: "yearly" as const, priority: 0.2 },
   ];
 
   // Balades publiées uniquement : un brouillon n'est jamais référencé.

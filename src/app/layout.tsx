@@ -22,23 +22,11 @@ export const metadata: Metadata = {
     type: "website",
     locale: "fr_FR",
     siteName: "Ton quartier se la raconte",
-    images: [
-      {
-        url: "/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "ton-quartier-se-la-raconte",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
   },
   robots: {
     index: true,
     follow: true,
   },
-  icons: [{ rel: "icon", url: "/favicon.ico" }],
 };
 
 const geist = Geist({
