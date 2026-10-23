@@ -52,6 +52,7 @@ for (const url of ENDPOINTS) {
       method: "POST",
       headers: { ...UA, "Content-Type": "application/x-www-form-urlencoded" },
       body: "data=" + encodeURIComponent(query),
+      signal: AbortSignal.timeout(70000),
     });
     if (res.ok) break;
     console.error(`${url} a répondu ${res.status}, serveur suivant...`);
