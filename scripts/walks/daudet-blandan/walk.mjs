@@ -17,7 +17,9 @@ export const walk = {
     "Restez sur les trottoirs et traversez aux passages piétons, notamment sur la Grande Rue de la Guillotière et la rue Garibaldi. Dans le parc, partagez les allées avec les vélos et les enfants.",
   thingsToSpot: [
     "Les plaques de rues : beaucoup portent, sous le nom, une ligne qui dit qui était la personne",
-    "L’école Jean-Pierre-Veyet, Grande Rue de la Guillotière",
+    "L’ancienne usine au toit en dents de scie (enseignes DRD et SLSS), au 120 Grande Rue de la Guillotière",
+    "L’école Jean-Pierre-Veyet, au numéro 128",
+    "Le collège Saint-Louis de la Guillotière, rue du Béguin",
     "L’école Julie-Victoire-Daubié, près de l’entrée du parc",
     "Le long bâtiment de l’ancienne caserne, dans le parc",
     "La plaque du 99e régiment d’infanterie, au retour, près du parc",
@@ -35,15 +37,29 @@ Vous passez par la rue Rachais. Ce nom-là, je n’ai pas trouvé de source fiab
 
 C’est l’occasion de regarder le quartier. Vous êtes à la Guillotière, un ancien faubourg né au bout du pont sur le Rhône, sur la route de Chambéry et de l’Italie. Il est resté une commune indépendante jusqu’au 24 mars 1852, date à laquelle il est rattaché à Lyon. Le nom même de « Guillotière » reste un mystère : on a parlé de deux aubergistes, Guillot et Thiers, ou des clochettes des mulets, sans preuve.
 
+Au bout de la rue Rachais, avant de tourner, regardez le grand bâtiment d’angle, au numéro 120 de la Grande Rue de la Guillotière. Il occupe tout le pâté de maisons entre la Grande Rue, la rue Rachais et la rue Clair-Tisseur. Les enseignes qu’on y voit, DRD et SLSS, sont celles d’entreprises de transport et de sécurité qui s’y sont installées plus tard. Mais le bâtiment raconte autre chose : c’est une ancienne usine.
+
+En 1920, les établissements Descours et Cabaud y construisent une nouvelle usine. C’est une maison lyonnaise de commerce des métaux, héritière d’une entreprise fondée en 1782, la maison César Dufournel et fils. L’architecte est L. Famin, qui dirige aussi les travaux de construction de l’entreprise. Le bâtiment est en ciment. Si vous pouvez apercevoir le toit, remarquez sa forme en dents de scie : on appelle cela des « sheds ». Chaque dent porte un pan vitré, tourné de façon à faire entrer la lumière du jour dans l’atelier sans le soleil direct. C’est la signature des usines de cette époque. L’usine a été étudiée par l’Inventaire du patrimoine en 2001, qui la décrivait alors en bon état.
+
+Et la rue Clair-Tisseur, qui borde l’usine ? Elle porte le nom d’un Lyonnais, né en 1827 et mort en 1895. Clair Tisseur était architecte, mais aussi écrivain et poète. Sous le pseudonyme de Nizier du Puitspelu, il a publié en 1894 « Le Littré de la Grand’Côte », un dictionnaire du parler lyonnais.
+
 ## Grande Rue de la Guillotière
 
 Vous voici sur la Grande Rue de la Guillotière. Vous allez la suivre sur près de 460 mètres, environ six minutes. Ici, le nom ne désigne pas une personne, mais un lieu et une fonction : c’est la grande rue du faubourg, l’axe autour duquel il s’est construit. Pendant des siècles, le pont de la Guillotière a été le seul passage sur le Rhône, et cette entrée dans Lyon par l’est était l’affaire des aubergistes et des cabaretiers qui accueillaient les voyageurs.
 
-Sur votre chemin, cherchez l’école Jean-Pierre-Veyet, au numéro 128. Le groupe scolaire est ancien : ses plans, signés par l’architecte Bellemain, datent de 1884. Qui était Jean-Pierre Veyet ? Les sources ouvertes en disent très peu, et je ne vous raconterai pas ce que je n’ai pas pu vérifier. C’est un bon exemple d’une question que pose chaque plaque de rue ou d’école : on donne un nom pour honorer quelqu’un, puis, avec le temps, on oublie qui c’était. Si vous connaissez son histoire, elle a sa place ici.
+Juste à côté de l’usine, au numéro 128, voici l’école Jean-Pierre-Veyet. Le groupe scolaire est ancien : ses plans, signés par l’architecte Bellemain, datent de 1884.
+
+Jean-Pierre Veyet n’était ni un homme politique ni un écrivain : c’était un instituteur. Il naît le 27 octobre 1853 à Bizonnes, en Isère, près de La Tour-du-Pin. Fils de Pierre Veyet et de Madeleine Contamin, il entre à 20 ans à l’École normale d’instituteurs de Villefranche-sur-Saône. En 1876, il obtient son brevet et devient instituteur adjoint à Lyon, à Montplaisir, puis à l’école de la rue Mazenod. Le 1er novembre 1879, à 26 ans, il prend la direction de l’école de la Grande Rue de la Guillotière, celle que vous avez devant vous. Il la dirige pendant des décennies, pour les enfants de ce quartier populaire.
+
+Son travail est reconnu à plusieurs reprises : médailles, palmes académiques, puis, par décret du 6 décembre 1910, la Légion d’honneur. Selon les Archives municipales de Lyon, il est le seul instituteur lyonnais à avoir reçu cette décoration.
+
+Il meurt le 7 août 1918, chez lui, chemin Saint-Gervais, à Lyon. Quelques mois plus tard, le maire, Édouard Herriot, propose de donner son nom à l’école. Le conseil municipal l’accepte le 4 novembre 1918. Pour justifier ce choix, Herriot dit de lui qu’il représente « l’époque héroïque de l’école républicaine ».
+
+Voilà comment un nom arrive sur une façade : quelqu’un propose, une assemblée vote. Et voilà aussi comment il se perd : un siècle plus tard, presque plus personne ne sait qui était l’homme dont l’école porte le nom.
 
 Profitez de cette longue ligne droite pour lever les yeux vers les plaques de rues que vous croisez. Beaucoup portent, sous le nom, une petite ligne d’explication : une date, un métier, une raison. À Lyon, la rue Pauline-Kergomard, toute proche de votre trajet, porte ainsi la mention « pionnière de l’école maternelle en France ».
 
-Pauline Kergomard, justement. Elle naît à Bordeaux le 24 avril 1838. À cette époque, les tout-petits des familles populaires sont accueillis dans des « salles d’asile », pensées surtout pour les garder. En 1881, les écoles maternelles sont créées, et Jules Ferry la nomme inspectrice générale. Elle joue un rôle décisif dans leur mise en place, et elle occupe ce poste jusqu’en 1917. Elle meurt en 1925.
+Pauline Kergomard, justement. Elle naît à Bordeaux le 24 avril 1838. À cette époque, les tout-petits sont accueillis dans des « salles d’asile ». En 1879, elle est chargée de les inspecter. En 1881, un décret en fait des établissements d’éducation : les écoles maternelles sont créées, et Jules Ferry la nomme inspectrice générale. Elle joue un rôle décisif dans leur mise en place, et elle occupe ce poste jusqu’en 1917. Elle meurt en 1925.
 
 ## Rue Victorien-Sardou
 
@@ -95,7 +111,7 @@ Arrêtez-vous un instant devant l’église Notre-Dame-Saint-Louis. Elle est con
 
 L’église remplace une chapelle devenue trop petite pour un quartier très peuplé, celle des Franciscains, dédiée à saint Louis. La paroisse de la Guillotière, elle, remonte au XVIIe siècle : une chapelle dédiée à Notre-Dame de Grâce y est construite en 1619. D’où le double nom de l’église, et celui de la place.
 
-Dans le quartier, vous croisez plusieurs écoles catholiques privées, comme le collège Saint-Louis de la Guillotière ou l’école Notre-Dame-Saint-Joseph. On entend parfois dire d’une école qu’elle est « jésuite ». Qu’est-ce que cela veut dire ? Les jésuites sont les membres de la Compagnie de Jésus, un ordre religieux catholique fondé par Ignace de Loyola et approuvé par le pape en 1540. Le surnom « jésuite », qui apparaît vers 1545, n’a jamais été officiel. Très vite, l’enseignement devient leur activité principale : à la fin du XVIe siècle, ils tiennent des collèges dans toute l’Europe. Leur histoire est mouvementée : chassés de France en 1764, supprimés par le pape en 1773, ils sont rétablis en 1814. Une école jésuite est donc une école fondée ou tenue par cet ordre. Pour les écoles de ce trajet, je n’ai pas trouvé de source qui dise qui les a fondées : je ne leur attribue donc pas cette étiquette.
+Tout près, au 10 rue du Béguin, se trouve le collège Saint-Louis de la Guillotière. C’est un collège privé catholique, et il a une particularité : il fait partie du Centre scolaire Saint-Marc, placé sous la tutelle de la Compagnie de Jésus. Autrement dit, c’est un établissement jésuite. Qu’est-ce que cela veut dire ? Les jésuites sont les membres de la Compagnie de Jésus, un ordre religieux catholique fondé par Ignace de Loyola et approuvé par le pape en 1540. Le surnom « jésuite », qui apparaît vers 1545, n’a jamais été officiel. Très vite, l’enseignement devient leur activité principale : à la fin du XVIe siècle, ils tiennent des collèges dans toute l’Europe. Leur histoire est mouvementée : chassés de France en 1764, supprimés par le pape en 1773, ils sont rétablis en 1814. Aujourd’hui, être une école jésuite, c’est être placée sous la responsabilité de cet ordre, qu’on appelle la « tutelle », et partager une pédagogie inspirée de la spiritualité de saint Ignace. Le Centre Saint-Marc, dont fait partie le collège Saint-Louis, appartient à un réseau français de 15 établissements, qui comptent plus de 20 000 élèves. Dans le monde, plus de 900 établissements scolaires se rattachent à ce réseau. L’école Notre-Dame-Saint-Joseph, que vous croiserez rue de Créqui, est elle aussi catholique, mais je n’ai pas trouvé de source qui la rattache aux jésuites.
 
 ## Rue de Créqui
 
@@ -110,7 +126,7 @@ Les noms de rues ne sont pas neutres. Ils disent qui une ville a voulu honorer, 
 
 export const places = [
   { name: "Rue Alphonse-Daudet (départ et arrivée)", lat: 45.7517221, lng: 4.848997, position: 1 },
-  { name: "École Jean-Pierre-Veyet, Grande Rue de la Guillotière", lat: 45.749939, lng: 4.851265, position: 2 },
+  { name: "Ancienne usine Descours et Cabaud (DRD / SLSS) et école Jean-Pierre-Veyet, Grande Rue de la Guillotière", lat: 45.749939, lng: 4.851265, position: 2 },
   { name: "École Julie-Victoire-Daubié", lat: 45.747224, lng: 4.854836, position: 3 },
   { name: "Parc Blandan", lat: 45.7451691, lng: 4.8545946, position: 4 },
   { name: "Plaque du 99e régiment d’infanterie (retour)", lat: 45.745875, lng: 4.85146, position: 5 },
@@ -133,6 +149,10 @@ export const sources = [
   { claim: "La Guillotière : faubourg de tête de pont, route de Chambéry et de l’Italie, aubergistes et cabaretiers, seul pont sur le Rhône, rattachement à Lyon le 24 mars 1852, hypothèses sur le nom.", ...WP("La Guillotière", "La_Guilloti%C3%A8re") },
   { claim: "Groupe scolaire Jean-Pierre-Veyet : plans de l’architecte Bellemain datés de 1884.", reference: "Inventaire général du patrimoine culturel, Région Auvergne-Rhône-Alpes", url: "https://patrimoine.auvergnerhonealpes.fr/illustration/pdf/ad57f4cd-8a52-4d5c-add4-bf329ecb306b/ivr8420166901624nuca.pdf", license: null },
   { claim: "École maternelle Jean-Pierre-Veyet, 128 Grande Rue de la Guillotière.", reference: "Ville de Lyon, fiche « École maternelle Jean-Pierre Veyet »", url: "https://www.lyon.fr/node/29193", license: null },
+  { claim: "Usine Descours et Cabaud, 120 Grande Rue de la Guillotière : construite en 1920, architecte L. Famin, maison fondée en 1782 (César Dufournel et fils), commerce des métaux, ciment, toit en sheds vitrés, angle de la rue Rachais et de la rue Clair-Tisseur, occupée par DRD-SLTL-SLSS, étude de 2001.", reference: "Ministère de la Culture, base Mérimée, notice IA69000082 (Inventaire de Lyon)", url: "https://pop.culture.gouv.fr/notice/merimee/IA69000082", license: "Licence Ouverte Etalab 2.0" },
+  { claim: "Clair Tisseur : naissance à Lyon en 1827, mort en 1895, architecte et écrivain, pseudonyme Nizier du Puitspelu, « Le Littré de la Grand’Côte » (1894).", ...WP("Clair Tisseur", "Clair_Tisseur") },
+  { claim: "Jean-Pierre Veyet : naissance à Bizonnes le 27 octobre 1853, École normale de Villefranche, adjoint en 1876, directeur de l’école de la Grande Rue de la Guillotière le 1er novembre 1879, Légion d’honneur par décret du 6 décembre 1910, mort le 7 août 1918, proposition d’Herriot et vote du conseil municipal le 4 novembre 1918, citation d’Herriot.", reference: "Michel Guironnet, « Jean-Pierre Veyet », Histoire & Généalogie (2006), d’après les Archives du Rhône, les Archives municipales de Lyon et la base Léonore", url: "https://www.histoire-genealogie.com/Jean-Pierre-Veyet", license: null },
+  { claim: "Jean-Pierre Veyet, seul instituteur lyonnais décoré de la Légion d’honneur ; école renommée par délibération du 4 novembre 1918.", reference: "Archives municipales de Lyon, « De la IIIe République aux années 1950 : l’école primaire » (kit pédagogique)", url: "https://www.archives-lyon.fr/sites/aml/files/2021-01/enseignants_publication_ecoles_publiques.pdf", license: null },
   { claim: "Pauline Kergomard : naissance à Bordeaux, salles d’asile, création des écoles maternelles en 1881, inspectrice générale jusqu’en 1917, plaque lyonnaise « pionnière de l’école maternelle en France ».", ...WP("Pauline Kergomard", "Pauline_Kergomard") },
   { claim: "Victorien Sardou : naissance, mort, Académie française (1877), « La Tosca » (1887) et l’opéra de Puccini (1900), « Madame Sans-Gêne ».", ...WP("Victorien Sardou", "Victorien_Sardou") },
   { claim: "Julie-Victoire Daubié : première bachelière de France à Lyon le 17 août 1861, prix de l’Académie de Lyon en 1859, « La Femme pauvre au XIXe siècle », première licenciée ès lettres en 1871, bâtiment de Lyon 1 en 2008.", ...WP("Julie-Victoire Daubié", "Julie-Victoire_Daubi%C3%A9") },
@@ -145,6 +165,8 @@ export const sources = [
   { claim: "Arrestation de Jean Moulin chez le docteur Dugoujon à Caluire le 21 juin 1943, puis Montluc.", ...WP("Jean Moulin", "Jean_Moulin") },
   { claim: "Cimetière des hôpitaux (1696-1866) sous le 360 rue Garibaldi, entre le château de la Motte et l’ancienne maladrerie de la Madeleine, bordé par la rue de la Madeleine et la rue du Repos.", reference: "Bibliothèque municipale de Lyon, Guichet du savoir, question n° 137703", url: "https://www.guichetdusavoir.org/question/voir/137703", license: null },
   { claim: "Église Notre-Dame-Saint-Louis : construite de 1842 à 1847 par Christophe Crépet, néoclassique, façade, statues des évangélistes, clocher, chapelle des Franciscains, paroisse du XVIIe siècle, chapelle de 1619.", ...WP("Église Notre-Dame Saint-Louis de Lyon", "%C3%89glise_Notre-Dame_Saint-Louis_de_Lyon") },
+  { claim: "Centre scolaire Saint-Marc sous tutelle de la Compagnie de Jésus, collège Saint-Louis parmi ses établissements, réseau de 15 établissements et plus de 20 000 élèves en France, plus de 900 dans le monde, pédagogie inspirée de saint Ignace.", reference: "Centre scolaire Saint-Marc, « Le réseau jésuite »", url: "https://www.centresaintmarc.org/reseau-jesuite", license: null },
+  { claim: "Collège privé Saint-Louis de la Guillotière, 10 rue du Béguin, rattaché au Centre scolaire Saint-Marc.", reference: "Fiche « Centre scolaire privé Saint-Marc, collège privé Saint-Louis de la Guillotière »", url: "https://www.enseignement-prive.info/fiche/centre-scolaire-prive-saint-marc-college-prive-saint-louis-de-la-guillotiere-lyon-07/ET069-98", license: null },
   { claim: "Compagnie de Jésus : fondation par Ignace de Loyola, approbation en 1540, surnom vers 1545, vocation enseignante, expulsion de France en 1764, suppression en 1773, rétablissement en 1814.", ...WP("Compagnie de Jésus", "Compagnie_de_J%C3%A9sus") },
   { claim: "Rue de Créqui : rue de la Concorde (1848), rue des Martyrs pour la partie sud (1872-1874), nom actuel en 1878 en hommage à la famille de Créquy et à Charles Ier de Créquy, prolongement approuvé par le conseil municipal en 1890.", ...WP("Rue de Créqui", "Rue_de_Cr%C3%A9qui") },
 ];
