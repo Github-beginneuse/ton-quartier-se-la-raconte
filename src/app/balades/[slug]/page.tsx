@@ -31,18 +31,27 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
-/** Un texte stocké en paragraphes séparés par une ligne vide. */
+/**
+ * Un texte stocké en paragraphes séparés par une ligne vide.
+ * Un paragraphe qui commence par "## " est un intertitre : la rue où l'on arrive.
+ */
 function Paragraphs({ text }: { text: string }) {
   return (
     <>
       {text
         .split(/\n\s*\n/)
         .filter((p) => p.trim() !== "")
-        .map((p, i) => (
-          <p key={i} className="mt-4 leading-relaxed first:mt-0">
-            {p.trim()}
-          </p>
-        ))}
+        .map((p, i) =>
+          p.trim().startsWith("## ") ? (
+            <h3 key={i} className="mt-8 text-lg font-semibold text-primary first:mt-0">
+              {p.trim().slice(3)}
+            </h3>
+          ) : (
+            <p key={i} className="mt-4 leading-relaxed first:mt-0">
+              {p.trim()}
+            </p>
+          ),
+        )}
     </>
   );
 }
