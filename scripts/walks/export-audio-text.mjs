@@ -29,6 +29,43 @@ const ROMAN = { I: 1, V: 5, X: 10, L: 50 };
 const romanToInt = (r) =>
   [...r].reduce((acc, c, i, a) => acc + (ROMAN[c] < (ROMAN[a[i + 1]] ?? 0) ? -ROMAN[c] : ROMAN[c]), 0);
 
+// Nombres en toutes lettres (orthographe rectifiée de 1990 : traits d'union partout).
+// Une voix de synthèse lit mal les chiffres ("140" lu "trente"), les lettres jamais.
+const UNITS = ["zéro", "un", "deux", "trois", "quatre", "cinq", "six", "sept", "huit", "neuf", "dix",
+  "onze", "douze", "treize", "quatorze", "quinze", "seize"];
+const TENS = ["", "dix", "vingt", "trente", "quarante", "cinquante", "soixante"];
+function under100(n) {
+  if (n <= 16) return UNITS[n];
+  if (n < 20) return `dix-${UNITS[n - 10]}`;
+  if (n < 70) {
+    const t = Math.floor(n / 10);
+    const u = n % 10;
+    return u === 0 ? TENS[t] : u === 1 ? `${TENS[t]}-et-un` : `${TENS[t]}-${UNITS[u]}`;
+  }
+  if (n < 80) return n === 71 ? "soixante-et-onze" : `soixante-${under100(n - 60)}`;
+  return n === 80 ? "quatre-vingts" : `quatre-vingt-${under100(n - 80)}`;
+}
+function under1000(n) {
+  const h = Math.floor(n / 100);
+  const r = n % 100;
+  const hundreds = h === 0 ? "" : h === 1 ? "cent" : `${UNITS[h]}-cent${r === 0 ? "s" : ""}`;
+  if (!hundreds) return under100(r);
+  return r === 0 ? hundreds : `${hundreds}-${under100(r)}`;
+}
+function numberToWords(n) {
+  if (n < 1000) return under1000(n);
+  if (n < 1_000_000) {
+    const k = Math.floor(n / 1000);
+    const r = n % 1000;
+    const thousands = k === 1 ? "mille" : `${under1000(k).replace(/(cent|vingt)s$/, "$1")}-mille`;
+    return r === 0 ? thousands : `${thousands}-${under1000(r)}`;
+  }
+  const m = Math.floor(n / 1_000_000);
+  const r = n % 1_000_000;
+  const millions = `${numberToWords(m)} million${m > 1 ? "s" : ""}`;
+  return r === 0 ? millions : `${millions} ${numberToWords(r)}`;
+}
+
 function forSpeech(text) {
   return (
     text
@@ -46,6 +83,9 @@ function forSpeech(text) {
       .replace(/(\d) km\b/g, "$1 kilomètres")
       // Nombres avec espace des milliers ("10 000") : on colle les chiffres.
       .replace(/(\d) (?=\d{3}\b)/g, "$1")
+      // Décimaux ("1,2 km") puis entiers, en toutes lettres.
+      .replace(/\b(\d+),(\d+)\b/g, (_, a, b) => `${numberToWords(Number(a))} virgule ${numberToWords(Number(b))}`)
+      .replace(/\b\d+\b/g, (n) => numberToWords(Number(n)))
   );
 }
 
