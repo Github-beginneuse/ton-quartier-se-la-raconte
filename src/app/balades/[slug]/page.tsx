@@ -2,9 +2,11 @@ import { TRPCError } from "@trpc/server";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
+import { AudioPlayer } from "~/components/site/audio-player";
 import { MapLoader } from "~/components/site/map-loader";
 import { Badge } from "~/components/ui/badge";
 import { formatDate, formatDistance, formatDuration } from "~/lib/format";
+import { getWalkAudio } from "~/lib/walk-audio";
 import { api } from "~/trpc/server";
 
 // Lecture en base : rafraîchie au plus toutes les 10 min (quota Neon).
@@ -59,6 +61,7 @@ function Paragraphs({ text }: { text: string }) {
 export default async function WalkPage({ params }: Props) {
   const { slug } = await params;
   const walk = await getWalk(slug);
+  const audio = getWalkAudio(walk.slug);
 
   const markers = walk.places.map((p) => ({
     id: String(p.id),
@@ -93,6 +96,13 @@ export default async function WalkPage({ params }: Props) {
           <p className="mt-1">{walk.safetyNote}</p>
         </aside>
 
+        {audio && (
+          <p className="mt-4 text-sm text-muted-foreground">
+            Cette balade existe aussi en version audio, à écouter ou à télécharger pour chaque partie.
+            Voix générée par intelligence artificielle à partir de la voix de l’autrice.
+          </p>
+        )}
+
         <section aria-labelledby="carte-titre" className="mt-8">
           <h2 id="carte-titre" className="mb-3 text-xl font-semibold">
             Le trajet
@@ -124,6 +134,7 @@ export default async function WalkPage({ params }: Props) {
           <h2 id="aller-titre" className="mb-3 text-xl font-semibold">
             En chemin
           </h2>
+          {audio?.aller && <AudioPlayer track={audio.aller} label="en chemin" />}
           <Paragraphs text={walk.intro} />
         </section>
 
@@ -131,6 +142,7 @@ export default async function WalkPage({ params }: Props) {
           <h2 id="tour-titre" className="mb-3 text-xl font-semibold">
             Sur place
           </h2>
+          {audio?.["sur-place"] && <AudioPlayer track={audio["sur-place"]} label="sur place" />}
           <Paragraphs text={walk.tour} />
         </section>
 
@@ -151,6 +163,7 @@ export default async function WalkPage({ params }: Props) {
           <h2 id="retour-titre" className="mb-3 text-xl font-semibold">
             Au retour
           </h2>
+          {audio?.retour && <AudioPlayer track={audio.retour} label="au retour" />}
           <Paragraphs text={walk.anecdotes} />
         </section>
 

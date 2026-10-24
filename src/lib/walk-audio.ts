@@ -1,0 +1,34 @@
+/**
+ * Versions audio des balades, fabriquées hors du site (voix de synthèse locale,
+ * C:\DEV\voix-locale\fabriquer_audio.py) puis copiées dans public/audio/<slug>/.
+ *
+ * Stockage provisoire dans le site : à migrer vers le stockage de fichiers
+ * (Cloudflare R2) après 5 à 10 balades, pour ne pas alourdir le dépôt Git.
+ */
+
+export type AudioPart = "aller" | "sur-place" | "retour";
+
+export interface AudioTrack {
+  src: string;
+  /** Durée en secondes, affichée avant le chargement du fichier. */
+  durationSeconds: number;
+  sizeMegabytes: number;
+}
+
+const track = (slug: string, file: string, durationSeconds: number, sizeMegabytes: number): AudioTrack => ({
+  src: `/audio/${slug}/${slug}-${file}.mp3`,
+  durationSeconds,
+  sizeMegabytes,
+});
+
+const WALK_AUDIO: Record<string, Partial<Record<AudioPart, AudioTrack>>> = {
+  "daudet-montluc": {
+    aller: track("daudet-montluc", "1-aller", 655, 5),
+    "sur-place": track("daudet-montluc", "2-sur-place", 239, 1.8),
+    retour: track("daudet-montluc", "3-retour", 525, 4),
+  },
+};
+
+export function getWalkAudio(slug: string) {
+  return WALK_AUDIO[slug];
+}
