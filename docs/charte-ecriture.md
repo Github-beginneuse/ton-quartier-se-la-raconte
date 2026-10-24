@@ -45,7 +45,7 @@ Chaque rue, chaque lieu suit le même déroulé :
 - Vitesse de marche : 4,5 km/h. Vitesse de lecture : environ 150 mots par minute.
 - Pour chaque rue : nombre de mots ≈ minutes de marche × 150 (outil : `scripts/walks/streets-along-route.mjs`).
 - Le texte d’une rue est entendu **dans cette rue** : on ne parle pas d’un bâtiment déjà dépassé.
-- Prévoir des respirations : une invitation à regarder vaut quelques secondes de silence.
+- **Pauses d’observation** : quand il y a quelque chose à regarder (une façade, un toit, une plaque), on invite l’auditeur à **mettre l’audio sur pause**, à prendre le temps de regarder, puis à reprendre. Formule type : « Mettez l’audio sur pause, prenez le temps de regarder, puis reprenez l’écoute. » À l’écrit, la même invitation dit « Prenez le temps de regarder ».
 
 ## 6. Ce que l’on montre
 
