@@ -1,0 +1,191 @@
+# De la rue Alphonse-Daudet au parc Blandan : qui sont les noms des rues ?
+
+*Version 2, ton conteuse, brouillon à relire. Rien n’est encore en ligne.*
+
+**Consigne de sécurité.** Restez sur les trottoirs et traversez aux passages piétons, notamment sur la Grande Rue de la Guillotière et la rue Garibaldi. Dans le parc, les allées sont partagées avec les promeneurs et les enfants.
+
+## En chemin (aller)
+
+### Rue Alphonse-Daudet
+
+Avant de partir, une question : qui sont les gens dont nous lisons les noms sur les plaques des rues ? Pendant cette balade, chaque rue va vous présenter quelqu’un. Certains sont célèbres. D’autres ont presque été oubliés. Et derrière chaque nom, il y a une décision : un jour, quelqu’un a voulu qu’on s’en souvienne.
+
+Mettez-vous en route dans la rue Alphonse-Daudet. Elle est courte : vous aurez juste le temps d’entendre son histoire.
+
+Imaginez un jeune garçon. Nous sommes en 1849, et sa famille s’installe à Lyon. Il est né à Nîmes, neuf ans plus tôt. Il s’appelle Alphonse. Il entre en sixième au lycée Ampère.
+
+Lyon, pour lui, ce ne sera pas une partie de plaisir. Quelques années plus tard, les affaires de son père font faillite. Adieu le baccalauréat : Alphonse doit renoncer à ses études.
+
+Ce garçon deviendra écrivain. Et il n’oubliera pas ces années. Il les raconte dans un roman, « Le Petit Chose ». Le héros, Daniel, quitte le Midi avec sa famille ruinée. Il parle de son « exil à Lyon ». Au collège, un professeur l’appelle « le petit Chose ». Le surnom lui colle à la peau. Il donnera son titre au livre.
+
+Le petit Chose, c’est donc un peu Alphonse Daudet lui-même, enfant, à Lyon. Plus tard viendront les livres qui l’ont rendu célèbre : les « Lettres de mon moulin », « Tartarin de Tarascon ».
+
+Alors, quand vous lirez « rue Alphonse-Daudet », pensez au petit Chose et à son « exil à Lyon ».
+
+Au bout de la rue, tournez dans la rue Rachais. Un autre nom vous attend. Et cette fois, une énigme.
+
+### Rue Rachais
+
+Vous voici rue Rachais. L’énigme, la voici : qui était Rachais ? Aucune des sources consultées pour cette balade ne le dit. C’est possible, une rue qui garde un nom dont plus personne ne connaît l’histoire. Gardez cette idée en tête. Elle reviendra.
+
+Juste au début de la rue, à l’angle de la rue Duguesclin, regardez ce bâtiment : c’est une synagogue, la synagogue Neveh Chalom. Elle appartient à la communauté juive séfarade. Selon un guide du patrimoine juif européen, cette communauté a été fondée au début du vingtième siècle par des Juifs venus de Grèce et de Turquie. Le bâtiment que vous voyez est plus récent : ses plans datent de la fin des années soixante-dix.
+
+Ce n’est pas un hasard si elle est ici. La Guillotière a toujours été un quartier d’arrivées. Des Italiens au dix-neuvième siècle. Puis des familles venues du Maghreb, de Turquie, d’Asie, d’Afrique. Chaque vague a laissé sa trace dans le paysage.
+
+Avancez jusqu’au bout de la rue. Au croisement, ne tournez pas tout de suite : un grand bâtiment vous attend.
+
+### Grande Rue de la Guillotière
+
+Avant de tourner dans la Grande Rue de la Guillotière, arrêtez-vous devant le grand bâtiment d’angle, au numéro 120. Il occupe tout le pâté de maisons. Sur les portes, des enseignes : DRD, SLSS. Ce sont des entreprises de transport et de sécurité.
+
+Mais levez les yeux vers le toit. Il est en dents de scie. Chaque dent porte une pente vitrée. On appelle ça des « sheds ». C’est la signature d’une usine : la lumière du jour entre dans l’atelier, sans le soleil direct.
+
+Ici, en 1920, une maison de commerce des métaux, Descours et Cabaud, construit une usine. Cette maison a une longue histoire. Elle descend d’une entreprise fondée avant la Révolution, en 1782.
+
+La rue qui borde l’usine, de l’autre côté, s’appelle rue Clair-Tisseur. Clair Tisseur était un architecte lyonnais. Il était aussi écrivain. Sous un pseudonyme amusant, Nizier du Puitspelu, il a écrit un dictionnaire du parler lyonnais, « Le Littré de la Grand’Côte ». Un architecte qui collectionnait les mots de sa ville : joli voisin pour une usine.
+
+Tournez maintenant dans la Grande Rue. Elle est très ancienne. Elle prend sa forme au seizième siècle, quand un nouveau pont est construit sur le Rhône. Pendant des siècles, c’est la route qui part vers Grenoble.
+
+Mais elle n’a pas toujours porté un seul nom. Elle était découpée en morceaux. Ici, la rue de la Croix. Plus loin, la rue d’Ossaris. Et la route menait à une place, la place de la Croix. Un jour d’été 1854, le conseil municipal décide de tout réunir sous un seul nom : la Grande Rue de la Guillotière. Vous le voyez : les noms de rues ne tombent pas du ciel. On les vote.
+
+Continuez tout droit. Juste à côté de l’usine, au numéro 128, voici une école. Sur la façade, un nom : Jean-Pierre Veyet.
+
+Ni ministre, ni écrivain, ni général. Un instituteur. Il naît en Isère, dans un petit village, Bizonnes. À vingt ans, il entre à l’École normale, là où l’on forme les instituteurs. Il a vingt-six ans quand on lui confie la direction de cette école, ici, dans la Grande Rue. Il la dirige pendant des décennies, pour les enfants de ce quartier populaire.
+
+Son travail est remarqué. Il reçoit des médailles, les palmes académiques. Et un jour, la Légion d’honneur. Selon les Archives municipales de Lyon, c’est le seul instituteur lyonnais à l’avoir reçue.
+
+Il meurt pendant l’été 1918. Quelques mois plus tard, le maire de Lyon, Édouard Herriot, propose de donner son nom à l’école. Il dit de lui qu’il représente « l’époque héroïque de l’école républicaine ». Le conseil municipal vote.
+
+Voilà comment un nom arrive sur une façade : quelqu’un propose, une assemblée décide. Et voilà comment il se perd : un siècle plus tard, qui se souvient de Monsieur Veyet ? Vous, maintenant.
+
+En continuant, vous croisez d’autres noms. La rue André-Philip, par exemple. André Philip était professeur de droit à Lyon, et député du Rhône. Le 10 juillet 1940, le Parlement vote les pleins pouvoirs au maréchal Pétain. André Philip fait partie de ceux qui refusent. Deux ans plus tard, il rejoint le général de Gaulle à Londres. Après la guerre, il préside la commission qui prépare la Constitution de 1946. Sa rue porte son nom depuis 1980 : les noms de rues continuent de changer, aujourd’hui encore.
+
+Un peu plus loin, c’est la rue Pauline-Kergomard. Sur sa plaque, une mention : « pionnière de l’école maternelle en France ». À son époque, les tout-petits sont accueillis dans des « salles d’asile ». Pauline Kergomard est chargée de les inspecter. Quand elles deviennent les écoles maternelles, en 1881, on la nomme inspectrice générale. Elle le restera plus de trente-cinq ans.
+
+Un instituteur, une inspectrice des maternelles : ce bout de quartier parle beaucoup d’école. Et ce n’est pas fini.
+
+### Rue Victorien-Sardou
+
+Vous arrivez près d’une place : la place Stalingrad. Elle a eu plusieurs vies, et plusieurs noms. D’abord place de la Croix : c’est là que menait la vieille route. Puis place du Marché aux grains et aux fourrages. Puis place Victorien-Sardou. Et enfin, place Stalingrad. Quatre noms pour une seule place.
+
+Le nom de Victorien Sardou se retrouve juste à côté, sur la rue où vous tournez maintenant. Qui était-il ? Un auteur de théâtre, très célèbre en son temps, élu à l’Académie française. Son plus grand succès, vous le connaissez peut-être sans le savoir : « La Tosca ». Le compositeur Giacomo Puccini en a tiré un opéra, « Tosca ». Une pièce oubliée, un opéra resté célèbre.
+
+### Esplanade Sardou, vers le parc
+
+En approchant du parc, cherchez l’école qui porte le nom de Julie-Victoire Daubié. Son histoire se passe en partie à Lyon.
+
+Au milieu du dix-neuvième siècle, aucune femme n’a jamais obtenu le baccalauréat en France. Julie-Victoire Daubié, née dans les Vosges, décide de tenter sa chance. Elle s’inscrit aux épreuves à la faculté des lettres de Lyon. En août 1861, elle réussit. Elle devient la première bachelière de France.
+
+Ce n’est pas tout. Deux ans plus tôt, l’Académie de Lyon avait déjà récompensé un essai qu’elle avait écrit sur la condition des femmes pauvres. Et dix ans plus tard, elle devient la première femme licenciée ès lettres.
+
+Un instituteur, une inspectrice des maternelles, la première bachelière : sur votre chemin, trois noms d’école, trois façons d’ouvrir le savoir à toutes et à tous.
+
+Vous entrez maintenant dans le parc Blandan. Avancez vers son cœur, sur les hauteurs.
+
+Ce que vous voyez autour de vous n’a pas été dessiné au hasard. Le parc a été conçu par une agence de paysagistes, l’agence Base. Leur idée : garder la trace de la vie militaire du lieu. Chaque partie du parc correspond à une ancienne fonction.
+
+Les anciens fossés, les douves, avaient été comblés avec le temps. Le projet prévoyait de les recreuser d’un mètre cinquante, pour en faire une grande pelouse. L’ancienne place d’armes, où les soldats se rassemblaient, est devenue une immense place ouverte. Un des paysagistes l’appelait « trois hectares de vide ». Et les remparts ont été gardés : ils découpent le parc en espaces.
+
+Un détail étonnant : pendant les travaux, les paysagistes ont trouvé des grenades cachées dans les casemates, ces abris voûtés creusés dans les fortifications.
+
+Le parc a ouvert ses portes en septembre 2013, pendant les Journées du patrimoine. Montez jusqu’à son cœur. Là, on prend le temps de regarder.
+
+## Sur place (parc)
+
+### Au cœur du parc
+
+Vous êtes au cœur d’une ancienne forteresse. Prenez le temps de regarder autour de vous.
+
+Pourquoi un fort ici ? Remontons en 1830. Une révolution vient de chasser les Bourbons du trône. Le nouveau pouvoir craint une guerre. L’Autriche, alliée des Bourbons, n’est pas loin des frontières de l’est. Lyon doit être défendue. On décide de l’entourer d’une ceinture de forts.
+
+Le chantier commence en 1831. Il fait travailler près de vingt mille personnes, des chômeurs pour la plupart. C’est aussi un moyen d’éviter une révolte sociale : on donne du travail à la population. Ce fort-ci, le fort La Motte, est ajouté au projet un an plus tard. Il faudra plus de vingt ans pour l’achever. Comme le fort Montluc, un peu plus au nord, il fait partie de ce qu’on appelle la première ceinture de Lyon.
+
+Cherchez maintenant des yeux le très long bâtiment. Deux cent trente mètres. À sa construction, c’était le plus long casernement de France. Une trentaine d’années après les débuts du chantier, la caserne peut loger près de mille deux cents hommes.
+
+Plus tard, une nouvelle ceinture de forts est construite, plus loin de la ville. Celui-ci perd alors son rôle de défense. Il devient une grande caserne, capable d’accueillir plus de deux mille cinq cents soldats. Aujourd’hui, ce bâtiment héberge des étudiants. Là où dormaient des soldats, on révise ses examens.
+
+Une scène, maintenant. Le 4 septembre 1870, pendant les événements que l’on appelle la Commune de Lyon, des gardes nationaux venus des quartiers ouvriers s’emparent du fort. La forteresse construite pour défendre la ville est prise par ses propres habitants.
+
+Tournez-vous à présent vers un bâtiment qui ne ressemble à aucun autre : le château de la Motte. Il est bien plus vieux que le fort. Il domine le quartier depuis le quinzième siècle. Il est bâti en pisé, c’est-à-dire en terre tassée, un matériau traditionnel de la région lyonnaise. Son nom vient de la butte sur laquelle il est construit : une « motte ».
+
+On le trouve mentionné pour la première fois en 1476. Son seigneur s’appelle alors Jean de Villeneuve. Plus tard, le château change de mains. Des religieuses s’y installent. À la Révolution, il est saisi et devient bien national. On raconte que de grands personnages s’y sont arrêtés, comme Marie de Médicis, l’épouse du roi Henri IV. Les sources ne sont pas toutes d’accord sur les détails : prenez cette histoire comme une tradition.
+
+Quand on construit le fort, on ne détruit pas le château. On le garde au centre, et on y loge les officiers. Il est protégé au titre des monuments historiques depuis 1983.
+
+Mais un vieux château en terre est fragile. En 2022, son toit s’est effondré. Un projet de restauration est en cours. Le château doit devenir un lieu de réception, et l’ancien magasin d’armes, construit à côté au dix-neuvième siècle, un hôtel. L’ouverture est annoncée pour 2027.
+
+Et le nom du parc ? En 1942, pour le centenaire de sa mort, le fort prend le nom du sergent Blandan. Jean-Pierre-Hippolyte Blandan est né à Lyon. Engagé à dix-huit ans, il part pour la conquête de l’Algérie. En avril 1842, son petit détachement escorte le courrier entre Boufarik et Béni Méred. Environ trois cents cavaliers les attaquent. Blandan est mortellement blessé. Quand les renforts arrivent, il ne reste que cinq hommes debout.
+
+Ce nom est donc celui d’un soldat de la conquête coloniale, choisi pendant la Seconde Guerre mondiale. Un nom de lieu dit aussi quelque chose de l’époque qui l’a choisi.
+
+Le site reste militaire très longtemps. En 2007, la communauté urbaine, le Grand Lyon, l’achète pour quinze millions d’euros. En attendant le parc, les lieux accueillent des étudiants de l’université, une école de jeux vidéo, des logements du Crous. En 2009, des archéologues fouillent le sol. Et en 2013, le parc ouvre, pour un coût de près de soixante-neuf millions d’euros.
+
+Prenez encore un instant. Un château du Moyen Âge finissant, un fort du dix-neuvième siècle, une caserne, des étudiants, des enfants qui jouent sur les anciens remparts : peu d’endroits de Lyon racontent autant d’époques à la fois.
+
+## Au retour
+
+### Vers la sortie, côté rue du Repos
+
+Pour le retour, on prend un autre chemin. Dirigez-vous vers la sortie, du côté de la rue du Repos.
+
+Près de la sortie, cherchez une plaque. Elle rappelle qu’en août 1914, le 99e régiment d’infanterie, en garnison ici, est parti pour le front. Elle a été posée en 2014, cent ans plus tard.
+
+Racontons ce départ. La mobilisation générale commence début août 1914. Le 6 août, les soldats du 99e montent dans des trains, à Lyon et à Vienne. Le lendemain, ils sont à Épinal, dans les Vosges, près de la frontière.
+
+Les premiers combats arrivent très vite. Le 24 août, un des lieutenants-colonels du régiment, Martinet, est tué à Schirmeck. Un mois plus tard, un autre lieutenant-colonel, Arbey, est tué à son tour, à Herleville.
+
+Pendant toute la guerre, le régiment est de toutes les grandes batailles : la Champagne, Verdun, l’Aisne, l’Argonne. La guerre durera plus de quatre ans.
+
+Après la guerre, le régiment revient à Lyon. Il changera encore de nom plusieurs fois, avant d’être dissous en 1997. La caserne que vous quittez a vu partir tout un régiment. La plaque est là pour qu’on ne l’oublie pas.
+
+Pendant que vous traversez le parc, regardez encore comment il est construit. Son concepteur, Franck Poirier, le résumait ainsi : la moitié du parc en espaces ouverts, l’autre moitié en espaces fermés. Les remparts servent d’écrans entre les différents espaces. Le projet prévoyait même un mur de jeux pour les enfants, baptisé « la Vague des remparts ».
+
+Les esplanades que vous traversez portent, elles aussi, des noms : l’esplanade Blandan, l’esplanade du Repos. Le nom de la rue où vous allez arriver. Un nom un peu étrange.
+
+### Rue du Repos
+
+Vous voici rue du Repos. Drôle de nom pour une rue. Le « repos », dans les noms de rues, c’est souvent une façon pudique de parler de la mort. Ces rues se trouvent en général près d’un cimetière.
+
+Ici, justement, se trouve tout près l’ancien cimetière de la Guillotière. Il ouvre en 1822. C’est l’un des plus anciens cimetières de Lyon. Son entrée principale était sur cette rue. Aujourd’hui, ce n’est plus qu’une porte secondaire : on entre par le boulevard des Tchécoslovaques.
+
+Qui repose là ? Des familles lyonnaises. Par exemple, la famille Babolat. Ce nom vous dit peut-être quelque chose, si vous jouez au tennis. En 1875, à Lyon, Pierre Babolat fabrique les premiers cordages de raquettes de tennis, en boyau naturel. Avant cela, son entreprise travaillait les boyaux de mouton : pour les saucisses, pour les cordes des instruments de musique, pour les fils des chirurgiens. Une marque connue dans le monde entier est née d’un atelier lyonnais.
+
+Un autre nom, dans ce cimetière, nous ramène à la Seconde Guerre mondiale : le docteur Dugoujon. C’est dans sa maison, à Caluire, que Jean Moulin, le représentant du général de Gaulle, est arrêté avec d’autres résistants, en juin 1943. Il sera ensuite enfermé à la prison de Montluc, non loin d’ici.
+
+Continuez. Vous allez traverser la rue Garibaldi. Garibaldi, le héros de l’unité italienne. Né à Nice, il s’est aussi battu pour la France, en 1870.
+
+Et sous vos pieds, ou presque, une autre couche d’histoire. Sous l’immeuble du numéro 360 de la rue Garibaldi, tout près, se trouvait un cimetière encore plus ancien : celui des hôpitaux de Lyon. On y enterre les morts des hôpitaux à partir de 1696, et pendant plus d’un siècle et demi. Il était situé entre le château de la Motte, que vous venez de voir, et une ancienne maladrerie, la Madeleine. Et la rue du Repos le séparait du fort.
+
+Deux cimetières, une rue du Repos : le nom de la rue n’est pas si étrange, finalement.
+
+### Rue de la Madeleine
+
+Vous voici rue de la Madeleine. Ce nom vient de très loin. Au Moyen Âge, une léproserie portait ce nom : la Madeleine. Une chronologie de l’histoire de Lyon la mentionne dès le douzième siècle.
+
+Une léproserie, qu’on appelait aussi une maladrerie, c’est un lieu où l’on isolait les malades de la lèpre. À cette époque, Lyon compte une douzaine d’hôpitaux et de maladreries, pour environ deux cents lits en tout. Pas plus.
+
+La Madeleine se trouvait ici, à la Guillotière : de l’autre côté du Rhône, en dehors de la ville. Car pendant des siècles, la Guillotière n’est pas Lyon. Elle ne sera rattachée à la ville qu’en 1852.
+
+Attention à une confusion. Il existait aussi à Lyon une chapelle de la Madeleine, rattachée à la paroisse d’Ainay, sans aucun rapport avec la maladrerie. Les noms se ressemblent. Les histoires, non.
+
+Pensez-y en marchant : cette rue toute simple garde la mémoire d’un lieu disparu depuis des siècles. Et de malades que l’on tenait à l’écart. La léproserie, puis le cimetière des hôpitaux : ce coin de la Guillotière, en dehors de la ville, a longtemps accueilli les malades et les morts.
+
+### Place Saint-Louis
+
+Arrêtez-vous un instant devant l’église Notre-Dame-Saint-Louis. Elle est construite au milieu du dix-neuvième siècle par l’architecte Christophe Crépet. Regardez la façade : deux étages, une porte centrale en arc, encadrée de pilastres, et un fronton triangulaire surmonté d’une croix. Sa seule décoration, ce sont les statues des quatre évangélistes, dans les niches.
+
+Pourquoi ce double nom ? L’église remplace une chapelle devenue trop petite pour un quartier très peuplé : celle des Franciscains, dédiée à saint Louis. Et la paroisse de la Guillotière, elle, remonte au dix-septième siècle, avec une chapelle dédiée à Notre-Dame de Grâce. Notre-Dame et saint Louis : l’église et la place gardent les deux.
+
+### Rue de Créqui
+
+Dernière rue : la rue de Créqui. Elle aussi a changé de nom. En 1848, elle s’appelle rue de la Concorde. Sa partie sud, celle où vous êtes, porte quelques années le nom de rue des Martyrs. Puis, en 1878, elle devient la rue de Créqui, en hommage à une famille noble, et en particulier à Charles de Créquy, lieutenant général du Dauphiné au dix-septième siècle. Concorde, Martyrs, Créqui : trois noms, trois époques, trois façons de voir.
+
+Tout près, rue du Béguin, se trouve le collège Saint-Louis de la Guillotière. C’est un établissement jésuite. Les jésuites, ce sont les membres de la Compagnie de Jésus, un ordre religieux fondé par Ignace de Loyola au seizième siècle. Très vite, l’enseignement devient leur grande affaire : à la fin du seizième siècle, c’est leur activité principale. Chassés de France, puis supprimés par le pape au dix-huitième siècle, ils reviennent au début du dix-neuvième. Aujourd’hui, être une école jésuite, c’est être placée sous la responsabilité de cet ordre et partager une pédagogie inspirée de saint Ignace. Le collège Saint-Louis fait partie d’un réseau de quinze établissements en France.
+
+### Rue Alphonse-Daudet
+
+Vous voici revenus à votre point de départ. En une quarantaine de minutes, vous avez croisé un écrivain qui a vécu Lyon comme un exil, un nom dont personne ne connaît l’origine, un instituteur oublié, un député qui a dit non, une pionnière des maternelles, la première bachelière de France, un sergent de la conquête de l’Algérie, des soldats partis en 1914, des malades, des morts, et une famille noble.
+
+Les noms de rues ne sont pas neutres. Ils disent qui une ville a voulu honorer, à quel moment. Et parfois, ce qu’elle a oublié.
+
+La prochaine fois que vous lirez une plaque de rue, demandez-vous : qui était-ce ? Et qui a décidé de s’en souvenir ?
