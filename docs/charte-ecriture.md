@@ -2,6 +2,11 @@
 
 Une balade se lit (ou s’écoute) en marchant. Le texte est écrit **pour l’oreille**, pas pour l’œil : on ne peut ni revenir en arrière, ni regarder une date deux fois.
 
+## 0. Le ton
+
+- **Version adulte (actuelle) : la conteuse.** On raconte une scène, un personnage, comme une histoire. Voir l’exemple en fin de charte.
+- **Version enfant (à venir) : la conteuse + des devinettes** (« À votre avis… ? », « Un indice… »). Les devinettes sont réservées à cette version.
+
 ## 1. Deux étapes séparées
 
 1. **La fiche de recherche** : tous les faits trouvés, chacun avec sa source (lien, licence, date de consultation). Exhaustive, sans souci de style. C’est le réservoir.
