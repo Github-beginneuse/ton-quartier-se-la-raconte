@@ -7,6 +7,7 @@
 //   aller  ~1,1 km, 15 min : Daudet, Rachais, Grande Rue de la Guillotière, Victorien-Sardou, parc
 //   parc   5 à 10 min
 //   retour ~1,3 km, 17 min : parc, rue du Repos, rue de la Madeleine, place Saint-Louis, rue de Créqui
+//            (texte volontairement plus court que la marche : choix de l’autrice, retour « plus libre »)
 // Une ligne commençant par "## " devient un intertitre. Chaque fait est rattaché à une source.
 
 export const walk = {
@@ -158,7 +159,7 @@ Mettez l’audio sur pause, prenez le temps de regarder, puis reprenez l’écou
 Un château du Moyen Âge finissant, un fort du dix-neuvième siècle, une caserne, des étudiants, des enfants qui jouent sur les anciens remparts : peu d’endroits de Lyon racontent autant d’époques à la fois.`,
   anecdotes: `## Vers la sortie, côté rue du Repos
 
-Pour le retour, on prend un autre chemin. Dirigez-vous vers la sortie, du côté de la rue du Repos.
+Pour le retour, on prend un autre chemin. Il sera plus léger que l’aller : entre deux histoires, laissez-vous le temps de regarder le quartier à votre rythme. Dirigez-vous vers la sortie, du côté de la rue du Repos.
 
 Près de la sortie, cherchez une plaque. Elle rappelle qu’en août 1914, le 99e régiment d’infanterie, en garnison ici, est parti pour le front. Elle a été posée en 2014, cent ans plus tard. Mettez l’audio sur pause, prenez le temps de regarder, puis reprenez l’écoute.
 

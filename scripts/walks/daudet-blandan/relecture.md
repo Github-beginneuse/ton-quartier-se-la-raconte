@@ -142,7 +142,7 @@ Un château du Moyen Âge finissant, un fort du dix-neuvième siècle, une caser
 
 ### Vers la sortie, côté rue du Repos
 
-Pour le retour, on prend un autre chemin. Dirigez-vous vers la sortie, du côté de la rue du Repos.
+Pour le retour, on prend un autre chemin. Il sera plus léger que l’aller : entre deux histoires, laissez-vous le temps de regarder le quartier à votre rythme. Dirigez-vous vers la sortie, du côté de la rue du Repos.
 
 Près de la sortie, cherchez une plaque. Elle rappelle qu’en août 1914, le 99e régiment d’infanterie, en garnison ici, est parti pour le front. Elle a été posée en 2014, cent ans plus tard. Mettez l’audio sur pause, prenez le temps de regarder, puis reprenez l’écoute.
 
