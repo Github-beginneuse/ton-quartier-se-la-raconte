@@ -66,6 +66,16 @@ function numberToWords(n) {
   return r === 0 ? millions : `${millions} ${numberToWords(r)}`;
 }
 
+// Rang en toutes lettres pour tout nombre : 99 -> "quatre-vingt-dix-neuvième".
+function ordinalWords(n) {
+  if (n === 1) return "premier";
+  const w = numberToWords(n).replace(/(cent|vingt)s$/, "$1");
+  if (w.endsWith("cinq")) return `${w}uième`;
+  if (w.endsWith("neuf")) return `${w.slice(0, -1)}vième`;
+  if (w.endsWith("e")) return `${w.slice(0, -1)}ième`;
+  return `${w}ième`;
+}
+
 function forSpeech(text) {
   return (
     text
@@ -77,7 +87,7 @@ function forSpeech(text) {
       .replace(/\b1er\b/g, "premier")
       .replace(/\b1re\b/g, "première")
       // Arrondissements et rangs : "7e" -> "septième".
-      .replace(/\b(\d{1,2})e\b/g, (m, n) => ORDINALS[Number(n)] ?? m)
+      .replace(/\b(\d+)e\b/g, (_, n) => ordinalWords(Number(n)))
       .replace(/\bn° ?/g, "numéro ")
       .replace(/(\d) ?m²/g, "$1 mètres carrés")
       .replace(/(\d) km\b/g, "$1 kilomètres")
