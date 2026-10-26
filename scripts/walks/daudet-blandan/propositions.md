@@ -111,7 +111,18 @@ Ajouter dans `fabriquer_audio.py` un contrôle de durée : un morceau de plus de
 
 ---
 
-## 4. Questions pour toi
+## 4. Tes réponses (26 octobre), reportées dans la proposition
+
+1. L’entrée du parc fait face à l’école Daubié : le texte dit « Continuez jusqu’à l’école : juste en face, c’est l’entrée du parc », puis parle de la rue du Docteur-Crestin, qu’on longe juste après.
+2. Carrefour : « À gauche : rue André-Philip. […] À droite : rue Tourville. »
+3. Rue Rachais : « La rue, elle, est ancienne : c’était un chemin qui menait au château de la Buire, et ce bout de rue figure déjà sur un plan de 1700. » (dossier de l’Inventaire, ajouté aux sources)
+4. L’intertitre « Place Saint-Louis » est gardé.
+5. Les trois pauses en marchant du retour sont gardées.
+6. Le contrôle de durée est ajouté au script de fabrication (fait le 26 octobre).
+
+Après ces réponses, l’outil de mise en espace ne signale plus aucun problème.
+
+## Questions posées
 
 1. **L’entrée du parc** : est-elle avant ou après l’école Julie-Victoire-Daubié et la rue du Docteur-Crestin ? D’après OpenStreetMap, on entre dans le périmètre du parc avant l’école. Le texte, lui, parle de l’école et de la rue Crestin avant de dire « Vous entrez maintenant dans le parc ».
 2. **Le carrefour André-Philip et Tourville** : les deux rues sont-elles bien de part et d’autre de la Grande Rue, face à face ?

@@ -10,6 +10,12 @@ export { places, accessedOn } from "./walk.mjs";
 export const sources = [
   ...sourcesActuelles,
   {
+    claim: "Rue Rachais : ancien chemin vers le château de la Buire, figurant sur le plan de 1700 pour la partie nord de la Grande Rue ; partie sud postérieure à 1877.",
+    reference: "Inventaire général du patrimoine culturel, Région Auvergne-Rhône-Alpes, dossier « Rue Rachais »",
+    url: "https://patrimoine.auvergnerhonealpes.fr/dossier/pdf/874e6317-a518-4b1e-b2d6-dc9b08fb94b4/rue-rachais.pdf",
+    license: null,
+  },
+  {
     claim: "Victorien Sardou et le spiritisme : tables tournantes à la fin des années 1850, séances avec l’impératrice Eugénie, médium dessinateur (1857), eaux-fortes représentant les demeures célestes de Mozart sur Jupiter, expérience de quelques mois, dernière réponse des esprits : « Tu es convaincu. Maintenant, tu as mieux à faire. »",
     reference: "Wikipédia, « Victorien Sardou »",
     url: "https://fr.wikipedia.org/wiki/Victorien_Sardou",
@@ -58,7 +64,7 @@ Ce n’est pas un hasard si elle est ici. La Guillotière a toujours été un qu
 
 ## Rue Rachais
 
-{@rue-rachais}{reprise} Tournez maintenant à droite, et levez les yeux vers la plaque. Ce nom-là est une énigme : aucune des sources consultées pour cette balade ne dit qui il était. Une rue peut garder un nom dont plus personne ne connaît l’histoire. Gardez cette idée en tête : elle reviendra.
+{@rue-rachais}{reprise} Tournez maintenant à droite, et levez les yeux vers la plaque. Ce nom-là est une énigme : aucune des sources consultées pour cette balade ne dit qui il était. La rue, elle, est ancienne : c’était un chemin qui menait au château de la Buire, et ce bout de rue figure déjà sur un plan de 1700. Une rue peut garder un nom dont plus personne ne connaît l’histoire. Gardez cette idée en tête : elle reviendra.
 
 Avancez jusqu’au bout de la rue. Au croisement, ne tournez pas tout de suite : un grand bâtiment vous attend.
 
@@ -88,9 +94,9 @@ Voilà comment un nom arrive sur une façade : quelqu’un propose, une assembl�
 
 {@rue-kergomard}{reprise} Repartez. Tout de suite sur votre droite, voici la rue Pauline-Kergomard. Sur sa plaque, une mention : « pionnière de l’école maternelle en France ». À son époque, les tout-petits sont accueillis dans des « salles d’asile ». Pauline Kergomard est chargée de les inspecter. Quand elles deviennent les écoles maternelles, en 1881, on la nomme inspectrice générale. Elle le restera plus de trente-cinq ans. Un instituteur, une inspectrice des maternelles, côte à côte : décidément, ce bout de quartier parle d’école.
 
-{@rue-andre-philip}{arrêt} Au carrefour suivant, arrêtez-vous un instant. Deux plaques s’y font face. La première : rue André-Philip. André Philip était professeur de droit à Lyon, et député du Rhône. Le 10 juillet 1940, le Parlement vote les pleins pouvoirs au maréchal Pétain. André Philip fait partie de ceux qui refusent. Deux ans plus tard, il rejoint le général de Gaulle à Londres. Après la guerre, il préside la commission qui prépare la Constitution de 1946. Sa rue porte son nom depuis 1980 : les noms de rues continuent de changer, aujourd’hui encore.
+{@rue-andre-philip}{arrêt} Au carrefour suivant, arrêtez-vous un instant. Deux plaques s’y font face, de part et d’autre de la Grande Rue. À gauche : rue André-Philip. André Philip était professeur de droit à Lyon, et député du Rhône. Le 10 juillet 1940, le Parlement vote les pleins pouvoirs au maréchal Pétain. André Philip fait partie de ceux qui refusent. Deux ans plus tard, il rejoint le général de Gaulle à Londres. Après la guerre, il préside la commission qui prépare la Constitution de 1946. Sa rue porte son nom depuis 1980 : les noms de rues continuent de changer, aujourd’hui encore.
 
-{@rue-tourville} La seconde : rue Tourville. Changement d’univers : Tourville était un amiral du roi Louis XIV. On raconte qu’il fut présenté à l’ordre de Saint-Jean de Jérusalem à l’âge de quatre ans. Adulte, il remporte en 1690 une grande victoire navale contre les flottes anglaise et hollandaise. Deux ans plus tard, il perd la bataille de la Hougue. Une rue pour un marin, loin de la mer : les noms de rues aiment les héros.
+{@rue-tourville} À droite : rue Tourville. Changement d’univers : Tourville était un amiral du roi Louis XIV. On raconte qu’il fut présenté à l’ordre de Saint-Jean de Jérusalem à l’âge de quatre ans. Adulte, il remporte en 1690 une grande victoire navale contre les flottes anglaise et hollandaise. Deux ans plus tard, il perd la bataille de la Hougue. Une rue pour un marin, loin de la mer : les noms de rues aiment les héros.
 
 {@place-stalingrad}{reprise} Repartez. Sur votre gauche, de l’autre côté de la Grande Rue, la place Stalingrad. Elle a eu plusieurs vies, et plusieurs noms. D’abord place de la Croix : c’est là que menait la vieille route. Puis place du Marché aux grains et aux fourrages. Puis place Victorien-Sardou. Et enfin, place Stalingrad. Quatre noms pour une seule place.
 
@@ -110,7 +116,7 @@ Victorien Sardou avait aussi une passion étonnante. À la fin des années 1850,
 
 ## Esplanade Sardou, vers le parc
 
-{@ecole-daubie} En approchant du parc, cherchez l’école qui porte le nom de Julie-Victoire Daubié. Son histoire se passe en partie à Lyon.
+{@ecole-daubie} En approchant du parc, cherchez l’école qui porte le nom de Julie-Victoire Daubié : elle fait face à l’entrée du parc. Son histoire se passe en partie à Lyon.
 
 Au milieu du dix-neuvième siècle, aucune femme n’a jamais obtenu le baccalauréat en France. Julie-Victoire Daubié, née dans les Vosges, décide de tenter sa chance. Elle s’inscrit aux épreuves à la faculté des lettres de Lyon. En août 1861, elle réussit. Elle devient la première bachelière de France.
 
@@ -118,9 +124,9 @@ Ce n’est pas tout. Deux ans plus tôt, l’Académie de Lyon avait déjà réc
 
 Un instituteur, une inspectrice des maternelles, la première bachelière : sur votre chemin, trois noms d’école, trois façons d’ouvrir le savoir à toutes et à tous.
 
-{@rue-docteur-crestin} Tout près de l’entrée du parc passe la rue du Docteur-Crestin. Melchior Crestin était un médecin lyonnais, et un républicain. Le 4 septembre 1870, la République est proclamée. Ce jour-là, il devient le premier maire de la Guillotière. Gardez cette date en tête : vous la retrouverez dans le parc, au cœur d’une autre histoire.
+{@entree-parc} Continuez jusqu’à l’école : juste en face, c’est l’entrée du parc Blandan. Entrez, et avancez vers son cœur, sur les hauteurs.
 
-{@entree-parc} Vous entrez maintenant dans le parc Blandan. Avancez vers son cœur, sur les hauteurs.
+{@rue-docteur-crestin} Tout près de l’entrée, le long du parc, passe la rue du Docteur-Crestin. Melchior Crestin était un médecin lyonnais, et un républicain. Le 4 septembre 1870, la République est proclamée. Ce jour-là, il devient le premier maire de la Guillotière. Gardez cette date en tête : vous la retrouverez dans le parc, au cœur d’une autre histoire.
 
 Ce que vous voyez autour de vous n’a pas été dessiné au hasard. Le parc a été conçu par une agence de paysagistes, l’agence Base. Leur idée : garder la trace de la vie militaire du lieu. Chaque partie du parc correspond à une ancienne fonction.
 
@@ -222,4 +228,7 @@ export const anchors = {
   // et non le centre du bâtiment, situé en retrait.
   "ecole-veyet": { label: "École Jean-Pierre-Veyet (n° 128)", lat: 45.750135, lng: 4.850525 },
   "rue-garibaldi-aller": { label: "Rue Garibaldi (aller)", lat: 45.749109, lng: 4.853307 },
+  // L'entrée du parc fait face à l'école Daubié (indication de l'autrice) : point du tracé
+  // le plus proche de l'école.
+  "entree-parc": { label: "Entrée du parc (face à l’école Daubié)", lat: 45.747224, lng: 4.854836 },
 };

@@ -4,7 +4,7 @@ Marche à 4.5 km/h. Trop tard : plus de 30 m après le lieu. Trop tôt : plus de
 
 ## Aller
 
-Texte : 2217 mots, 16:04 d’écoute (138 mots/min, estimé). Tracé : 1109 m, 14:48 de marche.
+Texte : 2270 mots, 16:27 d’écoute (138 mots/min, estimé). Tracé : 1109 m, 14:48 de marche.
 
 | # | Audio | Début du paragraphe | On est à | Lieu | Lieu à | Écart | Verdict |
 |---|---|---|---|---|---|---|---|
@@ -20,45 +20,45 @@ Texte : 2217 mots, 16:04 d’écoute (138 mots/min, estimé). Tracé : 1109 m, 1
 | 10 | 2:57 | La grande rue qui se termine ici, c’est la rue Dug… | 135 m (arrêt) | Rue Duguesclin | 130 m | +5 m | ok |
 | 11 | 3:31 | → Rue Rachais… | 135 m (arrêt) | | | | |
 | 12 | 3:32 | Tournez maintenant à droite, et levez les yeux ver… | 135 m | Rue Rachais | 130 m | +5 m | ok |
-| 13 | 3:53 | Avancez jusqu’au bout de la rue. Au croisement, ne… | 162 m | | | | |
-| 14 | 4:02 | → Grande Rue de la Guillotière… | 173 m | | | | |
-| 15 | 4:04 | Arrêtez-vous devant le grand bâtiment d’angle, au … | 175 m | Ancienne usine (DRD, SLSS) | 225 m | -50 m | ok |
-| 16 | 4:18 | Mais levez les yeux vers le toit. Il est en dents … | 193 m | | | | |
-| 17 | 4:42 | Ici, en 1920, une maison de commerce des métaux, D… | 223 m | | | | |
-| 18 | 4:56 | La rue qui borde l’usine, de l’autre côté, s’appel… | 225 m (arrêt) | | | | |
-| 19 | 5:21 | Tournez maintenant à gauche dans la Grande Rue. El… | 225 m | Grande Rue de la Guillotière | 225 m | 0 m | ok |
-| 20 | 5:37 | Mais elle n’a pas toujours porté un seul nom. Elle… | 246 m | | | | |
-| 21 | 6:10 | Juste après l’usine, au numéro 128, voici une écol… | 286 m | École Jean-Pierre-Veyet (n° 128) | 299 m | -13 m | ok |
-| 22 | 6:20 | Ni ministre, ni écrivain, ni général. Un institute… | 299 m | | | | |
-| 23 | 6:47 | Son travail est remarqué. Il reçoit des médailles,… | 299 m (arrêt) | | | | |
-| 24 | 7:00 | Il meurt pendant l’été 1918. Quelques mois plus ta… | 299 m (arrêt) | | | | |
-| 25 | 7:17 | Voilà comment un nom arrive sur une façade : quelq… | 299 m (arrêt) | | | | |
-| 26 | 7:32 | Repartez. Tout de suite sur votre droite, voici la… | 299 m | Rue Pauline-Kergomard | 355 m | -56 m | ok |
-| 27 | 8:08 | Au carrefour suivant, arrêtez-vous un instant. Deu… | 344 m | Rue André-Philip | 435 m | -91 m | ok |
-| 28 | 8:47 | La seconde : rue Tourville. Changement d’univers :… | 394 m | Rue Tourville | 430 m | -37 m | ok |
-| 29 | 9:20 | Repartez. Sur votre gauche, de l’autre côté de la … | 434 m | Place Stalingrad | 445 m | -11 m | ok |
-| 30 | 9:45 | Puis vient la rue de l’Abbé-Boisard. Ce nom-là app… | 465 m | Rue de l’Abbé-Boisard | 475 m | -10 m | ok |
-| 31 | 10:19 | Attention : vous allez traverser la rue Garibaldi,… | 508 m | Rue Garibaldi (aller) | 560 m | -52 m | ok |
-| 32 | 10:33 | → Rue Victorien-Sardou… | 526 m | | | | |
-| 33 | 10:34 | Un peu plus loin, prenez légèrement à droite la ru… | 527 m | Rue Victorien-Sardou | 675 m | -148 m | ok |
-| 34 | 11:10 | Victorien Sardou avait aussi une passion étonnante… | 571 m | | | | |
-| 35 | 11:50 | Prudence : vous traversez la rue Domer. Qui était … | 621 m | Rue Domer | 685 m | -64 m | ok |
-| 36 | 12:06 | Un peu plus loin, une petite ruelle croise votre c… | 642 m | Ruelle du Grand-Casernement | 765 m | -123 m | ok |
-| 37 | 12:33 | → Esplanade Sardou, vers le parc… | 676 m | | | | |
-| 38 | 12:35 | En approchant du parc, cherchez l’école qui porte … | 678 m | École Julie-Victoire-Daubié | 826 m | -148 m | ok |
-| 39 | 12:44 | Au milieu du dix-neuvième siècle, aucune femme n’a… | 690 m | | | | |
-| 40 | 13:05 | Ce n’est pas tout. Deux ans plus tôt, l’Académie d… | 716 m | | | | |
-| 41 | 13:22 | Un instituteur, une inspectrice des maternelles, l… | 736 m | | | | |
-| 42 | 13:33 | Tout près de l’entrée du parc passe la rue du Doct… | 751 m | Rue du Docteur-Crestin | 892 m | -141 m | ok |
-| 43 | 13:57 | Vous entrez maintenant dans le parc Blandan. Avanc… | 780 m | Entrée du parc | 785 m | -5 m | ORDRE : avant « Rue du Docteur-Crestin » |
-| 44 | 14:03 | Ce que vous voyez autour de vous n’a pas été dessi… | 788 m | | | | |
-| 45 | 14:23 | Les anciens fossés, les douves, avaient été comblé… | 813 m | | | | |
-| 46 | 14:50 | Un détail étonnant : pendant les travaux, les pays… | 847 m | | | | |
-| 47 | 15:01 | Le site reste militaire très longtemps. En 2007, l… | 860 m | | | | |
-| 48 | 15:30 | Le parc ne s’est pas fait en une fois. Une premièr… | 897 m | | | | |
-| 49 | 15:59 | Montez jusqu’à son cœur. Là, on prend le temps de … | 933 m | | | | |
+| 13 | 4:05 | Avancez jusqu’au bout de la rue. Au croisement, ne… | 177 m | | | | |
+| 14 | 4:14 | → Grande Rue de la Guillotière… | 188 m | | | | |
+| 15 | 4:16 | Arrêtez-vous devant le grand bâtiment d’angle, au … | 191 m | Ancienne usine (DRD, SLSS) | 225 m | -34 m | ok |
+| 16 | 4:30 | Mais levez les yeux vers le toit. Il est en dents … | 209 m | | | | |
+| 17 | 4:54 | Ici, en 1920, une maison de commerce des métaux, D… | 225 m (arrêt) | | | | |
+| 18 | 5:08 | La rue qui borde l’usine, de l’autre côté, s’appel… | 225 m (arrêt) | | | | |
+| 19 | 5:33 | Tournez maintenant à gauche dans la Grande Rue. El… | 225 m | Grande Rue de la Guillotière | 225 m | 0 m | ok |
+| 20 | 5:50 | Mais elle n’a pas toujours porté un seul nom. Elle… | 246 m | | | | |
+| 21 | 6:22 | Juste après l’usine, au numéro 128, voici une écol… | 286 m | École Jean-Pierre-Veyet (n° 128) | 299 m | -13 m | ok |
+| 22 | 6:32 | Ni ministre, ni écrivain, ni général. Un institute… | 299 m | | | | |
+| 23 | 6:59 | Son travail est remarqué. Il reçoit des médailles,… | 299 m (arrêt) | | | | |
+| 24 | 7:13 | Il meurt pendant l’été 1918. Quelques mois plus ta… | 299 m (arrêt) | | | | |
+| 25 | 7:30 | Voilà comment un nom arrive sur une façade : quelq… | 299 m (arrêt) | | | | |
+| 26 | 7:44 | Repartez. Tout de suite sur votre droite, voici la… | 299 m | Rue Pauline-Kergomard | 355 m | -56 m | ok |
+| 27 | 8:20 | Au carrefour suivant, arrêtez-vous un instant. Deu… | 344 m | Rue André-Philip | 435 m | -91 m | ok |
+| 28 | 9:03 | À droite : rue Tourville. Changement d’univers : T… | 398 m | Rue Tourville | 430 m | -32 m | ok |
+| 29 | 9:36 | Repartez. Sur votre gauche, de l’autre côté de la … | 435 m | Place Stalingrad | 445 m | -10 m | ok |
+| 30 | 10:00 | Puis vient la rue de l’Abbé-Boisard. Ce nom-là app… | 466 m | Rue de l’Abbé-Boisard | 475 m | -9 m | ok |
+| 31 | 10:35 | Attention : vous allez traverser la rue Garibaldi,… | 509 m | Rue Garibaldi (aller) | 560 m | -51 m | ok |
+| 32 | 10:49 | → Rue Victorien-Sardou… | 527 m | | | | |
+| 33 | 10:50 | Un peu plus loin, prenez légèrement à droite la ru… | 528 m | Rue Victorien-Sardou | 675 m | -147 m | ok |
+| 34 | 11:25 | Victorien Sardou avait aussi une passion étonnante… | 572 m | | | | |
+| 35 | 12:05 | Prudence : vous traversez la rue Domer. Qui était … | 622 m | Rue Domer | 685 m | -63 m | ok |
+| 36 | 12:22 | Un peu plus loin, une petite ruelle croise votre c… | 643 m | Ruelle du Grand-Casernement | 765 m | -122 m | ok |
+| 37 | 12:49 | → Esplanade Sardou, vers le parc… | 676 m | | | | |
+| 38 | 12:51 | En approchant du parc, cherchez l’école qui porte … | 679 m | École Julie-Victoire-Daubié | 826 m | -147 m | ok |
+| 39 | 13:03 | Au milieu du dix-neuvième siècle, aucune femme n’a… | 695 m | | | | |
+| 40 | 13:24 | Ce n’est pas tout. Deux ans plus tôt, l’Académie d… | 721 m | | | | |
+| 41 | 13:41 | Un instituteur, une inspectrice des maternelles, l… | 742 m | | | | |
+| 42 | 13:52 | Continuez jusqu’à l’école : juste en face, c’est l… | 756 m | Entrée du parc (face à l’école Daubié) | 826 m | -70 m | ok |
+| 43 | 14:01 | Tout près de l’entrée, le long du parc, passe la r… | 767 m | Rue du Docteur-Crestin | 892 m | -124 m | ok |
+| 44 | 14:26 | Ce que vous voyez autour de vous n’a pas été dessi… | 798 m | | | | |
+| 45 | 14:46 | Les anciens fossés, les douves, avaient été comblé… | 823 m | | | | |
+| 46 | 15:13 | Un détail étonnant : pendant les travaux, les pays… | 857 m | | | | |
+| 47 | 15:24 | Le site reste militaire très longtemps. En 2007, l… | 870 m | | | | |
+| 48 | 15:53 | Le parc ne s’est pas fait en une fois. Une premièr… | 907 m | | | | |
+| 49 | 16:22 | Montez jusqu’à son cœur. Là, on prend le temps de … | 943 m | | | | |
 
-Fin du texte à 939 m : il reste 170 m, soit 2:16 de marche sans audio.
+Fin du texte à 949 m : il reste 160 m, soit 2:08 de marche sans audio.
 
 ## Sur place
 
@@ -113,4 +113,4 @@ Texte : 1664 mots, 12:03 d’écoute (138 mots/min, estimé). Tracé : 1278 m, 1
 
 Le texte couvre tout le tracé.
 
-1 point(s) à corriger. Pistes : déplacer le paragraphe, raccourcir ou allonger ce qui précède, demander de s’arrêter, ou ajouter une pause d’observation.
+Aucun problème : le texte suit l’ordre du trajet, et chaque paragraphe est entendu au bon endroit.
