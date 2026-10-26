@@ -1,7 +1,8 @@
 // Propose les repères de mise en espace d'une balade : pour l'aller et pour le retour, chaque rue
 // rencontrée (là où le tracé la touche pour la première fois) et chaque lieu nommé proche du
 // tracé (école, lieu de culte, plaque, monument...), avec sa position sur le tracé et ses
-// coordonnées. On copie ensuite dans `anchors` (walk.mjs) ceux dont le texte parle.
+// coordonnées, et le virage à prendre pour y entrer (gauche, droite, tout droit). On copie
+// ensuite dans `anchors` (walk.mjs) ceux dont le texte parle.
 //
 //   node scripts/walks/anchors-along-route.mjs <slug>
 //
@@ -55,6 +56,21 @@ async function overpass(query) {
   }
   return null;
 }
+
+// Cap en degrés (0 = nord, 90 = est) d'un point à un autre.
+const rad = (d) => (d * Math.PI) / 180;
+function bearing([lng1, lat1], [lng2, lat2]) {
+  const y = Math.sin(rad(lng2 - lng1)) * Math.cos(rad(lat2));
+  const x = Math.cos(rad(lat1)) * Math.sin(rad(lat2)) - Math.sin(rad(lat1)) * Math.cos(rad(lat2)) * Math.cos(rad(lng2 - lng1));
+  return (Math.atan2(y, x) * 180) / Math.PI;
+}
+// Écart de cap positif = on tourne dans le sens des aiguilles d'une montre = à droite.
+const turnText = (d) => {
+  const a = Math.abs(d);
+  if (a < 35) return "tout droit";
+  const side = d > 0 ? "à droite" : "à gauche";
+  return a < 60 ? `légèrement ${side}` : a > 150 ? "demi-tour" : side;
+};
 
 const slugify = (s) =>
   s
@@ -111,16 +127,42 @@ out tags geom;`);
     lieux.set(el.tags.name, { m: proche.location, dist: proche.dist, coord: [c.lon, c.lat] });
   }
 
+  // Virage à une position : écart entre la direction des 20 m avant et celle des 20 m après.
+  const turnAt = (m) => {
+    const k = Math.round(m / 5);
+    if (k < 4 || k + 4 >= dense.length) return null;
+    const c = (i) => dense[i].geometry.coordinates;
+    const d = (((bearing(c(k), c(k + 4)) - bearing(c(k - 4), c(k))) % 360) + 540) % 360 - 180;
+    return { d, txt: turnText(d) };
+  };
+  // Virages marqués (plus de 35°), y compris là où l'on ne change pas de rue.
+  const virages = [];
+  for (let k = 4; k + 4 < dense.length; k++) {
+    const t = turnAt(k * 5);
+    if (Math.abs(t.d) < 35) continue;
+    const last = virages[virages.length - 1];
+    if (last && k * 5 - last.m <= 25) {
+      if (Math.abs(t.d) > Math.abs(last.d)) Object.assign(last, { m: k * 5, ...t });
+    } else virages.push({ m: k * 5, ...t });
+  }
+
   const tout = [
     ...[...rues].map(([n, v]) => ({ n, ...v, kind: "rue" })),
     ...[...lieux].map(([n, v]) => ({ n, ...v, kind: "lieu" })),
   ].sort((a, b) => a.m - b.m);
-  lignes.push(`## ${nom} (${Math.round(longueur)} m)`, "", "position | type | nom | identifiant proposé");
+  lignes.push(`## ${nom} (${Math.round(longueur)} m)`, "", "position | type | nom | virage en y entrant | identifiant proposé");
   for (const t of tout) {
     // Une rue rencontrée à l'aller et au retour ne l'est pas au même endroit : deux repères.
     const id = slugify(t.n) + (t.kind === "rue" && bloc.has(slugify(t.n)) ? `-${slugify(nom)}` : "");
-    lignes.push(`${Math.round(t.m)} m | ${t.kind}${t.dist ? ` à ${Math.round(t.dist)} m` : ""} | ${t.n} | ${id}`);
+    // Le virage le plus proche de l'entrée dans la rue (à 25 m près), sinon on continue tout droit.
+    const v = t.kind === "rue" ? (virages.find((x) => Math.abs(x.m - t.m) <= 25)?.txt ?? "tout droit (on la croise ou on y entre sans tourner)") : "";
+    lignes.push(`${Math.round(t.m)} m | ${t.kind}${t.dist ? ` à ${Math.round(t.dist)} m` : ""} | ${t.n} | ${v} | ${id}`);
     if (!bloc.has(id)) bloc.set(id, `  "${id}": { label: "${t.n.replace(/"/g, "'")}", lat: ${t.coord[1].toFixed(6)}, lng: ${t.coord[0].toFixed(6)} },`);
+  }
+  lignes.push("", `### Virages (${nom})`, "", "position | virage | rue où l'on se trouve juste après");
+  for (const v of virages) {
+    const apres = [...rues].filter(([, r]) => r.m <= v.m + 25).sort((a, b) => b[1].m - a[1].m)[0]?.[0] ?? "?";
+    lignes.push(`${v.m} m | ${v.txt} (${Math.round(Math.abs(v.d))}°) | ${apres}`);
   }
   lignes.push("");
 }
