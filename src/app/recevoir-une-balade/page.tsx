@@ -48,7 +48,7 @@ export default function WalkRequestPage() {
             </p>
           </li>
           <li className="border-border bg-card rounded-xl border p-4">
-            <p className="font-semibold">3. Vous la recevez par e-mail</p>
+            <p className="font-semibold">3. Vous la recevez par e-mail dans quelques jours</p>
             <p className="text-muted-foreground mt-1 text-sm">
               Un lien à ouvrir sur votre téléphone : la carte, le texte et la
               version audio.
@@ -56,7 +56,7 @@ export default function WalkRequestPage() {
           </li>
         </ol>
         <p className="text-muted-foreground mt-4 text-sm">
-          Pour vous faire une idée, essayez une balade déjà prête :{" "}
+          Pour vous faire une idée, essayez une balade déjà prête si vous habitez Lyon ou Grenoble :{" "}
           <Link
             href="/balades/daudet-montluc"
             className="cursor-pointer underline underline-offset-4"
