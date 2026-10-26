@@ -78,13 +78,27 @@ function ordinalWords(n) {
   return `${w}ième`;
 }
 
+// Mots que la voix prononce mal, réécrits comme ils se disent (relevés à l'écoute).
+// Les sigles sont épelés lettre par lettre : la voix les lit sinon comme des mots.
+const PRONONCIATIONS = [
+  [/\bGestapo\b/g, "Guestapo"],
+  [/\bFLN\b/g, "effe, elle, enne"],
+  [/\bFFI\b/g, "effe, effe, i"],
+  [/\bCRS\b/g, "cé, erre, esse"],
+  [/\bDRD\b/g, "dé, erre, dé"],
+  [/\bSLSS\b/g, "esse, elle, esse, esse"],
+];
+
 function forSpeech(text) {
   return (
-    text
+    PRONONCIATIONS.reduce((t, [motif, dit]) => t.replace(motif, dit), text)
       // Espaces insécables et fines (milliers, ponctuation) : espace simple.
       .replace(/[\u00a0\u202f]/g, " ")
       // Siècles en chiffres romains : "XIXe siècle" -> "dix-neuvième siècle".
       .replace(/\b([IVXL]+)e(?= siècle)/g, (_, r) => ORDINALS[romanToInt(r)] ?? _)
+      // Rois, papes, empereurs : "Louis XIV" -> "Louis quatorze", "François Ier" -> "François premier".
+      .replace(/(\p{Lu}[\p{Ll}-]+) (Ier|[IVXL]+)\b/gu, (_, nom, r) =>
+        `${nom} ${r === "Ier" || r === "I" ? "premier" : numberToWords(romanToInt(r))}`)
       // "1er", "1re" -> "premier", "première".
       .replace(/\b1er\b/g, "premier")
       .replace(/\b1re\b/g, "première")
