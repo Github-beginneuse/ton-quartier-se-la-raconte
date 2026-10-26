@@ -1,6 +1,8 @@
 # Montluc : propositions de corrections
 
-*Rien n’est encore modifié dans la balade.* Le texte proposé est dans `proposition.mjs`, à côté de `walk.mjs`. Le rapport de mise en espace de cette version est dans `proposition.mise-en-espace.md` : **aucun problème signalé**.
+*Propositions validées par l’autrice et appliquées le 26 octobre 2026 : le texte de walk.mjs est désormais celui décrit ici.*
+
+Le texte est dans `walk.mjs`, et le rapport de mise en espace dans `mise-en-espace.md` : **aucun problème signalé**.
 
 D’après ta marche du 26 octobre (départ 17 h 03, début du retour 17 h 27, arrivée 17 h 43). Le retour, 1 212 m en 16 minutes feux compris, confirme la vitesse utilisée par l’outil : 4,5 km/h.
 
@@ -50,7 +52,7 @@ L’audio actuel de Montluc a été fabriqué avec la toute première version du
 
 ## 5. Questions
 
-1. **Numéros 1 et 1 bis, rue du Général-Mouton-Duvernet** : je n’ai trouvé aucune source. La fresque est peinte sur le mur d’enceinte de la prison, donc derrière elle se trouve la prison. Le fort, devenu hôtel de police, est au numéro 5. Que lis-tu sur les plaques des numéros 1 et 1 bis ?
+1. **Numéros 1 et 1 bis, rue du Général-Mouton-Duvernet** : je n’ai trouvé aucune source. La fresque est peinte sur le mur d’enceinte de la prison, donc derrière elle se trouve la prison. Le fort, devenu hôtel de police, est au numéro 5. Que lis-tu sur les plaques des numéros 1 et 1 bis ? *Réponse : aucune plaque à ces numéros.*
 2. **Rue Nicolaï** : un dossier de l’Inventaire du patrimoine existe, mais la page bloque les programmes automatiques. Si tu l’ouvres, dis-moi s’il explique le nom : https://patrimoine.auvergnerhonealpes.fr/dossier/pdf/2911bc2e-9152-462f-958e-2507650ba16f/rue-nicolai.pdf
 
 ## 6. Si tu valides

@@ -1,7 +1,7 @@
 // Mise en espace d'une balade : vérifie que le texte suit l'ordre du trajet et que chaque
 // paragraphe est entendu au bon endroit.
 //
-//   node scripts/walks/mise-en-espace.mjs <slug> [--mots-par-minute 145] [--vitesse 4.5]
+//   node scripts/walks/mise-en-espace.mjs <slug> [--mots-par-minute 145] [--vitesse 4.5] [--sans-audio] [--texte <fichier>]
 //
 // Principe :
 // - Un paragraphe qui parle d'un lieu commence par un repère {@identifiant} (voir anchors.mjs).
@@ -110,7 +110,8 @@ for (const [part, nom, mp3Name] of PARTS) {
   const mp3 = new URL(`./public/audio/${slug}/${mp3Name}`, root);
   let motsParMinute = motsParMinuteDefaut;
   let origineDebit = `${motsParMinuteDefaut} mots/min, estimé`;
-  if (iTexte < 0 && existsSync(mp3)) {
+  // --sans-audio : l'audio existant ne correspond plus au texte (texte modifié, audio à refaire).
+  if (iTexte < 0 && !args.includes("--sans-audio") && existsSync(mp3)) {
     const minutesAudio = (statSync(mp3).size * 8) / (DEBIT_MP3_KBPS * 1000) / 60;
     motsParMinute = totalMots / minutesAudio;
     origineDebit = `${Math.round(motsParMinute)} mots/min, mesuré sur l’audio`;

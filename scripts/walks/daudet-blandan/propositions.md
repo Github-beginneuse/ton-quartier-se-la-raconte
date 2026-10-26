@@ -1,6 +1,8 @@
 # Blandan : propositions de corrections
 
-*Rien n’est encore modifié dans la balade.* Le texte proposé est dans `proposition.mjs`, à côté de `walk.mjs`. Le rapport de mise en espace de cette version est dans `proposition.mise-en-espace.md`.
+*Propositions validées par l’autrice et appliquées le 26 octobre 2026 : le texte de walk.mjs est désormais celui décrit ici.*
+
+Le texte est dans `walk.mjs`, et le rapport de mise en espace dans `mise-en-espace.md`.
 
 **Résultat de l’outil de mise en espace :** 26 points signalés sur la version actuelle, 1 seul sur la version proposée. Ce dernier point dépend d’une question (l’entrée du parc, voir à la fin).
 
