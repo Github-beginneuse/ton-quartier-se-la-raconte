@@ -84,35 +84,5 @@
         "transferMechanism": "No transfer outside the EU. Open source project with no formal data processing agreement: no data is sent to it deliberately, only the visitor's IP reaches it, as with any resource loaded from another domain"
       }
     }
-  },
-  {
-    "key": "brevo",
-    "name": "Sendinblue SAS (Brevo)",
-    "address": "17 rue Salneuve, 75017 Paris, France",
-    "country": "FR",
-    "purpose": "Envoi d'emails transactionnels et campagnes",
-    "dataTypes": [
-      "Email destinataire",
-      "Nom (si fourni)",
-      "Contenu des emails envoyés"
-    ],
-    "retention": "6 mois pour les logs d'envoi",
-    "legalBasis": "Exécution du contrat / intérêt légitime",
-    "isEUResident": true,
-    "transferMechanism": null,
-    "privacyUrl": "https://www.brevo.com/legal/privacypolicy/",
-    "dpaUrl": "https://www.brevo.com/legal/data-processing-agreement/",
-    "i18n": {
-      "en": {
-        "purpose": "Transactional email and campaign delivery",
-        "dataTypes": [
-          "Recipient email",
-          "Name (if provided)",
-          "Content of sent emails"
-        ],
-        "retention": "6 months for delivery logs",
-        "legalBasis": "Contract performance / legitimate interest"
-      }
-    }
   }
 ]

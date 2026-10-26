@@ -39,8 +39,8 @@ export function WalkRequestForm() {
           Merci, votre demande est bien reçue.
         </p>
         <p className="text-muted-foreground mt-2">
-          Un e-mail de confirmation vient de vous être envoyé. Vous recevrez le
-          lien de votre balade dès qu’elle sera prête.
+          Nous vous écrirons à l’adresse indiquée dès que votre balade sera
+          prête.
         </p>
       </div>
     );

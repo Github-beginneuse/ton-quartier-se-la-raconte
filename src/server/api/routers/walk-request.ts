@@ -38,6 +38,11 @@ export const walkRequestRouter = createTRPCRouter({
         })
         .returning({ id: walkRequests.id, createdAt: walkRequests.createdAt });
 
+      // E-mails désactivés tant que l'expéditeur n'est pas sur un domaine authentifié chez
+      // Brevo : lavache.com (domaine partagé de Mailo) n'autorise pas Brevo, les envois sont
+      // rejetés (DMARC). Pour les réactiver : WALK_REQUEST_EMAILS=on dans les variables d'env.
+      if (process.env.WALK_REQUEST_EMAILS !== "on") return { success: true };
+
       const editor =
         process.env.CONTACT_RECIPIENT_EMAIL ?? process.env.BREVO_SENDER_EMAIL!;
       const date = saved!.createdAt.toLocaleString("fr-FR", {

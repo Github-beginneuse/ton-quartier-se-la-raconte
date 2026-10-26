@@ -44,7 +44,8 @@ export default function PrivacyPolicyPage() {
             son lien par e-mail. Elles reposent sur votre consentement, donné en cochant la case du
             formulaire. Elles sont conservées jusqu’à la fin de la phase de test, et au plus 12 mois
             après votre demande, puis supprimées. Elles sont stockées chez Neon (base de données,
-            Union européenne) et les e-mails sont envoyés par Brevo.
+            Union européenne). Le lien de votre balade vous est envoyé personnellement par
+            l’éditrice du site, depuis sa propre messagerie.
           </p>
         </Section>
 

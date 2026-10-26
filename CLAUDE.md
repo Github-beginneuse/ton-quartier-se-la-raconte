@@ -126,7 +126,8 @@ Brevo runs implicit Mustache-style templating on `htmlContent` and `textContent`
 
 ## Données personnelles - demandes de balade
 
-Page `/recevoir-une-balade` → table `walk_request` (e-mail, point de départ = rue ou carrefour, jamais l'adresse complète, lieu souhaité facultatif, date du consentement). Chaque demande envoie un e-mail à l'éditrice (avec toutes les infos pour créer la balade) et une confirmation à la personne (router `walkRequest.create`, rate limit + champ piège).
+Page `/recevoir-une-balade` → table `walk_request` (e-mail, point de départ = rue ou carrefour, jamais l'adresse complète, lieu souhaité facultatif, date du consentement). Router `walkRequest.create` (rate limit + champ piège). **E-mails automatiques désactivés** (`WALK_REQUEST_EMAILS` absent) : l'expéditeur `@lavache.com` est un domaine partagé de Mailo qui n'autorise pas Brevo (SPF/DMARC), les envois sont rejetés. Les réactiver seulement après avoir authentifié un domaine propre au projet chez Brevo (`/add-domain`), changé `BREVO_SENDER_EMAIL`, mis `WALK_REQUEST_EMAILS=on`, et remis Brevo dans la politique de confidentialité (`update-privacy-policy.mjs --add brevo`).
+- **Consulter les demandes** : `node scripts/demandes.mjs [jours]` (lecture seule). L'éditrice écrit elle-même aux personnes depuis sa messagerie.
 - **Conservation** : jusqu'à la fin du test, et au plus 12 mois après la demande. Purge manuelle : `DELETE` via `scripts/neon/run-sql.mjs` (drapeau `--destructif`), sur demande de l'éditrice ou à l'échéance.
 - **Droits** : demande de suppression par e-mail à l'éditrice → supprimer la ligne correspondante.
 - Ne jamais afficher ces données dans le site public ; pas d'interface d'administration pour l'instant (lecture à la demande de l'éditrice).
