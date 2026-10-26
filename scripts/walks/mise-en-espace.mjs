@@ -44,7 +44,7 @@ const opt = (name, def) => {
   return i >= 0 ? Number(args[i + 1]) : def;
 };
 if (!slug || slug.startsWith("--")) {
-  console.error("Usage: node scripts/walks/mise-en-espace.mjs <slug> [--mots-par-minute 145] [--vitesse 4.5]");
+  console.error("Usage: node scripts/walks/mise-en-espace.mjs <slug> [--mots-par-minute 145] [--vitesse 4.5] [--texte <fichier>]");
   process.exit(1);
 }
 const motsParMinuteDefaut = opt("--mots-par-minute", 145);
@@ -53,7 +53,12 @@ const metresParMinute = (opt("--vitesse", 4.5) * 1000) / 60;
 const root = new URL("../../", import.meta.url);
 const dir = new URL(`./scripts/walks/${slug}/`, root);
 const toPath = (u) => decodeURIComponent(u.pathname.replace(/^\/([A-Za-z]:)/, "$1"));
-const { walk, anchors = {} } = await import(pathToFileURL(toPath(new URL("walk.mjs", dir))).href);
+// --texte <fichier> : analyse une version proposée (même forme que walk.mjs) sans toucher à
+// walk.mjs. L'audio existant correspond à l'ancien texte : il n'est pas utilisé pour le débit.
+const iTexte = args.indexOf("--texte");
+const fichierTexte = iTexte >= 0 ? new URL(args[iTexte + 1], pathToFileURL(`${process.cwd()}/`)) : new URL("walk.mjs", dir);
+const { walk, anchors = {} } = await import(fichierTexte.href);
+const fichierRapport = iTexte >= 0 ? toPath(fichierTexte).replace(/\.mjs$/, ".mise-en-espace.md") : toPath(new URL("mise-en-espace.md", dir));
 
 const readRoute = (name) => {
   const p = new URL(name, dir);
@@ -105,7 +110,7 @@ for (const [part, nom, mp3Name] of PARTS) {
   const mp3 = new URL(`./public/audio/${slug}/${mp3Name}`, root);
   let motsParMinute = motsParMinuteDefaut;
   let origineDebit = `${motsParMinuteDefaut} mots/min, estimé`;
-  if (existsSync(mp3)) {
+  if (iTexte < 0 && existsSync(mp3)) {
     const minutesAudio = (statSync(mp3).size * 8) / (DEBIT_MP3_KBPS * 1000) / 60;
     motsParMinute = totalMots / minutesAudio;
     origineDebit = `${Math.round(motsParMinute)} mots/min, mesuré sur l’audio`;
@@ -195,5 +200,5 @@ out(
 );
 if (inconnus.size) out(`Repères à déclarer dans \`anchors\` : ${[...inconnus].join(", ")}.`);
 
-writeFileSync(toPath(new URL("mise-en-espace.md", dir)), lignes.join("\n") + "\n", "utf8");
-console.log(`\nRapport enregistré : scripts/walks/${slug}/mise-en-espace.md`);
+writeFileSync(fichierRapport, lignes.join("\n") + "\n", "utf8");
+console.log(`\nRapport enregistré : ${fichierRapport}`);

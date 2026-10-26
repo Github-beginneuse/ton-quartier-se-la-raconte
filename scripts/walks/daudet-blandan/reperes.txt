@@ -1,60 +1,88 @@
 ## Aller (1109 m)
 
-position | type | nom | identifiant proposé
-0 m | rue | Rue de Créqui | rue-de-crequi
-0 m | rue | Rue Alphonse Daudet | rue-alphonse-daudet
-0 m | lieu à 67 m | École primaire privée Notre-Dame Saint-Joseph | ecole-primaire-privee-notre-dame-saint-joseph
-130 m | rue | Rue Rachais | rue-rachais
-130 m | rue | Rue Duguesclin | rue-duguesclin
-135 m | lieu à 44 m | Neveh Chalom Synagogue | neveh-chalom-synagogue
-194 m | lieu à 42 m | L'Appart | l-appart
-225 m | rue | Grande Rue de la Guillotière | grande-rue-de-la-guillotiere
-234 m | lieu à 24 m | Les Petits Chaperons Rouges | les-petits-chaperons-rouges
-319 m | lieu à 17 m | Crèche Grain d’Orge | creche-grain-d-orge
-325 m | lieu à 29 m | Le Bellini | le-bellini
-355 m | rue | Rue Pauline Kergomard | rue-pauline-kergomard
-374 m | lieu à 88 m | École primaire Jean-Pierre Veyet | ecole-primaire-jean-pierre-veyet
-374 m | lieu à 68 m | Groupe scolaire Jean-Pierre Veyet | groupe-scolaire-jean-pierre-veyet
-430 m | rue | Rue Tourville | rue-tourville
-435 m | rue | Rue André Philip | rue-andre-philip
-445 m | rue | Place Stalingrad | place-stalingrad
-475 m | lieu à 33 m | Arbre de vie | arbre-de-vie
-475 m | rue | Rue de l'Abbé Boisard | rue-de-l-abbe-boisard
-560 m | rue | Rue Garibaldi | rue-garibaldi
-675 m | rue | Rue Victorien Sardou | rue-victorien-sardou
-685 m | rue | Rue Domer | rue-domer
-765 m | rue | Ruelle du Grand Casernement | ruelle-du-grand-casernement
-800 m | rue | Esplanade Sardou | esplanade-sardou
-826 m | lieu à 37 m | École primaire Julie-Victoire Daubié | ecole-primaire-julie-victoire-daubie
-862 m | lieu à 26 m | Crèche Blandan | creche-blandan
+position | type | nom | virage en y entrant | identifiant proposé
+0 m | rue | Rue de Créqui | tout droit (on la croise ou on y entre sans tourner) | rue-de-crequi
+0 m | rue | Rue Alphonse Daudet | tout droit (on la croise ou on y entre sans tourner) | rue-alphonse-daudet
+0 m | lieu à 67 m | École primaire privée Notre-Dame Saint-Joseph |  | ecole-primaire-privee-notre-dame-saint-joseph
+130 m | rue | Rue Rachais | à droite | rue-rachais
+130 m | rue | Rue Duguesclin | à droite | rue-duguesclin
+135 m | lieu à 44 m | Neveh Chalom Synagogue |  | neveh-chalom-synagogue
+194 m | lieu à 42 m | L'Appart |  | l-appart
+225 m | rue | Grande Rue de la Guillotière | à gauche | grande-rue-de-la-guillotiere
+234 m | lieu à 24 m | Les Petits Chaperons Rouges |  | les-petits-chaperons-rouges
+319 m | lieu à 17 m | Crèche Grain d’Orge |  | creche-grain-d-orge
+325 m | lieu à 29 m | Le Bellini |  | le-bellini
+355 m | rue | Rue Pauline Kergomard | à droite | rue-pauline-kergomard
+374 m | lieu à 88 m | École primaire Jean-Pierre Veyet |  | ecole-primaire-jean-pierre-veyet
+374 m | lieu à 68 m | Groupe scolaire Jean-Pierre Veyet |  | groupe-scolaire-jean-pierre-veyet
+430 m | rue | Rue Tourville | tout droit (on la croise ou on y entre sans tourner) | rue-tourville
+435 m | rue | Rue André Philip | tout droit (on la croise ou on y entre sans tourner) | rue-andre-philip
+445 m | rue | Place Stalingrad | tout droit (on la croise ou on y entre sans tourner) | place-stalingrad
+475 m | lieu à 33 m | Arbre de vie |  | arbre-de-vie
+475 m | rue | Rue de l'Abbé Boisard | tout droit (on la croise ou on y entre sans tourner) | rue-de-l-abbe-boisard
+560 m | rue | Rue Garibaldi | tout droit (on la croise ou on y entre sans tourner) | rue-garibaldi
+675 m | rue | Rue Victorien Sardou | légèrement à droite | rue-victorien-sardou
+685 m | rue | Rue Domer | légèrement à droite | rue-domer
+765 m | rue | Ruelle du Grand Casernement | tout droit (on la croise ou on y entre sans tourner) | ruelle-du-grand-casernement
+800 m | rue | Esplanade Sardou | légèrement à droite | esplanade-sardou
+826 m | lieu à 37 m | École primaire Julie-Victoire Daubié |  | ecole-primaire-julie-victoire-daubie
+862 m | lieu à 26 m | Crèche Blandan |  | creche-blandan
+
+### Virages (Aller)
+
+position | virage | rue où l'on se trouve juste après
+140 m | à droite (81°) | Rue Rachais
+235 m | à gauche (97°) | Grande Rue de la Guillotière
+355 m | à droite (68°) | Rue Pauline Kergomard
+385 m | légèrement à gauche (37°) | Rue Pauline Kergomard
+685 m | légèrement à droite (59°) | Rue Domer
+825 m | légèrement à droite (58°) | Esplanade Sardou
+855 m | légèrement à gauche (38°) | Esplanade Sardou
+985 m | légèrement à droite (40°) | Esplanade Sardou
+1040 m | à gauche (93°) | Esplanade Sardou
+1080 m | à droite (81°) | Esplanade Sardou
 
 ## Retour (1278 m)
 
-position | type | nom | identifiant proposé
-192 m | lieu à 93 m | Etablissement scolaire provisoire | etablissement-scolaire-provisoire
-290 m | rue | Esplanade Blandan | esplanade-blandan
-390 m | rue | Esplanade Repos | esplanade-repos
-460 m | rue | Rue du Repos | rue-du-repos
-470 m | rue | Ruelle du Grand Casernement | ruelle-du-grand-casernement-retour
-486 m | lieu à 44 m | Mosquée El Oulfa | mosquee-el-oulfa
-535 m | rue | Rue Garibaldi | rue-garibaldi-retour
-575 m | rue | Rue du Sauveur | rue-du-sauveur
-592 m | lieu à 43 m | Resto’U La Madeleine | resto-u-la-madeleine
-633 m | lieu à 23 m | Gymnase de la Guillotière | gymnase-de-la-guillotiere
-705 m | rue | Rue Domer | rue-domer-retour
-785 m | rue | Rue de la Madeleine | rue-de-la-madeleine
-880 m | lieu à 67 m | Collège privé Saint-Louis de la Guillotière | college-prive-saint-louis-de-la-guillotiere
-910 m | rue | Rue du Béguin | rue-du-beguin
-915 m | rue | Place Saint-Louis | place-saint-louis
-945 m | rue | Rue de la Thibaudière | rue-de-la-thibaudiere
-1005 m | rue | Rue Montesquieu | rue-montesquieu
-1085 m | rue | Rue Saint-Michel | rue-saint-michel
-1128 m | lieu à 24 m | Église Notre-Dame Saint-Louis | eglise-notre-dame-saint-louis
-1155 m | rue | Rue de Créqui | rue-de-crequi-retour
-1155 m | rue | Grande Rue de la Guillotière | grande-rue-de-la-guillotiere-retour
-1183 m | lieu à 68 m | Paroisses de la Guillotière | paroisses-de-la-guillotiere
-1224 m | lieu à 63 m | École primaire privée Notre-Dame Saint-Joseph | ecole-primaire-privee-notre-dame-saint-joseph
-1255 m | rue | Rue Alphonse Daudet | rue-alphonse-daudet-retour
+position | type | nom | virage en y entrant | identifiant proposé
+192 m | lieu à 93 m | Etablissement scolaire provisoire |  | etablissement-scolaire-provisoire
+290 m | rue | Esplanade Blandan | à droite | esplanade-blandan
+390 m | rue | Esplanade Repos | à gauche | esplanade-repos
+460 m | rue | Rue du Repos | tout droit (on la croise ou on y entre sans tourner) | rue-du-repos
+470 m | rue | Ruelle du Grand Casernement | tout droit (on la croise ou on y entre sans tourner) | ruelle-du-grand-casernement-retour
+486 m | lieu à 44 m | Mosquée El Oulfa |  | mosquee-el-oulfa
+535 m | rue | Rue Garibaldi | tout droit (on la croise ou on y entre sans tourner) | rue-garibaldi-retour
+575 m | rue | Rue du Sauveur | à droite | rue-du-sauveur
+592 m | lieu à 43 m | Resto’U La Madeleine |  | resto-u-la-madeleine
+633 m | lieu à 23 m | Gymnase de la Guillotière |  | gymnase-de-la-guillotiere
+705 m | rue | Rue Domer | tout droit (on la croise ou on y entre sans tourner) | rue-domer-retour
+785 m | rue | Rue de la Madeleine | légèrement à droite | rue-de-la-madeleine
+880 m | lieu à 67 m | Collège privé Saint-Louis de la Guillotière |  | college-prive-saint-louis-de-la-guillotiere
+910 m | rue | Rue du Béguin | tout droit (on la croise ou on y entre sans tourner) | rue-du-beguin
+915 m | rue | Place Saint-Louis | tout droit (on la croise ou on y entre sans tourner) | place-saint-louis
+945 m | rue | Rue de la Thibaudière | tout droit (on la croise ou on y entre sans tourner) | rue-de-la-thibaudiere
+1005 m | rue | Rue Montesquieu | tout droit (on la croise ou on y entre sans tourner) | rue-montesquieu
+1085 m | rue | Rue Saint-Michel | tout droit (on la croise ou on y entre sans tourner) | rue-saint-michel
+1128 m | lieu à 24 m | Église Notre-Dame Saint-Louis |  | eglise-notre-dame-saint-louis
+1155 m | rue | Rue de Créqui | tout droit (on la croise ou on y entre sans tourner) | rue-de-crequi-retour
+1155 m | rue | Grande Rue de la Guillotière | tout droit (on la croise ou on y entre sans tourner) | grande-rue-de-la-guillotiere-retour
+1183 m | lieu à 68 m | Paroisses de la Guillotière |  | paroisses-de-la-guillotiere
+1224 m | lieu à 63 m | École primaire privée Notre-Dame Saint-Joseph |  | ecole-primaire-privee-notre-dame-saint-joseph
+1255 m | rue | Rue Alphonse Daudet | légèrement à gauche | rue-alphonse-daudet-retour
+
+### Virages (Retour)
+
+position | virage | rue où l'on se trouve juste après
+30 m | à gauche (84°) | ?
+65 m | à gauche (81°) | ?
+130 m | à droite (76°) | ?
+190 m | à gauche (65°) | ?
+270 m | à droite (90°) | Esplanade Blandan
+320 m | à droite (129°) | Esplanade Blandan
+375 m | à gauche (89°) | Esplanade Repos
+595 m | à droite (80°) | Rue du Sauveur
+795 m | légèrement à droite (45°) | Rue de la Madeleine
+1255 m | légèrement à gauche (40°) | Rue Alphonse Daudet
 
 ## À copier dans walk.mjs (ne garder que les lieux dont parle le texte)
 
