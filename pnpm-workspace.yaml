@@ -1,5 +1,8 @@
 overrides:
   postcss: "^8.5.23"
+  # Faille GHSA-27r3-jxmh-p828 (via shadcn > @modelcontextprotocol/sdk > express).
+  # À retirer quand shadcn embarquera body-parser >= 2.4.0.
+  "body-parser@>=2.0.0 <2.4.0": "^2.4.0"
 allowBuilds:
   msw: true
   sharp: true
