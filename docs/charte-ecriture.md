@@ -37,12 +37,16 @@ Chaque rue, chaque lieu suit le même déroulé :
 - **Répéter** volontairement un mot-clé plutôt que de varier les synonymes : l’auditeur suit mieux.
 - **Questions** et **invitations à regarder** : elles donnent du rythme, et de la mélodie à la voix de synthèse.
 - **Pas de parenthèses** ni de listes à l’oral : elles ne s’entendent pas.
-- Noms propres difficiles : les noter dans le lexique de prononciation.
+- **Situer tout nom qui ne parle pas à tout le monde** : un journal, une ville, une institution. *« Le Progrès, le grand journal régional de Lyon », « Riom, près de Clermont-Ferrand ».*
+- **Pas de sigle à l’oral sans explication** : *« le FLN, le Front de libération nationale »*.
+- **Prononciation** : un mot que la voix lit mal (relevé à l’écoute) entre dans la liste `PRONONCIATIONS` de `scripts/walks/export-audio-text.mjs`, réécrit comme il se dit (« Gestapo » devient « Guestapo », un sigle est épelé). Les numéros des rois et des papes sont lus en toutes lettres automatiquement.
 - Pas de tiret cadratin. Apostrophe typographique.
 
 ## 5. Le calage sur la marche
 
-- Vitesse de marche : 4,5 km/h. Vitesse de lecture : environ 145 mots par minute (mesurée sur les audios déjà fabriqués : de 133 à 156 selon les textes).
+- Vitesse de marche : 4,5 km/h, feux compris (confirmé par la marche test de Montluc : 1 212 m en 16 minutes). Vitesse de lecture : environ 145 mots par minute (mesurée sur les audios déjà fabriqués : de 133 à 156 selon les textes).
+- **Directions par rapport à la marche** : à gauche, à droite, tout droit, « dans la direction où vous marchez » ; jamais nord, sud, est ou ouest. À chaque changement de rue, dire où tourner (colonne « virage » et liste des virages dans `reperes.txt`).
+- **Quand il n’y a rien à raconter sur un tronçon**, dans cet ordre : chercher d’autres sources ; développer un sujet voisin, avant ou après ; en dernier recours, une pause en marchant : *« Mettez l’audio sur pause, et reprenez l’écoute au coin de la rue X et de la rue Y. »* (repère `{attendre}` sur le paragraphe qui suit).
 - Pour chaque rue : nombre de mots ≈ minutes de marche × 145 (outil : `scripts/walks/streets-along-route.mjs`).
 - Le texte d’une rue est entendu **dans cette rue** : on ne parle pas d’un bâtiment déjà dépassé.
 - **Mise en espace** : un paragraphe qui parle d’un lieu commence par un repère `{@identifiant}`, déclaré avec ses coordonnées dans `anchors` (walk.mjs). Autres repères : `{arrêt}` (on demande de s’arrêter pour écouter), `{reprise}` (on repart), `{attendre}` (l’audio a été mis sur pause jusqu’à ce lieu). Les repères ne sont ni affichés, ni lus, ni enregistrés en base. Coordonnées proposées par `node scripts/walks/anchors-along-route.mjs <slug>` ; contrôle par `node scripts/walks/mise-en-espace.mjs <slug>`, qui dit pour chaque paragraphe où l’on se trouve quand il commence (trop tôt, trop tard, ordre inversé) et écrit `mise-en-espace.md` dans le dossier de la balade.
@@ -52,6 +56,8 @@ Chaque rue, chaque lieu suit le même déroulé :
 
 - Uniquement ce qui se voit **depuis la rue** : façades, plaques, toits, angles. Si l’on ne voit pas grand-chose, dire ce que l’on longe (« derrière ce mur, il y avait… »).
 - Repérer en chemin ce qui mérite un arrêt : monuments, plaques, écoles, œuvres (outil : `scripts/walks/pois-along-route.mjs`).
+- **Vérifier le tracé sur la carte avant d’écrire** : la rue réellement suivie (et non une rue parallèle), aucun passage à travers un bâtiment ou une cour privée.
+- **Un détail visible pris dans OpenStreetMap ou Wikipédia** (plaque, inscription, sculpture) peut être faux ou avoir disparu. Tant que l’autrice ne l’a pas vu, son paragraphe porte le repère `{vérifier}` : le document de relecture affiche « À vérifier sur place », et on le vérifie pendant la marche test.
 
 ## 7. Avant de fabriquer l’audio
 
@@ -59,8 +65,16 @@ Chaque rue, chaque lieu suit le même déroulé :
 - [ ] Pas plus de deux dates par histoire.
 - [ ] Chaque arrêt a son accroche et sa transition.
 - [ ] La longueur de chaque rue correspond à son temps de marche.
+- [ ] Le tracé a été vérifié sur la carte.
+- [ ] Chaque changement de rue dit où tourner.
+- [ ] Pas de sigle sans explication ; les mots difficiles sont dans la liste de prononciations.
 - [ ] Le rapport de mise en espace ne signale plus de problème (ou ceux qui restent sont assumés).
 - [ ] Le texte a été lu à voix haute et validé par l’autrice.
+
+## 8. Après la fabrication de l’audio
+
+- Le script de fabrication refait automatiquement les morceaux mal reconnus ou anormalement lents (bruit ou long silence probable), puis liste à la fin ceux qui restent douteux : les réécouter.
+- **Marche test** : noter l’heure de départ, quelques heures de passage, l’heure d’arrivée, et chaque décalage entendu (« le numéro 150 est annoncé alors que je suis au 120 »). Vérifier les paragraphes « À vérifier sur place ». On corrige ensuite avec l’outil de mise en espace.
 
 ## Exemple
 

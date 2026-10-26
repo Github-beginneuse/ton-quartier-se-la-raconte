@@ -1,11 +1,12 @@
 // Écrit le document de relecture d'une balade : scripts/walks/<slug>/relecture.md, le texte tel
 // qu'il sera affiché et lu (repères de mise en espace retirés), sans les sources.
+// Un paragraphe marqué {vérifier} est précédé de « À vérifier sur place ».
 //
 //   node scripts/walks/relecture.mjs <slug>
 
 import { writeFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
-import { stripAnchors } from "./anchors.mjs";
+import { readTags } from "./anchors.mjs";
 
 const slug = process.argv[2];
 if (!slug) {
@@ -18,11 +19,15 @@ const { walk } = await import(pathToFileURL(toPath(new URL("walk.mjs", dir))).hr
 
 // "## Rue X" devient un sous-titre de niveau 3, sous les titres des trois parties.
 const part = (text) =>
-  stripAnchors(text)
+  text
     .split(/\n\s*\n/)
     .map((p) => p.trim())
     .filter(Boolean)
-    .map((p) => (p.startsWith("## ") ? `### ${p.slice(3)}` : p))
+    .map((p) => {
+      const { text: corps, verify } = readTags(p);
+      if (corps.startsWith("## ")) return `### ${corps.slice(3)}`;
+      return verify ? `**À vérifier sur place.** ${corps}` : corps;
+    })
     .join("\n\n");
 
 const md = [
