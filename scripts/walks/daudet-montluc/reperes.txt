@@ -1,0 +1,125 @@
+## Aller (1212 m)
+
+position | type | nom | identifiant proposé
+0 m | rue | Rue de Créqui | rue-de-crequi
+0 m | rue | Rue Alphonse Daudet | rue-alphonse-daudet
+0 m | lieu à 67 m | École primaire privée Notre-Dame Saint-Joseph | ecole-primaire-privee-notre-dame-saint-joseph
+86 m | lieu à 58 m | L'Appart | l-appart
+125 m | rue | Rue Duguesclin | rue-duguesclin
+145 m | rue | Rue Rachais | rue-rachais
+161 m | lieu à 11 m | Neveh Chalom Synagogue | neveh-chalom-synagogue
+204 m | lieu à 44 m | institut culturel du judaïsme | institut-culturel-du-judaisme
+270 m | rue | Rue André Philip | rue-andre-philip
+335 m | rue | Cours Gambetta | cours-gambetta
+340 m | rue | Garibaldi - Gambetta | garibaldi-gambetta
+385 m | rue | Rue Garibaldi | rue-garibaldi
+443 m | lieu à 32 m | Musée des Moulages | musee-des-moulages
+520 m | rue | Rue Victorien Sardou | rue-victorien-sardou
+545 m | rue | Avenue Jules Jusserand | avenue-jules-jusserand
+635 m | rue | Allée du Parc | allee-du-parc
+655 m | rue | Rue de l'Abbé Boisard | rue-de-l-abbe-boisard
+670 m | rue | Rue Nicolaï | rue-nicolai
+783 m | lieu à 45 m | Missions Africaines | missions-africaines
+800 m | rue | Rue Pierre Robin | rue-pierre-robin
+854 m | lieu à 89 m | Lycée général privé Chevreul | lycee-general-prive-chevreul
+894 m | lieu à 70 m | Collège Chevreul-Lestonnac | college-chevreul-lestonnac
+894 m | lieu à 64 m | École primaire privée Chevreul - Lestonnac | ecole-primaire-privee-chevreul-lestonnac
+895 m | rue | Boulevard Vivier-Merle | boulevard-vivier-merle
+905 m | rue | Tunnel des Tchécoslovaques | tunnel-des-tchecoslovaques
+915 m | rue | Cours Albert Thomas | cours-albert-thomas
+970 m | rue | Rue du Général Mouton-Duvernet | rue-du-general-mouton-duvernet
+977 m | lieu à 54 m | Fresque "Montluc - Jean Moulin" | fresque-montluc-jean-moulin
+1010 m | rue | Rue du Dauphiné | rue-du-dauphine
+1135 m | rue | Rue Jeanne Hachette | rue-jeanne-hachette
+1212 m | lieu à 42 m | Mémorial National de la Prison de Montluc | memorial-national-de-la-prison-de-montluc
+
+## Retour (1212 m)
+
+position | type | nom | identifiant proposé
+0 m | rue | Rue Jeanne Hachette | rue-jeanne-hachette-retour
+0 m | lieu à 42 m | Mémorial National de la Prison de Montluc | memorial-national-de-la-prison-de-montluc
+70 m | rue | Rue du Général Mouton-Duvernet | rue-du-general-mouton-duvernet-retour
+180 m | rue | Rue du Dauphiné | rue-du-dauphine-retour
+230 m | rue | Cours Albert Thomas | cours-albert-thomas-retour
+235 m | lieu à 54 m | Fresque "Montluc - Jean Moulin" | fresque-montluc-jean-moulin
+270 m | rue | Boulevard Vivier-Merle | boulevard-vivier-merle-retour
+280 m | rue | Tunnel des Tchécoslovaques | tunnel-des-tchecoslovaques-retour
+295 m | rue | Cours Gambetta | cours-gambetta-retour
+318 m | lieu à 70 m | Collège Chevreul-Lestonnac | college-chevreul-lestonnac
+318 m | lieu à 64 m | École primaire privée Chevreul - Lestonnac | ecole-primaire-privee-chevreul-lestonnac
+357 m | lieu à 89 m | Lycée général privé Chevreul | lycee-general-prive-chevreul
+395 m | rue | Rue Pierre Robin | rue-pierre-robin-retour
+429 m | lieu à 45 m | Missions Africaines | missions-africaines
+485 m | rue | Rue de l'Abbé Boisard | rue-de-l-abbe-boisard-retour
+510 m | rue | Rue Nicolaï | rue-nicolai-retour
+560 m | rue | Allée du Parc | allee-du-parc-retour
+625 m | rue | Avenue Jules Jusserand | avenue-jules-jusserand-retour
+665 m | rue | Rue Victorien Sardou | rue-victorien-sardou-retour
+769 m | lieu à 32 m | Musée des Moulages | musee-des-moulages
+780 m | rue | Rue Garibaldi | rue-garibaldi-retour
+780 m | rue | Garibaldi - Gambetta | garibaldi-gambetta-retour
+880 m | rue | Rue Rachais | rue-rachais-retour
+910 m | rue | Rue André Philip | rue-andre-philip-retour
+1007 m | lieu à 44 m | institut culturel du judaïsme | institut-culturel-du-judaisme
+1051 m | lieu à 11 m | Neveh Chalom Synagogue | neveh-chalom-synagogue
+1060 m | rue | Rue Duguesclin | rue-duguesclin-retour
+1080 m | rue | Rue Alphonse Daudet | rue-alphonse-daudet-retour
+1126 m | lieu à 58 m | L'Appart | l-appart
+1195 m | rue | Rue de Créqui | rue-de-crequi-retour
+1212 m | lieu à 67 m | École primaire privée Notre-Dame Saint-Joseph | ecole-primaire-privee-notre-dame-saint-joseph
+
+## À copier dans walk.mjs (ne garder que les lieux dont parle le texte)
+
+export const anchors = {
+  "rue-de-crequi": { label: "Rue de Créqui", lat: 45.751722, lng: 4.848997 },
+  "rue-alphonse-daudet": { label: "Rue Alphonse Daudet", lat: 45.751722, lng: 4.848997 },
+  "ecole-primaire-privee-notre-dame-saint-joseph": { label: "École primaire privée Notre-Dame Saint-Joseph", lat: 45.751765, lng: 4.848135 },
+  "l-appart": { label: "L'Appart", lat: 45.751014, lng: 4.849701 },
+  "rue-duguesclin": { label: "Rue Duguesclin", lat: 45.751381, lng: 4.850452 },
+  "rue-rachais": { label: "Rue Rachais", lat: 45.751437, lng: 4.850696 },
+  "neveh-chalom-synagogue": { label: "Neveh Chalom Synagogue", lat: 45.751516, lng: 4.850884 },
+  "institut-culturel-du-judaisme": { label: "institut culturel du judaïsme", lat: 45.751812, lng: 4.851126 },
+  "rue-andre-philip": { label: "Rue André Philip", lat: 45.751631, lng: 4.852110 },
+  "cours-gambetta": { label: "Cours Gambetta", lat: 45.751735, lng: 4.852887 },
+  "garibaldi-gambetta": { label: "Garibaldi - Gambetta", lat: 45.751741, lng: 4.852951 },
+  "rue-garibaldi": { label: "Rue Garibaldi", lat: 45.751569, lng: 4.853473 },
+  "musee-des-moulages": { label: "Musée des Moulages", lat: 45.751593, lng: 4.854312 },
+  "rue-victorien-sardou": { label: "Rue Victorien Sardou", lat: 45.751037, lng: 4.855035 },
+  "avenue-jules-jusserand": { label: "Avenue Jules Jusserand", lat: 45.750931, lng: 4.855318 },
+  "allee-du-parc": { label: "Allée du Parc", lat: 45.750575, lng: 4.856359 },
+  "rue-de-l-abbe-boisard": { label: "Rue de l'Abbé Boisard", lat: 45.750495, lng: 4.856591 },
+  "rue-nicolai": { label: "Rue Nicolaï", lat: 45.750441, lng: 4.856767 },
+  "missions-africaines": { label: "Missions Africaines", lat: 45.749841, lng: 4.857796 },
+  "rue-pierre-robin": { label: "Rue Pierre Robin", lat: 45.750141, lng: 4.858241 },
+  "lycee-general-prive-chevreul": { label: "Lycée général privé Chevreul", lat: 45.749167, lng: 4.858405 },
+  "college-chevreul-lestonnac": { label: "Collège Chevreul-Lestonnac", lat: 45.749195, lng: 4.858957 },
+  "ecole-primaire-privee-chevreul-lestonnac": { label: "École primaire privée Chevreul - Lestonnac", lat: 45.749208, lng: 4.859186 },
+  "boulevard-vivier-merle": { label: "Boulevard Vivier-Merle", lat: 45.749781, lng: 4.859317 },
+  "tunnel-des-tchecoslovaques": { label: "Tunnel des Tchécoslovaques", lat: 45.749782, lng: 4.859438 },
+  "cours-albert-thomas": { label: "Cours Albert Thomas", lat: 45.749753, lng: 4.859560 },
+  "rue-du-general-mouton-duvernet": { label: "Rue du Général Mouton-Duvernet", lat: 45.749537, lng: 4.860194 },
+  "fresque-montluc-jean-moulin": { label: "Fresque 'Montluc - Jean Moulin'", lat: 45.749353, lng: 4.860912 },
+  "rue-du-dauphine": { label: "Rue du Dauphiné", lat: 45.749824, lng: 4.860378 },
+  "rue-jeanne-hachette": { label: "Rue Jeanne Hachette", lat: 45.750743, lng: 4.860886 },
+  "memorial-national-de-la-prison-de-montluc": { label: "Mémorial National de la Prison de Montluc", lat: 45.750366, lng: 4.861876 },
+  "rue-jeanne-hachette-retour": { label: "Rue Jeanne Hachette", lat: 45.750744, lng: 4.861865 },
+  "rue-du-general-mouton-duvernet-retour": { label: "Rue du Général Mouton-Duvernet", lat: 45.750748, lng: 4.860965 },
+  "rue-du-dauphine-retour": { label: "Rue du Dauphiné", lat: 45.750016, lng: 4.860429 },
+  "cours-albert-thomas-retour": { label: "Cours Albert Thomas", lat: 45.749583, lng: 4.860285 },
+  "boulevard-vivier-merle-retour": { label: "Boulevard Vivier-Merle", lat: 45.749655, lng: 4.859872 },
+  "tunnel-des-tchecoslovaques-retour": { label: "Tunnel des Tchécoslovaques", lat: 45.749698, lng: 4.859759 },
+  "cours-gambetta-retour": { label: "Cours Gambetta", lat: 45.749748, lng: 4.859581 },
+  "rue-pierre-robin-retour": { label: "Rue Pierre Robin", lat: 45.750072, lng: 4.858433 },
+  "rue-de-l-abbe-boisard-retour": { label: "Rue de l'Abbé Boisard", lat: 45.750420, lng: 4.857385 },
+  "rue-nicolai-retour": { label: "Rue Nicolaï", lat: 45.750365, lng: 4.857102 },
+  "allee-du-parc-retour": { label: "Allée du Parc", lat: 45.750508, lng: 4.856553 },
+  "avenue-jules-jusserand-retour": { label: "Avenue Jules Jusserand", lat: 45.750766, lng: 4.855801 },
+  "rue-victorien-sardou-retour": { label: "Rue Victorien Sardou", lat: 45.750925, lng: 4.855338 },
+  "rue-garibaldi-retour": { label: "Rue Garibaldi", lat: 45.751378, lng: 4.854007 },
+  "garibaldi-gambetta-retour": { label: "Garibaldi - Gambetta", lat: 45.751378, lng: 4.854007 },
+  "rue-rachais-retour": { label: "Rue Rachais", lat: 45.751731, lng: 4.852845 },
+  "rue-andre-philip-retour": { label: "Rue André Philip", lat: 45.751695, lng: 4.852461 },
+  "rue-duguesclin-retour": { label: "Rue Duguesclin", lat: 45.751393, lng: 4.850738 },
+  "rue-alphonse-daudet-retour": { label: "Rue Alphonse Daudet", lat: 45.751391, lng: 4.850537 },
+  "rue-de-crequi-retour": { label: "Rue de Créqui", lat: 45.751727, lng: 4.849157 },
+};

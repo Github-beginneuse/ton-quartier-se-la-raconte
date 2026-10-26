@@ -39,7 +39,7 @@ Daudet est surtout connu pour d’autres textes : les « Lettres de mon moulin �
 
 ## Rue Rachais
 
-Vous voici rue Rachais. Vous allez la suivre sur environ 240 mètres, soit trois minutes de marche. C’est le moment de regarder le quartier que vous traversez : la Guillotière.
+{@rue-rachais} Vous voici rue Rachais. Vous allez la suivre sur environ 240 mètres, soit trois minutes de marche. C’est le moment de regarder le quartier que vous traversez : la Guillotière.
 
 Pendant des siècles, la Guillotière n’est pas Lyon. C’est un faubourg, né au Moyen Âge au bout du pont qui franchit le Rhône, sur la route de Chambéry et de l’Italie. Un faubourg de cabaretiers et d’aubergistes, où s’arrêtent les voyageurs. Pendant longtemps, ce pont est le seul passage sur le Rhône : la Guillotière est donc la grande porte d’entrée de Lyon par l’est. Elle est même disputée entre le Lyonnais et le Dauphiné.
 
@@ -49,45 +49,45 @@ Après la Révolution, en 1793, la Guillotière devient une commune à part enti
 
 C’est aussi un quartier d’arrivées successives : des Italiens au XIXe siècle, puis des habitants venus du Maghreb, de Turquie, d’Asie et d’Afrique subsaharienne.
 
-Au bout de la rue Rachais, un grand bâtiment fait le lien avec le cours Gambetta. C’est une ancienne usine de bonneterie, la maison Revel. Depuis 1999, elle abrite le musée des Moulages de l’université Lumière Lyon 2 : environ 2 000 copies en plâtre de sculptures antiques, médiévales et modernes, qui servaient autrefois à enseigner l’histoire de l’art. Après des travaux, le musée a rouvert en mars 2019 avec une entrée directe sur le cours Gambetta.
+{@musee-moulages} Au bout de la rue Rachais, un grand bâtiment fait le lien avec le cours Gambetta. C’est une ancienne usine de bonneterie, la maison Revel. Depuis 1999, elle abrite le musée des Moulages de l’université Lumière Lyon 2 : environ 2 000 copies en plâtre de sculptures antiques, médiévales et modernes, qui servaient autrefois à enseigner l’histoire de l’art. Après des travaux, le musée a rouvert en mars 2019 avec une entrée directe sur le cours Gambetta.
 
 ## Rue Garibaldi
 
-Vous passez par la rue Garibaldi. Giuseppe Garibaldi naît à Nice le 4 juillet 1807. Il est l’un des pères de l’unité italienne, célèbre pour l’expédition des Mille en 1860. On l’oublie souvent : il s’est aussi battu pour la France, à la tête de l’armée des Vosges en 1870 et 1871, et il a été député français pendant une quinzaine de jours, en février 1871.
+{@rue-garibaldi} Vous passez par la rue Garibaldi. Giuseppe Garibaldi naît à Nice le 4 juillet 1807. Il est l’un des pères de l’unité italienne, célèbre pour l’expédition des Mille en 1860. On l’oublie souvent : il s’est aussi battu pour la France, à la tête de l’armée des Vosges en 1870 et 1871, et il a été député français pendant une quinzaine de jours, en février 1871.
 
 ## Cours Gambetta
 
-Vous voici sur le cours Gambetta. Vous allez le suivre sur près de 500 mètres, environ six minutes et demie. Ouvrez l’œil : vous marchez sur une frontière. Le cours sépare le 3e arrondissement, d’un côté, et le 7e, de l’autre.
+{@cours-gambetta} Vous voici sur le cours Gambetta. Vous allez le suivre sur près de 500 mètres, environ six minutes et demie. Ouvrez l’œil : vous marchez sur une frontière. Le cours sépare le 3e arrondissement, d’un côté, et le 7e, de l’autre.
 
 Ce grand axe n’a pas toujours existé. Au début du XIXe siècle, on comble peu à peu une partie du pont de la Guillotière : une arche en 1815, six autres en 1833. Sur les terrains ainsi gagnés, on trace en 1840 une avenue, le « cours des Brosses ». À partir de 1854, on décide de la prolonger vers l’est. Le chantier est long et coûteux. Il n’atteint la voie ferrée qu’en 1870. En 1876, le cours prend son nom actuel. Dans les années 1880, il est encore prolongé : ce dernier tronçon deviendra le cours Albert-Thomas, que vous prendrez tout à l’heure. Le cours a porté d’autres noms : cours d’Austerlitz, et il a aussi été la route nationale 6.
 
 Léon Gambetta, maintenant. Il naît à Cahors le 2 avril 1838. Le 4 septembre 1870, il proclame le retour de la République depuis l’Hôtel de ville de Paris. Le 7 octobre, alors que Paris est assiégé, Gambetta quitte la capitale en ballon. Il devient président du Conseil, l’équivalent de notre Premier ministre, du 14 novembre 1881 au 30 janvier 1882. Il meurt quelques mois plus tard, le 31 décembre 1882, à Sèvres. Il avait 44 ans. La même année, le 2 juin 1882, était mort Garibaldi, dont vous venez de croiser la rue : deux rues voisines, deux hommes disparus la même année.
 
-Continuez tout droit. Au numéro 150, sur votre chemin, se trouve le siège de la Société des missions africaines. C’est une communauté missionnaire catholique, fondée à Lyon en 1856 par Melchior de Marion-Brésillac. Elle a longtemps abrité un musée africain : il a commencé en 1861 par une simple salle et a fini par réunir plus de 8 000 objets. Le musée a fermé au public le 27 novembre 2017, faute de financement et de visiteurs. Les lieux accueillent aujourd’hui le Carrefour des cultures africaines.
+{@missions-africaines} Continuez tout droit. Au numéro 150, sur votre chemin, se trouve le siège de la Société des missions africaines. C’est une communauté missionnaire catholique, fondée à Lyon en 1856 par Melchior de Marion-Brésillac. Elle a longtemps abrité un musée africain : il a commencé en 1861 par une simple salle et a fini par réunir plus de 8 000 objets. Le musée a fermé au public le 27 novembre 2017, faute de financement et de visiteurs. Les lieux accueillent aujourd’hui le Carrefour des cultures africaines.
 
-Juste à côté, cherchez le panneau du square Suzanne-Buisson. Retenez ce nom : il nous ramène directement à la prison vers laquelle vous marchez. Suzanne Buisson naît à Paris le 19 septembre 1883. Militante socialiste dès 1905, féministe, elle écrit pendant des années la page des femmes du journal « Le Populaire ». En 1940, elle se réfugie à Lyon et entre dans la Résistance, au sein du mouvement Libération-Sud. Le 1er avril 1944, elle est arrêtée à Lyon. Elle est enfermée à Montluc, au bout de votre chemin, et torturée. Elle ne livre aucun secret. Transférée à Fresnes, puis à Drancy, elle est déportée à Auschwitz le 30 juin 1944. Elle n’en reviendra pas.
+{@square-suzanne-buisson} Juste à côté, cherchez le panneau du square Suzanne-Buisson. Retenez ce nom : il nous ramène directement à la prison vers laquelle vous marchez. Suzanne Buisson naît à Paris le 19 septembre 1883. Militante socialiste dès 1905, féministe, elle écrit pendant des années la page des femmes du journal « Le Populaire ». En 1940, elle se réfugie à Lyon et entre dans la Résistance, au sein du mouvement Libération-Sud. Le 1er avril 1944, elle est arrêtée à Lyon. Elle est enfermée à Montluc, au bout de votre chemin, et torturée. Elle ne livre aucun secret. Transférée à Fresnes, puis à Drancy, elle est déportée à Auschwitz le 30 juin 1944. Elle n’en reviendra pas.
 
 ## Cours Albert-Thomas
 
-Le cours change de nom : vous êtes maintenant sur le cours Albert-Thomas. Albert Thomas naît le 16 juin 1878. Pendant la Première Guerre mondiale, il est ministre de l’Armement. En 1920, il devient le premier directeur du Bureau international du travail, à Genève, poste qu’il occupe jusqu’à sa mort, le 8 mai 1932.
+{@cours-albert-thomas} Le cours change de nom : vous êtes maintenant sur le cours Albert-Thomas. Albert Thomas naît le 16 juin 1878. Pendant la Première Guerre mondiale, il est ministre de l’Armement. En 1920, il devient le premier directeur du Bureau international du travail, à Genève, poste qu’il occupe jusqu’à sa mort, le 8 mai 1932.
 
 ## Rue du Général-Mouton-Duvernet
 
-Tournez dans la rue du Général-Mouton-Duvernet. Sur environ 150 mètres, vous allez longer deux enfermements : un fort, puis une prison.
+{@rue-mouton-duvernet} Tournez dans la rue du Général-Mouton-Duvernet. Sur environ 150 mètres, vous allez longer deux enfermements : un fort, puis une prison.
 
 Le général, d’abord. Régis Barthélemy Mouton-Duvernet naît au Puy-en-Velay le 3 mai 1770. Soldat de la Révolution puis de l’Empire, il est fait baron en 1808. En 1815, pendant les Cent-Jours, quand Napoléon revient au pouvoir, il est nommé gouverneur de Lyon. Il s’oppose au retour du roi, même après Waterloo. Déclaré traître, il se cache pendant près d’un an, puis se rend. Condamné à mort par un conseil de guerre le 15 juillet 1816, il est fusillé à Lyon le 27 juillet 1816, au chemin des Étroits. Une rue au nom d’un homme condamné par la justice militaire, qui mène à une prison militaire.
 
 Repérez aussi, à proximité, le square Élisa-Lemonnier. Élisa Lemonnier, née en 1805, fonde en 1862 la Société pour l’enseignement professionnel des femmes, et ouvre la même année, à Paris, la première école professionnelle pour jeunes filles.
 
-Le long de la rue, les murs que vous voyez sont ceux du fort Montluc, au numéro 5. Il est construit entre 1831 et 1835 et fait partie de la première ceinture de fortifications de Lyon. Il porte le nom de Blaise de Montluc, maréchal de France. À l’origine, il est entouré d’eau et on y entre par un pont de bois. Ses deux bastions font face à l’ennemi et protègent le faubourg de la Guillotière, celui que vous venez de traverser. À l’intérieur, un bâtiment peut loger jusqu’à 600 hommes. Le fort sert ensuite de caserne, puis accueille une compagnie de CRS de 1949 à 1982. Depuis 2007, c’est un hôtel de police.
+{@fort-montluc} Le long de la rue, les murs que vous voyez sont ceux du fort Montluc, au numéro 5. Il est construit entre 1831 et 1835 et fait partie de la première ceinture de fortifications de Lyon. Il porte le nom de Blaise de Montluc, maréchal de France. À l’origine, il est entouré d’eau et on y entre par un pont de bois. Ses deux bastions font face à l’ennemi et protègent le faubourg de la Guillotière, celui que vous venez de traverser. À l’intérieur, un bâtiment peut loger jusqu’à 600 hommes. Le fort sert ensuite de caserne, puis accueille une compagnie de CRS de 1949 à 1982. Depuis 2007, c’est un hôtel de police.
 
-Jetez un œil vers la petite rue du Dauphiné. Le mur d’enceinte de la prison y porte une fresque de près de 200 mètres, peinte par la coopérative lyonnaise CitéCréation et inaugurée en avril 1999. Elle rend hommage à Jean Moulin et aux personnes détenues par la Gestapo de Lyon : on y voit le visage de Jean Moulin, des noms de détenus comme René Leynaud et Eugène Pons, et, en fond, un paysage inspiré du « Champ de blé aux corbeaux » de Van Gogh. Elle se termine par deux enfants, comme un message pour les générations futures.
+{@rue-dauphine} Jetez un œil vers la petite rue du Dauphiné. Le mur d’enceinte de la prison y porte une fresque de près de 200 mètres, peinte par la coopérative lyonnaise CitéCréation et inaugurée en avril 1999. Elle rend hommage à Jean Moulin et aux personnes détenues par la Gestapo de Lyon : on y voit le visage de Jean Moulin, des noms de détenus comme René Leynaud et Eugène Pons, et, en fond, un paysage inspiré du « Champ de blé aux corbeaux » de Van Gogh. Elle se termine par deux enfants, comme un message pour les générations futures.
 
 ## Rue Jeanne-Hachette
 
-Dernière rue : la rue Jeanne-Hachette. Elle porte le nom d’une femme du XVe siècle, Jeanne Laisné. En 1472, Charles le Téméraire, duc de Bourgogne, assiège Beauvais. La ville n’a pas de garnison : ses habitants, hommes et femmes, défendent eux-mêmes les remparts. La tradition raconte que Jeanne frappe d’une hachette un soldat bourguignon qui saute d’une échelle, d’où son surnom. Ce qui est documenté : une lettre du roi Louis XI, en 1474, la nomme et dit qu’elle a pris un étendard bourguignon pendant les assauts.
+{@rue-jeanne-hachette} Dernière rue : la rue Jeanne-Hachette. Elle porte le nom d’une femme du XVe siècle, Jeanne Laisné. En 1472, Charles le Téméraire, duc de Bourgogne, assiège Beauvais. La ville n’a pas de garnison : ses habitants, hommes et femmes, défendent eux-mêmes les remparts. La tradition raconte que Jeanne frappe d’une hachette un soldat bourguignon qui saute d’une échelle, d’où son surnom. Ce qui est documenté : une lettre du roi Louis XI, en 1474, la nomme et dit qu’elle a pris un étendard bourguignon pendant les assauts.
 
-Au numéro 4, vous êtes arrivés : la prison de Montluc.`,
+{@prison} Au numéro 4, vous êtes arrivés : la prison de Montluc.`,
   tour: `Arrêtez-vous devant l’entrée. Le mémorial se visite, mais ce texte ne parle que de ce que vous pouvez voir depuis la rue.
 
 Commencez par les plaques fixées autour de l’entrée. L’une d’elles dit, en substance : « Ici souffrirent sous l’occupation allemande dix mille internés victimes des nazis et de leurs complices. Sept mille succombèrent. L’insurrection populaire, FFI, libéra 950 survivants le 24 août 1944. »
@@ -109,13 +109,13 @@ L’histoire ne s’arrête pas là. Après la guerre, Montluc devient une priso
 La même année, une grande partie du bâtiment est inscrite aux monuments historiques. Le mémorial est inauguré en 2010. Il appartient au ministère des Armées et fait partie des « hauts lieux de la mémoire nationale ». La visite est gratuite : vérifiez les horaires avant de venir.`,
   anecdotes: `## Rue Jeanne-Hachette, puis rue du Général-Mouton-Duvernet
 
-On reprend le même chemin en sens inverse. Cette fois, place aux histoires de ceux qui sont passés derrière ces murs. Avant de partir, retournez-vous une dernière fois vers l’entrée.
+{arrêt} On reprend le même chemin en sens inverse. Cette fois, place aux histoires de ceux qui sont passés derrière ces murs. Avant de partir, retournez-vous une dernière fois vers l’entrée.
 
 Commençons par la fin de l’Occupation, car c’est elle qui explique la plaque des « 950 survivants ». Le 20 août 1944, la police allemande extrait environ 120 détenus de Montluc. On les emmène en deux autocars jusqu’au fort de Côte-Lorette, à Saint-Genis-Laval, au sud de Lyon. Ils y sont abattus par petits groupes, sur ordre de Werner Knab et de Klaus Barbie. La maison où a lieu le massacre est ensuite incendiée, puis dynamitée. Un seul prisonnier, René Wehrlen, parvient à s’échapper. Deux jours plus tard, le cardinal Gerlier, archevêque de Lyon, écrit aux Allemands que ces exécutions sont « indignes d’une civilisation chrétienne ou simplement humaine ».
 
 Il reste alors environ 1 000 prisonniers à Montluc. Pour les protéger, le commissaire de la République Yves Farge fait savoir aux Allemands que toute nouvelle exécution de prisonniers français entraînera celle d’otages allemands détenus par la Résistance. Le soir du 23 août, le préfet remet les clés de la prison à Yves Farge. Le 24, les Allemands quittent les lieux. Montluc est libérée onze jours avant Lyon elle-même, qui ne sera libérée que le 3 septembre 1944.
 
-Remontez la rue du Général-Mouton-Duvernet. Voici maintenant l’histoire la plus étonnante : une évasion. André Devigny est un officier résistant, né en 1916 en Haute-Savoie. Le 17 avril 1943, la Gestapo l’arrête à la gare d’Annemasse. Il est enfermé à Montluc, interrogé jusqu’à la mi-mai, et torturé. Il change plusieurs fois de cellule : la 13, puis la 45, puis la 107. Le 20 août 1943, on lui notifie sa condamnation à mort. Le même jour, un nouveau détenu est placé dans sa cellule. Devigny hésite, puis décide de l’emmener avec lui.
+{@rue-mouton-duvernet-retour}{reprise} Remontez la rue du Général-Mouton-Duvernet. Voici maintenant l’histoire la plus étonnante : une évasion. André Devigny est un officier résistant, né en 1916 en Haute-Savoie. Le 17 avril 1943, la Gestapo l’arrête à la gare d’Annemasse. Il est enfermé à Montluc, interrogé jusqu’à la mi-mai, et torturé. Il change plusieurs fois de cellule : la 13, puis la 45, puis la 107. Le 20 août 1943, on lui notifie sa condamnation à mort. Le même jour, un nouveau détenu est placé dans sa cellule. Devigny hésite, puis décide de l’emmener avec lui.
 
 Car il prépare son évasion depuis des semaines. Pendant environ trois semaines, avec sa cuillère, il a élargi une planche plus tendre de la porte de sa cellule. Il a fabriqué des cordes avec des bandes de vêtements, sa couverture et le fil de fer du sommier, et deux crochets avec l’armature de sa lanterne. Dans la nuit du 24 au 25 août 1943, trois jours avant la date prévue de son exécution, il s’évade.
 
@@ -123,7 +123,7 @@ Son histoire devient un livre, publié en 1956, puis un film. La même année, R
 
 ## Cours Albert-Thomas, puis cours Gambetta
 
-Vous retrouvez le cours Albert-Thomas, puis le cours Gambetta. Pendant ces sept minutes, voici quatre détenus de Montluc, quatre destins.
+{@cours-albert-thomas-retour} Vous retrouvez le cours Albert-Thomas, puis le cours Gambetta. Pendant ces sept minutes, voici quatre détenus de Montluc, quatre destins.
 
 Le premier est Jean Moulin. Ancien préfet, il est devenu le représentant du général de Gaulle en zone libre. Le 27 mai 1943, le Conseil national de la Résistance tient sa première séance, à Paris. Moins d’un mois plus tard, le 21 juin 1943, Jean Moulin est arrêté à Caluire, près de Lyon, pendant une réunion chez le docteur Dugoujon. Il est enfermé à Montluc et conduit chaque jour au siège de la Gestapo, avenue Berthelot, où il est interrogé et torturé par Klaus Barbie. Il est ensuite transféré à Paris. Selon les documents officiels, il meurt le 8 juillet 1943 dans le train qui l’emmène vers l’Allemagne, près de Metz. Ses cendres présumées entrent au Panthéon le 19 décembre 1964.
 
@@ -133,11 +133,11 @@ Le troisième est un historien : Marc Bloch. En 1929, il fonde avec Lucien Febvr
 
 Le quatrième est un poète. Vous avez peut-être vu son nom sur la fresque : René Leynaud. Né à Lyon en 1910, il est journaliste au « Progrès » à partir de 1933. Dans la Résistance, sous le nom de « Clair », il dirige le service de renseignement du mouvement Combat. Un autre membre de Combat loge plusieurs fois chez lui en 1943, dans sa chambre de la rue Vieille-Monnaie : l’écrivain Albert Camus. Le 16 mai 1944, la Milice arrête René Leynaud place Bellecour. Il tente de fuir, il est blessé aux jambes, soigné, puis enfermé à Montluc. Le 13 juin 1944, il fait partie de dix-huit prisonniers emmenés à Villeneuve, dans l’Ain, et fusillés dans un bois. Il avait 33 ans. En 1947, ses poèmes sont publiés chez Gallimard, avec une préface de Camus. Et la rue Vieille-Monnaie, où les deux hommes se retrouvaient, s’appelle aujourd’hui la rue René-Leynaud.
 
-En passant devant le square Suzanne-Buisson, vous savez maintenant que cette femme est passée, elle aussi, par la même prison.
+{@square-suzanne-buisson} En passant devant le square Suzanne-Buisson, vous savez maintenant que cette femme est passée, elle aussi, par la même prison.
 
 ## Rue Garibaldi, puis rue Rachais
 
-Le cinquième destin est collectif. Le 6 avril 1944, premier jour des vacances de Pâques, la Gestapo, sous le commandement de Klaus Barbie, fait une rafle dans la colonie d’enfants d’Izieu. Elle arrête 44 enfants juifs et 7 adultes qui s’occupaient d’eux. Ils sont conduits à Montluc, où ils restent les 6 et 7 avril. Le 7 avril, on les emmène en tramway jusqu’à la gare de Perrache, puis en train vers le camp de Drancy. Aucun des 44 enfants n’a survécu. Une éducatrice de 25 ans, Léa Feldblum, a survécu à Auschwitz.
+{@rue-garibaldi-retour} Le cinquième destin est collectif. Le 6 avril 1944, premier jour des vacances de Pâques, la Gestapo, sous le commandement de Klaus Barbie, fait une rafle dans la colonie d’enfants d’Izieu. Elle arrête 44 enfants juifs et 7 adultes qui s’occupaient d’eux. Ils sont conduits à Montluc, où ils restent les 6 et 7 avril. Le 7 avril, on les emmène en tramway jusqu’à la gare de Perrache, puis en train vers le camp de Drancy. Aucun des 44 enfants n’a survécu. Une éducatrice de 25 ans, Léa Feldblum, a survécu à Auschwitz.
 
 Elle témoignera, des années plus tard, au procès de Klaus Barbie. Car l’histoire de Montluc a une suite. En février 1983, Barbie est extradé de Bolivie vers la France. À la demande du ministre de la Justice, Robert Badinter, il est enfermé quelques jours à Montluc : un geste symbolique, dans la prison où il avait fait enfermer tant de monde. En 1987, au terme de son procès, il est condamné à la réclusion criminelle à perpétuité pour crimes contre l’humanité.
 
@@ -145,11 +145,36 @@ Et Jean de Lattre de Tassigny, l’officier de la plaque ? Après Montluc, il es
 
 ## Rue Alphonse-Daudet
 
-Vous voici revenus rue Alphonse-Daudet. En une quarantaine de minutes, vous avez croisé un écrivain, deux hommes politiques, un révolutionnaire italien, un général fusillé, une femme de Beauvais, et toutes celles et ceux dont les noms restent attachés à une prison.
+{@rue-daudet-retour} Vous voici revenus rue Alphonse-Daudet. En une quarantaine de minutes, vous avez croisé un écrivain, deux hommes politiques, un révolutionnaire italien, un général fusillé, une femme de Beauvais, et toutes celles et ceux dont les noms restent attachés à une prison.
 
 Remarquez une chose : certains noms de rues honorent des personnes célèbres, d’autres des personnes que l’on aurait pu oublier. Suzanne Buisson a un square, à deux pas de la prison où elle a été enfermée. René Leynaud a donné son nom à la rue où il vivait. Un nom de rue, c’est une décision de se souvenir de quelqu’un. Et une invitation, pour celles et ceux qui passent, à se demander qui c’était.
 
 La prochaine fois que vous passerez par ici, vous saurez qui vous accompagne.`,
+};
+
+// Repères de mise en espace : où se trouve ce dont parle un paragraphe marqué {@identifiant}.
+// Rue : point du tracé où on la rencontre. Bâtiment : son centre. Sources : OpenStreetMap
+// (scripts/walks/anchors-along-route.mjs, Nominatim pour le square Suzanne-Buisson).
+// Contrôle : node scripts/walks/mise-en-espace.mjs daudet-montluc
+export const anchors = {
+  // Aller
+  "rue-rachais": { label: "Rue Rachais", lat: 45.751437, lng: 4.850696 },
+  "cours-gambetta": { label: "Cours Gambetta", lat: 45.751735, lng: 4.852887 },
+  "rue-garibaldi": { label: "Rue Garibaldi", lat: 45.751569, lng: 4.853473 },
+  "musee-moulages": { label: "Musée des Moulages", lat: 45.751593, lng: 4.854312 },
+  "missions-africaines": { label: "Missions africaines", lat: 45.749841, lng: 4.857796 },
+  "square-suzanne-buisson": { label: "Square Suzanne-Buisson", lat: 45.750388, lng: 4.857929 },
+  "cours-albert-thomas": { label: "Cours Albert-Thomas", lat: 45.749753, lng: 4.85956 },
+  "rue-mouton-duvernet": { label: "Rue du Général-Mouton-Duvernet", lat: 45.749537, lng: 4.860194 },
+  "rue-dauphine": { label: "Rue du Dauphiné", lat: 45.749824, lng: 4.860378 },
+  "fort-montluc": { label: "Fort Montluc (hôtel de police)", lat: 45.751996, lng: 4.862452 },
+  "rue-jeanne-hachette": { label: "Rue Jeanne-Hachette", lat: 45.750743, lng: 4.860886 },
+  prison: { label: "Prison de Montluc", lat: 45.750366, lng: 4.861876 },
+  // Retour
+  "rue-mouton-duvernet-retour": { label: "Rue du Général-Mouton-Duvernet", lat: 45.750748, lng: 4.860965 },
+  "cours-albert-thomas-retour": { label: "Cours Albert-Thomas", lat: 45.749583, lng: 4.860285 },
+  "rue-garibaldi-retour": { label: "Rue Garibaldi", lat: 45.751378, lng: 4.854007 },
+  "rue-daudet-retour": { label: "Rue Alphonse-Daudet", lat: 45.751391, lng: 4.850537 },
 };
 
 // Lieux numérotés sur la carte, dans l'ordre de passage.

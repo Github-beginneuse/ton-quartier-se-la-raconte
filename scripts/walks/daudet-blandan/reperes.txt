@@ -1,0 +1,111 @@
+## Aller (1109 m)
+
+position | type | nom | identifiant proposé
+0 m | rue | Rue de Créqui | rue-de-crequi
+0 m | rue | Rue Alphonse Daudet | rue-alphonse-daudet
+0 m | lieu à 67 m | École primaire privée Notre-Dame Saint-Joseph | ecole-primaire-privee-notre-dame-saint-joseph
+130 m | rue | Rue Rachais | rue-rachais
+130 m | rue | Rue Duguesclin | rue-duguesclin
+135 m | lieu à 44 m | Neveh Chalom Synagogue | neveh-chalom-synagogue
+194 m | lieu à 42 m | L'Appart | l-appart
+225 m | rue | Grande Rue de la Guillotière | grande-rue-de-la-guillotiere
+234 m | lieu à 24 m | Les Petits Chaperons Rouges | les-petits-chaperons-rouges
+319 m | lieu à 17 m | Crèche Grain d’Orge | creche-grain-d-orge
+325 m | lieu à 29 m | Le Bellini | le-bellini
+355 m | rue | Rue Pauline Kergomard | rue-pauline-kergomard
+374 m | lieu à 88 m | École primaire Jean-Pierre Veyet | ecole-primaire-jean-pierre-veyet
+374 m | lieu à 68 m | Groupe scolaire Jean-Pierre Veyet | groupe-scolaire-jean-pierre-veyet
+430 m | rue | Rue Tourville | rue-tourville
+435 m | rue | Rue André Philip | rue-andre-philip
+445 m | rue | Place Stalingrad | place-stalingrad
+475 m | lieu à 33 m | Arbre de vie | arbre-de-vie
+475 m | rue | Rue de l'Abbé Boisard | rue-de-l-abbe-boisard
+560 m | rue | Rue Garibaldi | rue-garibaldi
+675 m | rue | Rue Victorien Sardou | rue-victorien-sardou
+685 m | rue | Rue Domer | rue-domer
+765 m | rue | Ruelle du Grand Casernement | ruelle-du-grand-casernement
+800 m | rue | Esplanade Sardou | esplanade-sardou
+826 m | lieu à 37 m | École primaire Julie-Victoire Daubié | ecole-primaire-julie-victoire-daubie
+862 m | lieu à 26 m | Crèche Blandan | creche-blandan
+
+## Retour (1278 m)
+
+position | type | nom | identifiant proposé
+192 m | lieu à 93 m | Etablissement scolaire provisoire | etablissement-scolaire-provisoire
+290 m | rue | Esplanade Blandan | esplanade-blandan
+390 m | rue | Esplanade Repos | esplanade-repos
+460 m | rue | Rue du Repos | rue-du-repos
+470 m | rue | Ruelle du Grand Casernement | ruelle-du-grand-casernement-retour
+486 m | lieu à 44 m | Mosquée El Oulfa | mosquee-el-oulfa
+535 m | rue | Rue Garibaldi | rue-garibaldi-retour
+575 m | rue | Rue du Sauveur | rue-du-sauveur
+592 m | lieu à 43 m | Resto’U La Madeleine | resto-u-la-madeleine
+633 m | lieu à 23 m | Gymnase de la Guillotière | gymnase-de-la-guillotiere
+705 m | rue | Rue Domer | rue-domer-retour
+785 m | rue | Rue de la Madeleine | rue-de-la-madeleine
+880 m | lieu à 67 m | Collège privé Saint-Louis de la Guillotière | college-prive-saint-louis-de-la-guillotiere
+910 m | rue | Rue du Béguin | rue-du-beguin
+915 m | rue | Place Saint-Louis | place-saint-louis
+945 m | rue | Rue de la Thibaudière | rue-de-la-thibaudiere
+1005 m | rue | Rue Montesquieu | rue-montesquieu
+1085 m | rue | Rue Saint-Michel | rue-saint-michel
+1128 m | lieu à 24 m | Église Notre-Dame Saint-Louis | eglise-notre-dame-saint-louis
+1155 m | rue | Rue de Créqui | rue-de-crequi-retour
+1155 m | rue | Grande Rue de la Guillotière | grande-rue-de-la-guillotiere-retour
+1183 m | lieu à 68 m | Paroisses de la Guillotière | paroisses-de-la-guillotiere
+1224 m | lieu à 63 m | École primaire privée Notre-Dame Saint-Joseph | ecole-primaire-privee-notre-dame-saint-joseph
+1255 m | rue | Rue Alphonse Daudet | rue-alphonse-daudet-retour
+
+## À copier dans walk.mjs (ne garder que les lieux dont parle le texte)
+
+export const anchors = {
+  "rue-de-crequi": { label: "Rue de Créqui", lat: 45.751722, lng: 4.848997 },
+  "rue-alphonse-daudet": { label: "Rue Alphonse Daudet", lat: 45.751722, lng: 4.848997 },
+  "ecole-primaire-privee-notre-dame-saint-joseph": { label: "École primaire privée Notre-Dame Saint-Joseph", lat: 45.751765, lng: 4.848135 },
+  "rue-rachais": { label: "Rue Rachais", lat: 45.751253, lng: 4.850423 },
+  "rue-duguesclin": { label: "Rue Duguesclin", lat: 45.751253, lng: 4.850423 },
+  "neveh-chalom-synagogue": { label: "Neveh Chalom Synagogue", lat: 45.751516, lng: 4.850884 },
+  "l-appart": { label: "L'Appart", lat: 45.751014, lng: 4.849701 },
+  "grande-rue-de-la-guillotiere": { label: "Grande Rue de la Guillotière", lat: 45.750570, lng: 4.849904 },
+  "les-petits-chaperons-rouges": { label: "Les Petits Chaperons Rouges", lat: 45.750434, lng: 4.849543 },
+  "creche-grain-d-orge": { label: "Crèche Grain d’Orge", lat: 45.750054, lng: 4.850759 },
+  "le-bellini": { label: "Le Bellini", lat: 45.749936, lng: 4.850783 },
+  "rue-pauline-kergomard": { label: "Rue Pauline Kergomard", lat: 45.750082, lng: 4.851271 },
+  "ecole-primaire-jean-pierre-veyet": { label: "École primaire Jean-Pierre Veyet", lat: 45.749471, lng: 4.850346 },
+  "groupe-scolaire-jean-pierre-veyet": { label: "Groupe scolaire Jean-Pierre Veyet", lat: 45.749522, lng: 4.850619 },
+  "rue-tourville": { label: "Rue Tourville", lat: 45.749754, lng: 4.851934 },
+  "rue-andre-philip": { label: "Rue André Philip", lat: 45.749739, lng: 4.851995 },
+  "place-stalingrad": { label: "Place Stalingrad", lat: 45.749719, lng: 4.852119 },
+  "arbre-de-vie": { label: "Arbre de vie", lat: 45.749867, lng: 4.852629 },
+  "rue-de-l-abbe-boisard": { label: "Rue de l'Abbé Boisard", lat: 45.749592, lng: 4.852459 },
+  "rue-garibaldi": { label: "Rue Garibaldi", lat: 45.749109, lng: 4.853307 },
+  "rue-victorien-sardou": { label: "Rue Victorien Sardou", lat: 45.748511, lng: 4.854507 },
+  "rue-domer": { label: "Rue Domer", lat: 45.748465, lng: 4.854618 },
+  "ruelle-du-grand-casernement": { label: "Ruelle du Grand Casernement", lat: 45.747751, lng: 4.854702 },
+  "esplanade-sardou": { label: "Esplanade Sardou", lat: 45.747438, lng: 4.854729 },
+  "ecole-primaire-julie-victoire-daubie": { label: "École primaire Julie-Victoire Daubié", lat: 45.747275, lng: 4.855301 },
+  "creche-blandan": { label: "Crèche Blandan", lat: 45.746870, lng: 4.854419 },
+  "etablissement-scolaire-provisoire": { label: "Etablissement scolaire provisoire", lat: 45.746433, lng: 4.852983 },
+  "esplanade-blandan": { label: "Esplanade Blandan", lat: 45.745574, lng: 4.852311 },
+  "esplanade-repos": { label: "Esplanade Repos", lat: 45.745881, lng: 4.851656 },
+  "rue-du-repos": { label: "Rue du Repos", lat: 45.745920, lng: 4.850854 },
+  "ruelle-du-grand-casernement-retour": { label: "Ruelle du Grand Casernement", lat: 45.745961, lng: 4.850745 },
+  "mosquee-el-oulfa": { label: "Mosquée El Oulfa", lat: 45.745784, lng: 4.850201 },
+  "rue-garibaldi-retour": { label: "Rue Garibaldi", lat: 45.746413, lng: 4.850217 },
+  "rue-du-sauveur": { label: "Rue du Sauveur", lat: 45.746531, lng: 4.849824 },
+  "resto-u-la-madeleine": { label: "Resto’U La Madeleine", lat: 45.746299, lng: 4.849237 },
+  "gymnase-de-la-guillotiere": { label: "Gymnase de la Guillotière", lat: 45.746732, lng: 4.849314 },
+  "rue-domer-retour": { label: "Rue Domer", lat: 45.747322, lng: 4.848868 },
+  "rue-de-la-madeleine": { label: "Rue de la Madeleine", lat: 45.747757, lng: 4.848100 },
+  "college-prive-saint-louis-de-la-guillotiere": { label: "Collège privé Saint-Louis de la Guillotière", lat: 45.748454, lng: 4.848797 },
+  "rue-du-beguin": { label: "Rue du Béguin", lat: 45.748767, lng: 4.847918 },
+  "place-saint-louis": { label: "Place Saint-Louis", lat: 45.748811, lng: 4.847934 },
+  "rue-de-la-thibaudiere": { label: "Rue de la Thibaudière", lat: 45.749054, lng: 4.847937 },
+  "rue-montesquieu": { label: "Rue Montesquieu", lat: 45.749591, lng: 4.848000 },
+  "rue-saint-michel": { label: "Rue Saint-Michel", lat: 45.750308, lng: 4.848077 },
+  "eglise-notre-dame-saint-louis": { label: "Église Notre-Dame Saint-Louis", lat: 45.750654, lng: 4.848383 },
+  "rue-de-crequi-retour": { label: "Rue de Créqui", lat: 45.750927, lng: 4.848174 },
+  "grande-rue-de-la-guillotiere-retour": { label: "Grande Rue de la Guillotière", lat: 45.750927, lng: 4.848174 },
+  "paroisses-de-la-guillotiere": { label: "Paroisses de la Guillotière", lat: 45.751521, lng: 4.847744 },
+  "rue-alphonse-daudet-retour": { label: "Rue Alphonse Daudet", lat: 45.751600, lng: 4.849019 },
+};

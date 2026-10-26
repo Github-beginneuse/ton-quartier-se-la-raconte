@@ -31,9 +31,9 @@ export const walk = {
   ],
   intro: `## Rue Alphonse-Daudet
 
-Avant de partir, une question : qui sont les gens dont nous lisons les noms sur les plaques des rues ? Pendant cette balade, chaque rue va vous présenter quelqu’un. Certains sont célèbres. D’autres ont presque été oubliés. Et derrière chaque nom, il y a une décision : un jour, quelqu’un a voulu qu’on s’en souvienne.
+{arrêt} Avant de partir, une question : qui sont les gens dont nous lisons les noms sur les plaques des rues ? Pendant cette balade, chaque rue va vous présenter quelqu’un. Certains sont célèbres. D’autres ont presque été oubliés. Et derrière chaque nom, il y a une décision : un jour, quelqu’un a voulu qu’on s’en souvienne.
 
-Mettez-vous en route dans la rue Alphonse-Daudet. Elle est courte : vous aurez juste le temps d’entendre son histoire.
+{reprise} Mettez-vous en route dans la rue Alphonse-Daudet. Elle est courte : vous aurez juste le temps d’entendre son histoire.
 
 Imaginez un jeune garçon. Nous sommes en 1849, et sa famille s’installe à Lyon. Il est né à Nîmes, neuf ans plus tôt. Il s’appelle Alphonse. Il entre en sixième au lycée Ampère.
 
@@ -45,15 +45,15 @@ Le petit Chose, c’est donc un peu Alphonse Daudet lui-même, enfant, à Lyon. 
 
 Alors, quand vous lirez « rue Alphonse-Daudet », pensez au petit Chose et à son « exil à Lyon ».
 
-Au bout de la rue, tournez dans la rue Rachais. Un autre nom vous attend. Et cette fois, une énigme.
+{@rue-rachais} Au bout de la rue, tournez dans la rue Rachais. Un autre nom vous attend. Et cette fois, une énigme.
 
 ## Rue Rachais
 
-Vous voici rue Rachais. L’énigme, la voici : qui était Rachais ? Aucune des sources consultées pour cette balade ne le dit. C’est possible, une rue qui garde un nom dont plus personne ne connaît l’histoire. Gardez cette idée en tête. Elle reviendra.
+{@rue-rachais} Vous voici rue Rachais. L’énigme, la voici : qui était Rachais ? Aucune des sources consultées pour cette balade ne le dit. C’est possible, une rue qui garde un nom dont plus personne ne connaît l’histoire. Gardez cette idée en tête. Elle reviendra.
 
-La rue Duguesclin, que vous croisez ici, est l’une des plus longues de Lyon : près de trois kilomètres. Elle porte le nom de Bertrand du Guesclin, un chevalier breton du Moyen Âge, chef des armées du roi pendant la guerre de Cent Ans. Un chroniqueur de l’époque le décrivait enfant comme « l’enfant le plus laid qu’il y eût de Rennes à Dinan ». Cela ne l’a pas empêché de devenir connétable de France.
+{@rue-duguesclin} La rue Duguesclin, que vous croisez ici, est l’une des plus longues de Lyon : près de trois kilomètres. Elle porte le nom de Bertrand du Guesclin, un chevalier breton du Moyen Âge, chef des armées du roi pendant la guerre de Cent Ans. Un chroniqueur de l’époque le décrivait enfant comme « l’enfant le plus laid qu’il y eût de Rennes à Dinan ». Cela ne l’a pas empêché de devenir connétable de France.
 
-À l’angle de ces deux rues, regardez ce bâtiment : c’est une synagogue, la synagogue Neveh Chalom. Elle appartient à la communauté juive séfarade. Selon un guide du patrimoine juif européen, cette communauté a été fondée au début du vingtième siècle par des Juifs venus de Grèce et de Turquie. Le bâtiment que vous voyez est plus récent : ses plans datent de la fin des années soixante-dix.
+{@synagogue} À l’angle de ces deux rues, regardez ce bâtiment : c’est une synagogue, la synagogue Neveh Chalom. Elle appartient à la communauté juive séfarade. Selon un guide du patrimoine juif européen, cette communauté a été fondée au début du vingtième siècle par des Juifs venus de Grèce et de Turquie. Le bâtiment que vous voyez est plus récent : ses plans datent de la fin des années soixante-dix.
 
 Ce n’est pas un hasard si elle est ici. La Guillotière a toujours été un quartier d’arrivées. Des Italiens au dix-neuvième siècle. Puis des familles venues du Maghreb, de Turquie, d’Asie, d’Afrique. Chaque vague a laissé sa trace dans le paysage.
 
@@ -61,7 +61,7 @@ Avancez jusqu’au bout de la rue. Au croisement, ne tournez pas tout de suite :
 
 ## Grande Rue de la Guillotière
 
-Avant de tourner dans la Grande Rue de la Guillotière, arrêtez-vous devant le grand bâtiment d’angle, au numéro 120. Il occupe tout le pâté de maisons. Sur les portes, des enseignes : DRD, SLSS. Ce sont des entreprises de transport et de sécurité.
+{@usine-drd}{arrêt} Avant de tourner dans la Grande Rue de la Guillotière, arrêtez-vous devant le grand bâtiment d’angle, au numéro 120. Il occupe tout le pâté de maisons. Sur les portes, des enseignes : DRD, SLSS. Ce sont des entreprises de transport et de sécurité.
 
 Mais levez les yeux vers le toit. Il est en dents de scie. Chaque dent porte une pente vitrée. On appelle ça des « sheds ». C’est la signature d’une usine : la lumière du jour entre dans l’atelier, sans le soleil direct. Mettez l’audio sur pause, prenez le temps de regarder, puis reprenez l’écoute.
 
@@ -69,11 +69,11 @@ Ici, en 1920, une maison de commerce des métaux, Descours et Cabaud, construit 
 
 La rue qui borde l’usine, de l’autre côté, s’appelle rue Clair-Tisseur. Clair Tisseur était un architecte lyonnais. Il était aussi écrivain. Sous un pseudonyme amusant, Nizier du Puitspelu, il a écrit un dictionnaire du parler lyonnais, « Le Littré de la Grand’Côte ». Un architecte qui collectionnait les mots de sa ville : joli voisin pour une usine.
 
-Tournez maintenant dans la Grande Rue. Elle est très ancienne. Elle prend sa forme au seizième siècle, quand un nouveau pont est construit sur le Rhône. Pendant des siècles, c’est la route qui part vers Grenoble.
+{@grande-rue}{reprise} Tournez maintenant dans la Grande Rue. Elle est très ancienne. Elle prend sa forme au seizième siècle, quand un nouveau pont est construit sur le Rhône. Pendant des siècles, c’est la route qui part vers Grenoble.
 
 Mais elle n’a pas toujours porté un seul nom. Elle était découpée en morceaux. Ici, la rue de la Croix. Plus loin, la rue d’Ossaris. Et la route menait à une place, la place de la Croix. Un jour d’été 1854, le conseil municipal décide de tout réunir sous un seul nom : la Grande Rue de la Guillotière. Vous le voyez : les noms de rues ne tombent pas du ciel. On les vote.
 
-Continuez tout droit. Juste à côté de l’usine, au numéro 128, voici une école. Sur la façade, un nom : Jean-Pierre Veyet.
+{@ecole-veyet} Continuez tout droit. Juste à côté de l’usine, au numéro 128, voici une école. Sur la façade, un nom : Jean-Pierre Veyet.
 
 Ni ministre, ni écrivain, ni général. Un instituteur. Il naît en Isère, dans un petit village, Bizonnes. À vingt ans, il entre à l’École normale, là où l’on forme les instituteurs. Il a vingt-six ans quand on lui confie la direction de cette école, ici, dans la Grande Rue. Il la dirige pendant des décennies, pour les enfants de ce quartier populaire.
 
@@ -83,29 +83,29 @@ Il meurt pendant l’été 1918. Quelques mois plus tard, le maire de Lyon, Édo
 
 Voilà comment un nom arrive sur une façade : quelqu’un propose, une assemblée décide. Et voilà comment il se perd : un siècle plus tard, qui se souvient de Monsieur Veyet ? Vous, maintenant.
 
-En continuant, vous croisez d’autres noms. La rue André-Philip, par exemple. André Philip était professeur de droit à Lyon, et député du Rhône. Le 10 juillet 1940, le Parlement vote les pleins pouvoirs au maréchal Pétain. André Philip fait partie de ceux qui refusent. Deux ans plus tard, il rejoint le général de Gaulle à Londres. Après la guerre, il préside la commission qui prépare la Constitution de 1946. Sa rue porte son nom depuis 1980 : les noms de rues continuent de changer, aujourd’hui encore.
+{@rue-andre-philip} En continuant, vous croisez d’autres noms. La rue André-Philip, par exemple. André Philip était professeur de droit à Lyon, et député du Rhône. Le 10 juillet 1940, le Parlement vote les pleins pouvoirs au maréchal Pétain. André Philip fait partie de ceux qui refusent. Deux ans plus tard, il rejoint le général de Gaulle à Londres. Après la guerre, il préside la commission qui prépare la Constitution de 1946. Sa rue porte son nom depuis 1980 : les noms de rues continuent de changer, aujourd’hui encore.
 
-Juste à côté, la rue Tourville. Changement d’univers : Tourville était un amiral du roi Louis XIV. On raconte qu’il fut présenté à l’ordre de Saint-Jean de Jérusalem à l’âge de quatre ans. Adulte, il remporte en 1690 une grande victoire navale contre les flottes anglaise et hollandaise. Deux ans plus tard, il perd la bataille de la Hougue. Une rue pour un marin, loin de la mer : les noms de rues aiment les héros.
+{@rue-tourville} Juste à côté, la rue Tourville. Changement d’univers : Tourville était un amiral du roi Louis XIV. On raconte qu’il fut présenté à l’ordre de Saint-Jean de Jérusalem à l’âge de quatre ans. Adulte, il remporte en 1690 une grande victoire navale contre les flottes anglaise et hollandaise. Deux ans plus tard, il perd la bataille de la Hougue. Une rue pour un marin, loin de la mer : les noms de rues aiment les héros.
 
-Puis vient la rue de l’Abbé-Boisard. Ce nom-là appartient au quartier. Louis Boisard était un prêtre. En 1882, ici, à la Guillotière, il fonde des ateliers d’apprentissage : des lieux où les jeunes du quartier apprennent un métier. Il les dirige jusqu’à sa mort, plus de cinquante ans plus tard. Avant de porter son nom, cette rue s’appelait rue de Crémieu.
+{@rue-abbe-boisard} Puis vient la rue de l’Abbé-Boisard. Ce nom-là appartient au quartier. Louis Boisard était un prêtre. En 1882, ici, à la Guillotière, il fonde des ateliers d’apprentissage : des lieux où les jeunes du quartier apprennent un métier. Il les dirige jusqu’à sa mort, plus de cinquante ans plus tard. Avant de porter son nom, cette rue s’appelait rue de Crémieu.
 
-Un peu plus loin, c’est la rue Pauline-Kergomard. Sur sa plaque, une mention : « pionnière de l’école maternelle en France ». À son époque, les tout-petits sont accueillis dans des « salles d’asile ». Pauline Kergomard est chargée de les inspecter. Quand elles deviennent les écoles maternelles, en 1881, on la nomme inspectrice générale. Elle le restera plus de trente-cinq ans.
+{@rue-kergomard} Un peu plus loin, c’est la rue Pauline-Kergomard. Sur sa plaque, une mention : « pionnière de l’école maternelle en France ». À son époque, les tout-petits sont accueillis dans des « salles d’asile ». Pauline Kergomard est chargée de les inspecter. Quand elles deviennent les écoles maternelles, en 1881, on la nomme inspectrice générale. Elle le restera plus de trente-cinq ans.
 
 Un instituteur, un prêtre qui forme des apprentis, une inspectrice des maternelles : ce bout de quartier parle beaucoup d’école. Et ce n’est pas fini.
 
-Vous allez aussi croiser la rue Domer. Qui était Domer ? Là encore, aucune des sources consultées ne le dit. Deuxième énigme de la balade.
+{@rue-domer} Vous allez aussi croiser la rue Domer. Qui était Domer ? Là encore, aucune des sources consultées ne le dit. Deuxième énigme de la balade.
 
-Et juste avant de tourner, une petite ruelle porte un nom étonnant : la ruelle du Grand-Casernement. Ce nom-là ne désigne pas une personne. Il évoque un bâtiment : le très long casernement que vous verrez tout à l’heure dans le parc. Le parc s’annonce déjà dans les noms des rues.
+{@ruelle-grand-casernement} Et juste avant de tourner, une petite ruelle porte un nom étonnant : la ruelle du Grand-Casernement. Ce nom-là ne désigne pas une personne. Il évoque un bâtiment : le très long casernement que vous verrez tout à l’heure dans le parc. Le parc s’annonce déjà dans les noms des rues.
 
 ## Rue Victorien-Sardou
 
-Vous arrivez près d’une place : la place Stalingrad. Elle a eu plusieurs vies, et plusieurs noms. D’abord place de la Croix : c’est là que menait la vieille route. Puis place du Marché aux grains et aux fourrages. Puis place Victorien-Sardou. Et enfin, place Stalingrad. Quatre noms pour une seule place.
+{@place-stalingrad} Vous arrivez près d’une place : la place Stalingrad. Elle a eu plusieurs vies, et plusieurs noms. D’abord place de la Croix : c’est là que menait la vieille route. Puis place du Marché aux grains et aux fourrages. Puis place Victorien-Sardou. Et enfin, place Stalingrad. Quatre noms pour une seule place.
 
-Le nom de Victorien Sardou se retrouve juste à côté, sur la rue où vous tournez maintenant. Qui était-il ? Un auteur de théâtre, très célèbre en son temps, élu à l’Académie française. Son plus grand succès, vous le connaissez peut-être sans le savoir : « La Tosca ». Le compositeur Giacomo Puccini en a tiré un opéra, « Tosca ». Une pièce oubliée, un opéra resté célèbre.
+{@rue-sardou} Le nom de Victorien Sardou se retrouve juste à côté, sur la rue où vous tournez maintenant. Qui était-il ? Un auteur de théâtre, très célèbre en son temps, élu à l’Académie française. Son plus grand succès, vous le connaissez peut-être sans le savoir : « La Tosca ». Le compositeur Giacomo Puccini en a tiré un opéra, « Tosca ». Une pièce oubliée, un opéra resté célèbre.
 
 ## Esplanade Sardou, vers le parc
 
-En approchant du parc, cherchez l’école qui porte le nom de Julie-Victoire Daubié. Son histoire se passe en partie à Lyon.
+{@ecole-daubie} En approchant du parc, cherchez l’école qui porte le nom de Julie-Victoire Daubié. Son histoire se passe en partie à Lyon.
 
 Au milieu du dix-neuvième siècle, aucune femme n’a jamais obtenu le baccalauréat en France. Julie-Victoire Daubié, née dans les Vosges, décide de tenter sa chance. Elle s’inscrit aux épreuves à la faculté des lettres de Lyon. En août 1861, elle réussit. Elle devient la première bachelière de France.
 
@@ -113,9 +113,9 @@ Ce n’est pas tout. Deux ans plus tôt, l’Académie de Lyon avait déjà réc
 
 Un instituteur, une inspectrice des maternelles, la première bachelière : sur votre chemin, trois noms d’école, trois façons d’ouvrir le savoir à toutes et à tous.
 
-Tout près de l’entrée du parc passe la rue du Docteur-Crestin. Melchior Crestin était un médecin lyonnais, et un républicain. Le 4 septembre 1870, la République est proclamée. Ce jour-là, il devient le premier maire de la Guillotière. Gardez cette date en tête : vous la retrouverez dans le parc, au cœur d’une autre histoire.
+{@rue-docteur-crestin} Tout près de l’entrée du parc passe la rue du Docteur-Crestin. Melchior Crestin était un médecin lyonnais, et un républicain. Le 4 septembre 1870, la République est proclamée. Ce jour-là, il devient le premier maire de la Guillotière. Gardez cette date en tête : vous la retrouverez dans le parc, au cœur d’une autre histoire.
 
-Vous entrez maintenant dans le parc Blandan. Avancez vers son cœur, sur les hauteurs.
+{@entree-parc} Vous entrez maintenant dans le parc Blandan. Avancez vers son cœur, sur les hauteurs.
 
 Ce que vous voyez autour de vous n’a pas été dessiné au hasard. Le parc a été conçu par une agence de paysagistes, l’agence Base. Leur idée : garder la trace de la vie militaire du lieu. Chaque partie du parc correspond à une ancienne fonction.
 
@@ -161,7 +161,7 @@ Un château du Moyen Âge finissant, un fort du dix-neuvième siècle, une caser
 
 Pour le retour, on prend un autre chemin. Il sera plus léger que l’aller : entre deux histoires, laissez-vous le temps de regarder le quartier à votre rythme. Dirigez-vous vers la sortie, du côté de la rue du Repos.
 
-Près de la sortie, cherchez une plaque. Elle rappelle qu’en août 1914, le 99e régiment d’infanterie, en garnison ici, est parti pour le front. Elle a été posée en 2014, cent ans plus tard. Mettez l’audio sur pause, prenez le temps de regarder, puis reprenez l’écoute.
+{@plaque-99e} Près de la sortie, cherchez une plaque. Elle rappelle qu’en août 1914, le 99e régiment d’infanterie, en garnison ici, est parti pour le front. Elle a été posée en 2014, cent ans plus tard. Mettez l’audio sur pause, prenez le temps de regarder, puis reprenez l’écoute.
 
 Racontons ce départ. La mobilisation générale commence début août 1914. Le 6 août, les soldats du 99e montent dans des trains, à Lyon et à Vienne. Le lendemain, ils sont à Épinal, dans les Vosges, près de la frontière.
 
@@ -173,17 +173,17 @@ Après la guerre, le régiment revient à Lyon. Son histoire continue, au rythme
 
 Pendant que vous traversez le parc, regardez encore comment il est construit. Son concepteur, Franck Poirier, le résumait ainsi : la moitié du parc en espaces ouverts, l’autre moitié en espaces fermés. Les remparts servent d’écrans entre les différents espaces. Le projet prévoyait même un mur de jeux pour les enfants, baptisé « la Vague des remparts ».
 
-Les esplanades que vous traversez portent, elles aussi, des noms : l’esplanade Blandan, l’esplanade du Repos.
+{@esplanade-blandan} Les esplanades que vous traversez portent, elles aussi, des noms : l’esplanade Blandan, l’esplanade du Repos.
 
-En sortant, vous passez près de la rue Camille-Roy. Qui était Camille Roy ? Aucune des sources consultées ne le dit. Troisième énigme. Une balade sur les noms de rues, c’est aussi ça : apprendre que beaucoup de noms ont perdu leur histoire.
+{@rue-camille-roy} En sortant, vous passez près de la rue Camille-Roy. Qui était Camille Roy ? Aucune des sources consultées ne le dit. Troisième énigme. Une balade sur les noms de rues, c’est aussi ça : apprendre que beaucoup de noms ont perdu leur histoire.
 
-Puis vous repassez devant la ruelle du Grand-Casernement, que vous avez croisée à l’aller. Maintenant, vous savez à quel bâtiment elle doit son nom.
+{@ruelle-grand-casernement-retour} Puis vous repassez devant la ruelle du Grand-Casernement, que vous avez croisée à l’aller. Maintenant, vous savez à quel bâtiment elle doit son nom.
 
-Le chemin vous mène ensuite à la rue du Repos. Un nom un peu étrange.
+{@rue-du-repos} Le chemin vous mène ensuite à la rue du Repos. Un nom un peu étrange.
 
 ## Rue du Repos
 
-Vous voici rue du Repos. Drôle de nom pour une rue. Le « repos », dans les noms de rues, c’est souvent une façon pudique de parler de la mort. Ces rues se trouvent en général près d’un cimetière.
+{@rue-du-repos} Vous voici rue du Repos. Drôle de nom pour une rue. Le « repos », dans les noms de rues, c’est souvent une façon pudique de parler de la mort. Ces rues se trouvent en général près d’un cimetière.
 
 Ici, justement, se trouve tout près l’ancien cimetière de la Guillotière. Il ouvre en 1822. C’est l’un des plus anciens cimetières de Lyon. Son entrée principale était sur cette rue. Aujourd’hui, ce n’est plus qu’une porte secondaire : on entre par le boulevard des Tchécoslovaques.
 
@@ -191,7 +191,7 @@ Qui repose là ? Des familles lyonnaises. Par exemple, la famille Babolat. Ce no
 
 Un autre nom, dans ce cimetière, nous ramène à la Seconde Guerre mondiale : le docteur Dugoujon. C’est dans sa maison, à Caluire, que Jean Moulin, le représentant du général de Gaulle, est arrêté avec d’autres résistants, en juin 1943. Il sera ensuite enfermé à la prison de Montluc, non loin d’ici.
 
-Continuez. Vous allez traverser la rue Garibaldi. Garibaldi, le héros de l’unité italienne. Né à Nice, il s’est aussi battu pour la France, en 1870.
+{@rue-garibaldi} Continuez. Vous allez traverser la rue Garibaldi. Garibaldi, le héros de l’unité italienne. Né à Nice, il s’est aussi battu pour la France, en 1870.
 
 Sur cette même rue, au numéro 339, se trouvait le siège des ateliers d’apprentissage de l’abbé Boisard, dont vous avez croisé la rue à l’aller. Ils s’y installent en 1919, avec des ateliers, des bureaux, des entrepôts et une chapelle. Le bâtiment a disparu depuis.
 
@@ -201,7 +201,7 @@ Deux cimetières, une rue du Repos : le nom de la rue n’est pas si étrange, f
 
 ## Rue de la Madeleine
 
-Vous voici rue de la Madeleine. Ce nom vient de très loin. Au Moyen Âge, une léproserie portait ce nom : la Madeleine. Une chronologie de l’histoire de Lyon la mentionne dès le douzième siècle.
+{@rue-madeleine} Vous voici rue de la Madeleine. Ce nom vient de très loin. Au Moyen Âge, une léproserie portait ce nom : la Madeleine. Une chronologie de l’histoire de Lyon la mentionne dès le douzième siècle.
 
 Une léproserie, qu’on appelait aussi une maladrerie, c’est un lieu où l’on isolait les malades de la lèpre. À cette époque, Lyon compte une douzaine d’hôpitaux et de maladreries, pour environ deux cents lits en tout. Pas plus.
 
@@ -215,25 +215,62 @@ Pensez-y en marchant : cette rue toute simple garde la mémoire d’un lieu disp
 
 ## Place Saint-Louis
 
-Arrêtez-vous un instant devant l’église Notre-Dame-Saint-Louis. Elle est construite au milieu du dix-neuvième siècle par l’architecte Christophe Crépet. Regardez la façade : deux étages, une porte centrale en arc, encadrée de pilastres, et un fronton triangulaire surmonté d’une croix. Sa seule décoration, ce sont les statues des quatre évangélistes, dans les niches. Le clocher, lui, se dresse sur le côté. Mettez l’audio sur pause, prenez le temps de regarder, puis reprenez l’écoute.
+{@eglise-saint-louis}{arrêt} Arrêtez-vous un instant devant l’église Notre-Dame-Saint-Louis. Elle est construite au milieu du dix-neuvième siècle par l’architecte Christophe Crépet. Regardez la façade : deux étages, une porte centrale en arc, encadrée de pilastres, et un fronton triangulaire surmonté d’une croix. Sa seule décoration, ce sont les statues des quatre évangélistes, dans les niches. Le clocher, lui, se dresse sur le côté. Mettez l’audio sur pause, prenez le temps de regarder, puis reprenez l’écoute.
 
 Pourquoi ce double nom ? L’église remplace une chapelle devenue trop petite pour un quartier très peuplé : celle des Franciscains, dédiée à saint Louis. Et la paroisse de la Guillotière, elle, remonte au dix-septième siècle, avec une chapelle dédiée à Notre-Dame de Grâce. Notre-Dame et saint Louis : l’église et la place gardent les deux.
 
 ## Rue de Créqui
 
-Dernière rue : la rue de Créqui. Elle aussi a changé de nom. En 1848, elle s’appelle rue de la Concorde. Sa partie sud, celle où vous êtes, porte quelques années le nom de rue des Martyrs. Puis, en 1878, elle devient la rue de Créqui, en hommage à une famille noble, et en particulier à Charles de Créquy, lieutenant général du Dauphiné au dix-septième siècle. Concorde, Martyrs, Créqui : trois noms, trois époques, trois façons de voir.
+{@rue-crequi}{reprise} Dernière rue : la rue de Créqui. Elle aussi a changé de nom. En 1848, elle s’appelle rue de la Concorde. Sa partie sud, celle où vous êtes, porte quelques années le nom de rue des Martyrs. Puis, en 1878, elle devient la rue de Créqui, en hommage à une famille noble, et en particulier à Charles de Créquy, lieutenant général du Dauphiné au dix-septième siècle. Concorde, Martyrs, Créqui : trois noms, trois époques, trois façons de voir.
 
-Tout près, rue du Béguin, se trouve le collège Saint-Louis de la Guillotière. C’est un établissement jésuite. Les jésuites, ce sont les membres de la Compagnie de Jésus, un ordre religieux fondé par Ignace de Loyola au seizième siècle. Très vite, l’enseignement devient leur grande affaire : à la fin du seizième siècle, c’est leur activité principale. Chassés de France, puis supprimés par le pape au dix-huitième siècle, ils reviennent au début du dix-neuvième. Aujourd’hui, être une école jésuite, c’est être placée sous la responsabilité de cet ordre et partager une pédagogie inspirée de saint Ignace. Le collège Saint-Louis fait partie d’un réseau de quinze établissements en France.
+{@college-saint-louis} Tout près, rue du Béguin, se trouve le collège Saint-Louis de la Guillotière. C’est un établissement jésuite. Les jésuites, ce sont les membres de la Compagnie de Jésus, un ordre religieux fondé par Ignace de Loyola au seizième siècle. Très vite, l’enseignement devient leur grande affaire : à la fin du seizième siècle, c’est leur activité principale. Chassés de France, puis supprimés par le pape au dix-huitième siècle, ils reviennent au début du dix-neuvième. Aujourd’hui, être une école jésuite, c’est être placée sous la responsabilité de cet ordre et partager une pédagogie inspirée de saint Ignace. Le collège Saint-Louis fait partie d’un réseau de quinze établissements en France.
 
-Avant d’arriver, vous passerez aussi devant l’école Notre-Dame-Saint-Joseph. Elle est catholique elle aussi, mais aucune source consultée ne la rattache aux jésuites. Deux écoles voisines, deux histoires différentes : il faut se méfier des ressemblances.
+{@ecole-nd-saint-joseph} Avant d’arriver, vous passerez aussi devant l’école Notre-Dame-Saint-Joseph. Elle est catholique elle aussi, mais aucune source consultée ne la rattache aux jésuites. Deux écoles voisines, deux histoires différentes : il faut se méfier des ressemblances.
 
 ## Rue Alphonse-Daudet
 
-Vous voici revenus à votre point de départ. En une quarantaine de minutes, vous avez croisé un écrivain qui a vécu Lyon comme un exil, trois noms dont personne ne connaît l’origine, un chevalier, un amiral, un prêtre qui formait des apprentis, un médecin devenu maire, un instituteur oublié, un député qui a dit non, une pionnière des maternelles, la première bachelière de France, un sergent de la conquête de l’Algérie, des soldats partis en 1914, des malades, des morts, et une famille noble.
+{@arrivee} Vous voici revenus à votre point de départ. En une quarantaine de minutes, vous avez croisé un écrivain qui a vécu Lyon comme un exil, trois noms dont personne ne connaît l’origine, un chevalier, un amiral, un prêtre qui formait des apprentis, un médecin devenu maire, un instituteur oublié, un député qui a dit non, une pionnière des maternelles, la première bachelière de France, un sergent de la conquête de l’Algérie, des soldats partis en 1914, des malades, des morts, et une famille noble.
 
 Les noms de rues ne sont pas neutres. Ils disent qui une ville a voulu honorer, à quel moment. Et parfois, ce qu’elle a oublié.
 
 La prochaine fois que vous lirez une plaque de rue, demandez-vous : qui était-ce ? Et qui a décidé de s’en souvenir ?`,
+};
+
+// Repères de mise en espace : où se trouve ce dont parle un paragraphe marqué {@identifiant}.
+// Rue : point du tracé où on la rencontre. Bâtiment : son centre. Sources : OpenStreetMap,
+// via scripts/walks/anchors-along-route.mjs. Contrôle : node scripts/walks/mise-en-espace.mjs daudet-blandan
+export const anchors = {
+  // Aller
+  "rue-rachais": { label: "Rue Rachais", lat: 45.751253, lng: 4.850423 },
+  "rue-duguesclin": { label: "Rue Duguesclin", lat: 45.751253, lng: 4.850423 },
+  synagogue: { label: "Synagogue Neveh Chalom", lat: 45.751516, lng: 4.850884 },
+  "usine-drd": { label: "Ancienne usine (DRD, SLSS)", lat: 45.75057, lng: 4.849904 },
+  "grande-rue": { label: "Grande Rue de la Guillotière", lat: 45.75057, lng: 4.849904 },
+  "rue-kergomard": { label: "Rue Pauline-Kergomard", lat: 45.750082, lng: 4.851271 },
+  "ecole-veyet": { label: "École Jean-Pierre-Veyet", lat: 45.749522, lng: 4.850619 },
+  "rue-tourville": { label: "Rue Tourville", lat: 45.749754, lng: 4.851934 },
+  "rue-andre-philip": { label: "Rue André-Philip", lat: 45.749739, lng: 4.851995 },
+  "place-stalingrad": { label: "Place Stalingrad", lat: 45.749719, lng: 4.852119 },
+  "rue-abbe-boisard": { label: "Rue de l’Abbé-Boisard", lat: 45.749592, lng: 4.852459 },
+  "rue-sardou": { label: "Rue Victorien-Sardou", lat: 45.748511, lng: 4.854507 },
+  "rue-domer": { label: "Rue Domer", lat: 45.748465, lng: 4.854618 },
+  "ruelle-grand-casernement": { label: "Ruelle du Grand-Casernement", lat: 45.747751, lng: 4.854702 },
+  "entree-parc": { label: "Entrée du parc", lat: 45.747572, lng: 4.854723 },
+  "ecole-daubie": { label: "École Julie-Victoire-Daubié", lat: 45.747275, lng: 4.855301 },
+  "rue-docteur-crestin": { label: "Rue du Docteur-Crestin", lat: 45.74681, lng: 4.855273 },
+  // Retour
+  "esplanade-blandan": { label: "Esplanade Blandan", lat: 45.745574, lng: 4.852311 },
+  "plaque-99e": { label: "Plaque du 99e RI", lat: 45.745933, lng: 4.85152 },
+  "rue-camille-roy": { label: "Rue Camille-Roy", lat: 45.74592, lng: 4.850854 },
+  "rue-du-repos": { label: "Rue du Repos", lat: 45.74592, lng: 4.850854 },
+  "ruelle-grand-casernement-retour": { label: "Ruelle du Grand-Casernement", lat: 45.745961, lng: 4.850745 },
+  "rue-garibaldi": { label: "Rue Garibaldi", lat: 45.746413, lng: 4.850217 },
+  "rue-madeleine": { label: "Rue de la Madeleine", lat: 45.747757, lng: 4.8481 },
+  "college-saint-louis": { label: "Collège Saint-Louis", lat: 45.748454, lng: 4.848797 },
+  "eglise-saint-louis": { label: "Église Notre-Dame-Saint-Louis", lat: 45.750654, lng: 4.848383 },
+  "rue-crequi": { label: "Rue de Créqui", lat: 45.750927, lng: 4.848174 },
+  "ecole-nd-saint-joseph": { label: "École Notre-Dame-Saint-Joseph", lat: 45.751765, lng: 4.848135 },
+  arrivee: { label: "Arrivée", lat: 45.751722, lng: 4.848997 },
 };
 
 export const places = [

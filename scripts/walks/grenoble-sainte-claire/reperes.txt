@@ -1,0 +1,174 @@
+## Aller (1060 m)
+
+position | type | nom | identifiant proposé
+0 m | rue | Place Sainte-Claire | place-sainte-claire
+0 m | rue | Rue Jean-Jacques Rousseau | rue-jean-jacques-rousseau
+0 m | lieu à 46 m | La Halle Sainte-Claire | la-halle-sainte-claire
+0 m | lieu à 51 m | Halle Sainte-Claire | halle-sainte-claire
+55 m | rue | Rue Pierre Duclot | rue-pierre-duclot
+65 m | rue | Rue Président Sadi Carnot | rue-president-sadi-carnot
+65 m | rue | Rue Président Carnot | rue-president-carnot
+80 m | rue | Rue Jean-François Hache | rue-jean-francois-hache
+130 m | rue | Place Notre-Dame | place-notre-dame
+130 m | rue | Rue Bayard | rue-bayard
+180 m | rue | Rue Saint-Hugues | rue-saint-hugues
+200 m | rue | Rue Brocherie | rue-brocherie
+204 m | lieu à 45 m | Cathédrale Notre-Dame | cathedrale-notre-dame
+220 m | lieu à 44 m | Les hôtels de Croÿ-Chanel et de Pierre Bucher | les-hotels-de-croy-chanel-et-de-pierre-bucher
+243 m | lieu à 48 m | Église Saint-Hugues | eglise-saint-hugues
+250 m | rue | Rue Chenoise | rue-chenoise
+251 m | lieu à 44 m | Musée de l'Ancien Évêché | musee-de-l-ancien-eveche
+260 m | rue | Rue Très Cloîtres | rue-tres-cloitres
+270 m | lieu à 34 m | Tour de Clérieu | tour-de-clerieu
+280 m | rue | Rue Frédéric Taulier | rue-frederic-taulier
+335 m | rue | Place de Lavalette | place-de-lavalette
+350 m | rue | Rue Hauquelin | rue-hauquelin
+350 m | rue | Notre-Dame - Musée | notre-dame-musee
+360 m | rue | Avenue Maréchal Randon | avenue-marechal-randon
+379 m | lieu à 31 m | Monsieur Loyal | monsieur-loyal
+413 m | lieu à 30 m | FC2A | fc2a
+444 m | lieu à 90 m | Maison des habitants Centre Ville | maison-des-habitants-centre-ville
+460 m | lieu à 75 m | École Bizanet | ecole-bizanet
+460 m | lieu à 79 m | École primaire Bizanet | ecole-primaire-bizanet
+540 m | lieu à 31 m | Musée de Grenoble | musee-de-grenoble
+572 m | lieu à 59 m | Transit West (for the 36 Albanians…) | transit-west-for-the-36-albanians
+573 m | lieu à 46 m | Étoile Polaire | etoile-polaire
+615 m | rue | Quai Jongkind | quai-jongkind
+650 m | lieu à 11 m | Tour de l'Isle | tour-de-l-isle
+650 m | rue | Voie de Corato | voie-de-corato
+668 m | lieu à 6 m | Jeune fille debout | jeune-fille-debout
+700 m | rue | Pont de la Citadelle | pont-de-la-citadelle
+705 m | rue | Quai Claude Brosse | quai-claude-brosse
+707 m | lieu à 1 m | caserne Vinoy | caserne-vinoy
+725 m | rue | Rue Abel Servien | rue-abel-servien
+760 m | rue | Rue de Lorraine | rue-de-lorraine
+850 m | rue | Passerelle Saint-Laurent | passerelle-saint-laurent
+850 m | rue | Quai Stéphane Jay | quai-stephane-jay
+850 m | rue | Rue de Lionne | rue-de-lionne
+857 m | lieu à 51 m | Passerelle Saint-Laurent | passerelle-saint-laurent
+880 m | rue | Place de Bérulle | place-de-berulle
+920 m | rue | Rue Cujas | rue-cujas
+970 m | rue | Rue du Palais | rue-du-palais
+1000 m | rue | Place Saint-André | place-saint-andre
+1035 m | lieu à 12 m | Pierre Terrail seigneur de Bayard | pierre-terrail-seigneur-de-bayard
+1049 m | lieu à 8 m | Le Palais de justice | le-palais-de-justice
+1049 m | lieu à 33 m | Le Rempart Romain | le-rempart-romain
+1049 m | lieu à 58 m | TMG - Grand Théâtre | tmg-grand-theatre
+1060 m | lieu à 21 m | Stendhal au café de la table ronde | stendhal-au-cafe-de-la-table-ronde
+1060 m | lieu à 26 m | La collégiale Saint-André | la-collegiale-saint-andre
+1060 m | lieu à 39 m | Collégiale Saint-André | collegiale-saint-andre
+
+## Retour (686 m)
+
+position | type | nom | identifiant proposé
+0 m | rue | Place Saint-André | place-saint-andre-retour
+0 m | lieu à 15 m | Pierre Terrail seigneur de Bayard | pierre-terrail-seigneur-de-bayard
+0 m | lieu à 18 m | Le Palais de justice | le-palais-de-justice
+0 m | lieu à 40 m | Le Rempart Romain | le-rempart-romain
+0 m | lieu à 62 m | TMG - Grand Théâtre | tmg-grand-theatre
+5 m | rue | Rue d'Agier | rue-d-agier
+10 m | lieu à 24 m | La collégiale Saint-André | la-collegiale-saint-andre
+21 m | lieu à 2 m | Stendhal au café de la table ronde | stendhal-au-cafe-de-la-table-ronde
+40 m | rue | Place d'Agier | place-d-agier
+62 m | lieu à 26 m | Collégiale Saint-André | collegiale-saint-andre
+85 m | rue | Place de Gordes | place-de-gordes
+115 m | rue | Passage du Palais | passage-du-palais
+130 m | rue | Le passage du jardin de ville | le-passage-du-jardin-de-ville
+187 m | lieu à 33 m | Hercule | hercule
+209 m | lieu à 14 m | Kiosque à musique | kiosque-a-musique
+210 m | rue | Jardin de Ville | jardin-de-ville
+211 m | lieu à 74 m | École primaire Jardin de Ville | ecole-primaire-jardin-de-ville
+315 m | rue | Passage du Jardin de Ville | passage-du-jardin-de-ville
+320 m | lieu à 24 m | École maternelle Jardin de Ville | ecole-maternelle-jardin-de-ville
+335 m | rue | Rue Montorge | rue-montorge
+335 m | rue | Place Grenette | place-grenette
+405 m | rue | Rue de la République | rue-de-la-republique
+460 m | rue | Grande Rue | grande-rue
+490 m | rue | Rue Jean-Jacques Rousseau | rue-jean-jacques-rousseau-retour
+491 m | lieu à 7 m | Maison du Docteur Gagnon | maison-du-docteur-gagnon
+510 m | lieu à 2 m | Sator Arepo Tenet Opera Rotas | sator-arepo-tenet-opera-rotas
+585 m | rue | Rue Lafayette | rue-lafayette
+665 m | rue | Place Sainte-Claire | place-sainte-claire-retour
+678 m | lieu à 41 m | La Halle Sainte-Claire | la-halle-sainte-claire
+678 m | lieu à 49 m | Halle Sainte-Claire | halle-sainte-claire
+
+## À copier dans walk.mjs (ne garder que les lieux dont parle le texte)
+
+export const anchors = {
+  "place-sainte-claire": { label: "Place Sainte-Claire", lat: 45.191145, lng: 5.730412 },
+  "rue-jean-jacques-rousseau": { label: "Rue Jean-Jacques Rousseau", lat: 45.191145, lng: 5.730412 },
+  "la-halle-sainte-claire": { label: "La Halle Sainte-Claire", lat: 45.190748, lng: 5.730571 },
+  "halle-sainte-claire": { label: "Halle Sainte-Claire", lat: 45.190801, lng: 5.730841 },
+  "rue-pierre-duclot": { label: "Rue Pierre Duclot", lat: 45.191609, lng: 5.730641 },
+  "rue-president-sadi-carnot": { label: "Rue Président Sadi Carnot", lat: 45.191643, lng: 5.730718 },
+  "rue-president-carnot": { label: "Rue Président Carnot", lat: 45.191643, lng: 5.730718 },
+  "rue-jean-francois-hache": { label: "Rue Jean-François Hache", lat: 45.191720, lng: 5.730837 },
+  "place-notre-dame": { label: "Place Notre-Dame", lat: 45.192136, lng: 5.731079 },
+  "rue-bayard": { label: "Rue Bayard", lat: 45.192136, lng: 5.731079 },
+  "rue-saint-hugues": { label: "Rue Saint-Hugues", lat: 45.192449, lng: 5.731379 },
+  "rue-brocherie": { label: "Rue Brocherie", lat: 45.192621, lng: 5.731451 },
+  "cathedrale-notre-dame": { label: "Cathédrale Notre-Dame", lat: 45.192583, lng: 5.732022 },
+  "les-hotels-de-croy-chanel-et-de-pierre-bucher": { label: "Les hôtels de Croÿ-Chanel et de Pierre Bucher", lat: 45.192904, lng: 5.730965 },
+  "eglise-saint-hugues": { label: "Église Saint-Hugues", lat: 45.192742, lng: 5.732158 },
+  "rue-chenoise": { label: "Rue Chenoise", lat: 45.193031, lng: 5.731690 },
+  "musee-de-l-ancien-eveche": { label: "Musée de l'Ancien Évêché", lat: 45.192823, lng: 5.732170 },
+  "rue-tres-cloitres": { label: "Rue Très Cloîtres", lat: 45.193106, lng: 5.731761 },
+  "tour-de-clerieu": { label: "Tour de Clérieu", lat: 45.193159, lng: 5.731249 },
+  "rue-frederic-taulier": { label: "Rue Frédéric Taulier", lat: 45.193239, lng: 5.731758 },
+  "place-de-lavalette": { label: "Place de Lavalette", lat: 45.193654, lng: 5.732125 },
+  "rue-hauquelin": { label: "Rue Hauquelin", lat: 45.193768, lng: 5.732228 },
+  "notre-dame-musee": { label: "Notre-Dame - Musée", lat: 45.193768, lng: 5.732228 },
+  "avenue-marechal-randon": { label: "Avenue Maréchal Randon", lat: 45.193832, lng: 5.732307 },
+  "monsieur-loyal": { label: "Monsieur Loyal", lat: 45.194219, lng: 5.732099 },
+  "fc2a": { label: "FC2A", lat: 45.194035, lng: 5.732918 },
+  "maison-des-habitants-centre-ville": { label: "Maison des habitants Centre Ville", lat: 45.193890, lng: 5.733758 },
+  "ecole-bizanet": { label: "École Bizanet", lat: 45.194685, lng: 5.733960 },
+  "ecole-primaire-bizanet": { label: "École primaire Bizanet", lat: 45.194295, lng: 5.733980 },
+  "musee-de-grenoble": { label: "Musée de Grenoble", lat: 45.194975, lng: 5.732609 },
+  "transit-west-for-the-36-albanians": { label: "Transit West (for the 36 Albanians…)", lat: 45.195357, lng: 5.732595 },
+  "etoile-polaire": { label: "Étoile Polaire", lat: 45.194709, lng: 5.731609 },
+  "quai-jongkind": { label: "Quai Jongkind", lat: 45.195272, lng: 5.731667 },
+  "tour-de-l-isle": { label: "Tour de l'Isle", lat: 45.195115, lng: 5.731395 },
+  "voie-de-corato": { label: "Voie de Corato", lat: 45.195198, lng: 5.731325 },
+  "jeune-fille-debout": { label: "Jeune fille debout", lat: 45.195052, lng: 5.731209 },
+  "pont-de-la-citadelle": { label: "Pont de la Citadelle", lat: 45.194893, lng: 5.730857 },
+  "quai-claude-brosse": { label: "Quai Claude Brosse", lat: 45.194862, lng: 5.730811 },
+  "caserne-vinoy": { label: "caserne Vinoy", lat: 45.194847, lng: 5.730809 },
+  "rue-abel-servien": { label: "Rue Abel Servien", lat: 45.194723, lng: 5.730674 },
+  "rue-de-lorraine": { label: "Rue de Lorraine", lat: 45.194505, lng: 5.730537 },
+  "passerelle-saint-laurent": { label: "Passerelle Saint-Laurent", lat: 45.194091, lng: 5.729631 },
+  "quai-stephane-jay": { label: "Quai Stéphane Jay", lat: 45.194091, lng: 5.729631 },
+  "rue-de-lionne": { label: "Rue de Lionne", lat: 45.194091, lng: 5.729631 },
+  "place-de-berulle": { label: "Place de Bérulle", lat: 45.193921, lng: 5.729334 },
+  "rue-cujas": { label: "Rue Cujas", lat: 45.193674, lng: 5.729014 },
+  "rue-du-palais": { label: "Rue du Palais", lat: 45.193227, lng: 5.729080 },
+  "place-saint-andre": { label: "Place Saint-André", lat: 45.193120, lng: 5.728911 },
+  "pierre-terrail-seigneur-de-bayard": { label: "Pierre Terrail seigneur de Bayard", lat: 45.193019, lng: 5.728488 },
+  "le-palais-de-justice": { label: "Le Palais de justice", lat: 45.193159, lng: 5.728210 },
+  "le-rempart-romain": { label: "Le Rempart Romain", lat: 45.193250, lng: 5.727913 },
+  "tmg-grand-theatre": { label: "TMG - Grand Théâtre", lat: 45.193255, lng: 5.727576 },
+  "stendhal-au-cafe-de-la-table-ronde": { label: "Stendhal au café de la table ronde", lat: 45.192821, lng: 5.728314 },
+  "la-collegiale-saint-andre": { label: "La collégiale Saint-André", lat: 45.192915, lng: 5.727992 },
+  "collegiale-saint-andre": { label: "Collégiale Saint-André", lat: 45.192807, lng: 5.727883 },
+  "place-saint-andre-retour": { label: "Place Saint-André", lat: 45.193012, lng: 5.728293 },
+  "rue-d-agier": { label: "Rue d'Agier", lat: 45.192967, lng: 5.728294 },
+  "place-d-agier": { label: "Place d'Agier", lat: 45.192661, lng: 5.728214 },
+  "place-de-gordes": { label: "Place de Gordes", lat: 45.192437, lng: 5.727833 },
+  "passage-du-palais": { label: "Passage du Palais", lat: 45.192282, lng: 5.727550 },
+  "le-passage-du-jardin-de-ville": { label: "Le passage du jardin de ville", lat: 45.192286, lng: 5.727361 },
+  "hercule": { label: "Hercule", lat: 45.192614, lng: 5.726683 },
+  "kiosque-a-musique": { label: "Kiosque à musique", lat: 45.192239, lng: 5.726417 },
+  "jardin-de-ville": { label: "Jardin de Ville", lat: 45.192228, lng: 5.726592 },
+  "ecole-primaire-jardin-de-ville": { label: "École primaire Jardin de Ville", lat: 45.191695, lng: 5.726024 },
+  "passage-du-jardin-de-ville": { label: "Passage du Jardin de Ville", lat: 45.191621, lng: 5.727332 },
+  "ecole-maternelle-jardin-de-ville": { label: "École maternelle Jardin de Ville", lat: 45.191806, lng: 5.727535 },
+  "rue-montorge": { label: "Rue Montorge", lat: 45.191486, lng: 5.727436 },
+  "place-grenette": { label: "Place Grenette", lat: 45.191486, lng: 5.727436 },
+  "rue-de-la-republique": { label: "Rue de la République", lat: 45.190995, lng: 5.727565 },
+  "grande-rue": { label: "Grande Rue", lat: 45.191314, lng: 5.728000 },
+  "rue-jean-jacques-rousseau-retour": { label: "Rue Jean-Jacques Rousseau", lat: 45.191539, lng: 5.728211 },
+  "maison-du-docteur-gagnon": { label: "Maison du Docteur Gagnon", lat: 45.191580, lng: 5.728147 },
+  "sator-arepo-tenet-opera-rotas": { label: "Sator Arepo Tenet Opera Rotas", lat: 45.191592, lng: 5.728387 },
+  "rue-lafayette": { label: "Rue Lafayette", lat: 45.191279, lng: 5.729209 },
+  "place-sainte-claire-retour": { label: "Place Sainte-Claire", lat: 45.191112, lng: 5.730201 },
+};

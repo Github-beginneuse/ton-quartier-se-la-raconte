@@ -4,12 +4,14 @@
 // deviennent une phrase lue ("Rue X."). Les écritures qu'une voix de synthèse lit mal
 // (siècles en chiffres romains, "7e", "1er", "n°", "m²"...) sont écrites en toutes lettres.
 // Les sources ne sont jamais exportées : elles restent écrites (cahier des charges).
+// Les repères de mise en espace ({@lieu}, {arrêt}...) ne sont pas lus.
 //
 //   node scripts/walks/export-audio-text.mjs <slug> [dossier=C:/DEV/voix-locale/textes]
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
+import { stripAnchors } from "./anchors.mjs";
 
 const [slug, outArg] = process.argv.slice(2);
 if (!slug) {
@@ -100,7 +102,7 @@ function forSpeech(text) {
 }
 
 function parts(text) {
-  return text
+  return stripAnchors(text)
     .split(/\n\s*\n/)
     .map((p) => p.trim())
     .filter(Boolean)

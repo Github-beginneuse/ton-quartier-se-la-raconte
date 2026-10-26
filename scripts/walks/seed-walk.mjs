@@ -7,11 +7,13 @@
 //
 // Une nouvelle balade est créée en brouillon. Une balade existante garde son statut
 // (brouillon ou publiée) : seul son contenu est remplacé, lieux et sources compris.
+// Les repères de mise en espace ({@lieu}, {arrêt}...) sont retirés du texte enregistré.
 // Lit DATABASE_URL dans .env, sans jamais l'afficher.
 
 import { readFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 import { neon } from "@neondatabase/serverless";
+import { stripAnchors } from "./anchors.mjs";
 
 const slug = process.argv[2];
 if (!slug) {
@@ -21,7 +23,8 @@ if (!slug) {
 
 const root = new URL("../../", import.meta.url);
 const dir = new URL(`./scripts/walks/${slug}/`, root);
-const { walk, places, sources, accessedOn } = await import(pathToFileURL(new URL("walk.mjs", dir).pathname.replace(/^\/([A-Za-z]:)/, "$1")).href);
+const { walk: source, places, sources, accessedOn } = await import(pathToFileURL(new URL("walk.mjs", dir).pathname.replace(/^\/([A-Za-z]:)/, "$1")).href);
+const walk = { ...source, intro: stripAnchors(source.intro), tour: stripAnchors(source.tour), anecdotes: stripAnchors(source.anecdotes) };
 const route = JSON.parse(readFileSync(new URL("route.json", dir), "utf8"));
 if (walk.slug !== slug) throw new Error(`walk.mjs déclare le slug "${walk.slug}", attendu "${slug}"`);
 

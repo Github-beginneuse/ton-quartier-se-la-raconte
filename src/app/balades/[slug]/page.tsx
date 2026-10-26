@@ -36,11 +36,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 /**
  * Un texte stocké en paragraphes séparés par une ligne vide.
  * Un paragraphe qui commence par "## " est un intertitre : la rue où l'on arrive.
+ * Les repères de mise en espace ({@lieu}, {arrêt}...) sont retirés à l'enregistrement ;
+ * on les retire aussi ici, au cas où.
  */
 function Paragraphs({ text }: { text: string }) {
   return (
     <>
       {text
+        .replace(/^(?:\{[^}\n]*\}[ \t]*)+/gm, "")
         .split(/\n\s*\n/)
         .filter((p) => p.trim() !== "")
         .map((p, i) =>

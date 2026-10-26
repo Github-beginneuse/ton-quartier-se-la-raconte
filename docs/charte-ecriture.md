@@ -42,9 +42,10 @@ Chaque rue, chaque lieu suit le même déroulé :
 
 ## 5. Le calage sur la marche
 
-- Vitesse de marche : 4,5 km/h. Vitesse de lecture : environ 150 mots par minute.
-- Pour chaque rue : nombre de mots ≈ minutes de marche × 150 (outil : `scripts/walks/streets-along-route.mjs`).
+- Vitesse de marche : 4,5 km/h. Vitesse de lecture : environ 145 mots par minute (mesurée sur les audios déjà fabriqués : de 133 à 156 selon les textes).
+- Pour chaque rue : nombre de mots ≈ minutes de marche × 145 (outil : `scripts/walks/streets-along-route.mjs`).
 - Le texte d’une rue est entendu **dans cette rue** : on ne parle pas d’un bâtiment déjà dépassé.
+- **Mise en espace** : un paragraphe qui parle d’un lieu commence par un repère `{@identifiant}`, déclaré avec ses coordonnées dans `anchors` (walk.mjs). Autres repères : `{arrêt}` (on demande de s’arrêter pour écouter), `{reprise}` (on repart), `{attendre}` (l’audio a été mis sur pause jusqu’à ce lieu). Les repères ne sont ni affichés, ni lus, ni enregistrés en base. Coordonnées proposées par `node scripts/walks/anchors-along-route.mjs <slug>` ; contrôle par `node scripts/walks/mise-en-espace.mjs <slug>`, qui dit pour chaque paragraphe où l’on se trouve quand il commence (trop tôt, trop tard, ordre inversé) et écrit `mise-en-espace.md` dans le dossier de la balade.
 - **Pauses d’observation** : quand il y a quelque chose à regarder (une façade, un toit, une plaque), on invite l’auditeur à **mettre l’audio sur pause**, à prendre le temps de regarder, puis à reprendre. Formule type : « Mettez l’audio sur pause, prenez le temps de regarder, puis reprenez l’écoute. » À l’écrit, la même invitation dit « Prenez le temps de regarder ».
 
 ## 6. Ce que l’on montre
@@ -58,6 +59,7 @@ Chaque rue, chaque lieu suit le même déroulé :
 - [ ] Pas plus de deux dates par histoire.
 - [ ] Chaque arrêt a son accroche et sa transition.
 - [ ] La longueur de chaque rue correspond à son temps de marche.
+- [ ] Le rapport de mise en espace ne signale plus de problème (ou ceux qui restent sont assumés).
 - [ ] Le texte a été lu à voix haute et validé par l’autrice.
 
 ## Exemple
