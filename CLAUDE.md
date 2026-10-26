@@ -12,6 +12,7 @@ Balades à pied commentées pour découvrir l'histoire de votre quartier : parco
 - **API**: tRPC v11
 - **ORM**: Drizzle
 - **Déploiement**: Vercel
+- **Email**: Brevo SDK v5 (`BrevoClient`) - e-mails transactionnels via `sendMail()` dans `src/server/mail.ts`
 - **Dark mode**: next-themes (clair / sombre / système, défaut système) + Tailwind v4 `@custom-variant dark`
 - **Cartes** : MapLibre GL JS + OpenFreeMap (fonds de carte). Composant : `src/components/site/map.tsx` (client) enveloppé par `map-loader.tsx` (SSR-safe).
 - **Database**: Neon PostgreSQL (Frankfurt, projet `billowing-mode-49690046`)
@@ -67,6 +68,7 @@ Bloc tenu par le plugin Hypervibe : ces règles valent pour ce projet (Next.js, 
 - Communication: the user of this app is NON-TECHNICAL. In all your summaries (what was done, what remains, problems encountered, manual steps), explain in clear and understandable language, **with the corresponding technical term in parentheses when possible** - the user learns the vocabulary along the way. Keep the bare jargon only in the code and the code comments.
 - **Écriture des balades** : suivre `docs/charte-ecriture.md` (écrire pour l’oreille, une ou deux dates par histoire, accroche / récit / sens / transition, calage sur la marche).
 - **Contenu des balades** : uniquement des faits sourcés (table `source`), rédigés en brouillon (`status = draft`) et publiés seulement sur demande de l’éditrice. Une balade = un dossier `scripts/walks/<slug>/` (walk.mjs + route.json), saisi avec `node scripts/walks/seed-walk.mjs <slug>`. Repérage : `scripts/walks/pois-along-route.mjs` et `scripts/walks/streets-along-route.mjs`.
+- Email: always pipe user data through `escapeForBrevo()` (from `~/server/mail`) before inserting into `htmlContent`. NEVER let a raw `{{` into `htmlContent` or `textContent`.
 - **Data** : Optimistic UI - l'interface se met à jour tout de suite, la base se synchronise en arrière-plan. Ne jamais bloquer l'interface en attendant la réponse du serveur.
 - **Design** : toujours lire `src/styles/globals.css` avant de créer un composant - les CSS variables de palette, fonts et espacements y sont définies. Ne jamais utiliser de couleurs Tailwind par défaut. Police par défaut : Geist Sans.
 - **UI** : toujours utiliser les composants shadcn/ui de `~/components/ui/` avant de créer des composants custom. Installer de nouveaux composants avec `npx shadcn@latest add <name>` (toujours `npx`, jamais `pnpm dlx` - ce dernier échoue avec ERR_PNPM_NO_IMPORTER_MANIFEST_FOUND).
@@ -88,6 +90,10 @@ Vérifier en fin de chaîne : `vercel env pull .env.check --environment=producti
 
 ## Variables d'environnement
 - `DATABASE_URL` - Neon PostgreSQL connection string (secret, jamais affiché).
+- `BREVO_API_KEY` - clé API Brevo (secret)
+- `BREVO_SENDER_EMAIL` - expéditeur (ballandj@lavache.com, vérifié chez Brevo)
+- `BREVO_SENDER_NAME` - nom d'expéditeur
+- `CONTACT_RECIPIENT_EMAIL` - destinataire des notifications de demandes (facultatif, sinon BREVO_SENDER_EMAIL)
 - `NEXT_PUBLIC_APP_URL` - URL publique du site (https://ton-quartier-se-la-raconte.vercel.app en prod/preview, http://localhost:3000 en dev).
 
 ## Backups
@@ -108,3 +114,19 @@ La carte est rendue par <MapLoader /> (import dynamique, ssr: false) : le compos
 **SEO + accessibilité** : toute page avec une carte a un `<noscript>` listant les lieux + lien `google.com/maps/search/?api=1&query=lat,lng`.
 
 **Worker MapLibre (v6)** : `public/maplibre/` est recopié depuis node_modules par `scripts/copy-maplibre-worker.mjs` (hooks predev, prebuild, prepreview) et ignoré par git. Toute nouvelle carte commence par `import "~/components/site/maplibre-worker";`. Ne jamais redescendre maplibre-gl sous 6.4.1 (faille XSS) ni react-map-gl sous 8.1.2.
+
+## Email - Brevo quirk
+
+Brevo runs implicit Mustache-style templating on `htmlContent` and `textContent` at send time. Any `{{` in the body raises an async parse failure - the SDK call already returned 201, so the `try/catch` sees nothing and the email is silently dropped.
+
+**Rules:**
+- Always pipe user-provided or error-derived strings through `escapeForBrevo()` before inserting into `htmlContent`.
+- For `textContent`, at minimum neutralize `{{` with `.replace(/{{/g, "{ {")`.
+- Treat `await sendMail(...)` as "best effort, not confirmed sent".
+
+## Données personnelles - demandes de balade
+
+Page `/recevoir-une-balade` → table `walk_request` (e-mail, point de départ = rue ou carrefour, jamais l'adresse complète, lieu souhaité facultatif, date du consentement). Chaque demande envoie un e-mail à l'éditrice (avec toutes les infos pour créer la balade) et une confirmation à la personne (router `walkRequest.create`, rate limit + champ piège).
+- **Conservation** : jusqu'à la fin du test, et au plus 12 mois après la demande. Purge manuelle : `DELETE` via `scripts/neon/run-sql.mjs` (drapeau `--destructif`), sur demande de l'éditrice ou à l'échéance.
+- **Droits** : demande de suppression par e-mail à l'éditrice → supprimer la ligne correspondante.
+- Ne jamais afficher ces données dans le site public ; pas d'interface d'administration pour l'instant (lecture à la demande de l'éditrice).

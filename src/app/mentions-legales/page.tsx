@@ -68,7 +68,7 @@ export default function LegalNoticePage() {
       <section className="mt-8 space-y-2">
         <h2 className="text-xl font-semibold">Données personnelles</h2>
         <p>
-          Le site ne demande ni inscription ni compte. Le détail des données traitées figure dans la{" "}
+          Le site ne demande pas de compte. La page « Recevoir une balade » recueille, avec votre accord, une adresse e-mail et un point de départ pour préparer une balade. Le détail des données traitées figure dans la{" "}
           <Link href="/politique-de-confidentialite" className="cursor-pointer underline underline-offset-4">
             politique de confidentialité
           </Link>

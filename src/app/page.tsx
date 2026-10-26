@@ -16,10 +16,17 @@ export default async function HomePage() {
         <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">
           Marchez, votre quartier vous raconte son histoire
         </h1>
-        <p className="mt-4 text-lg text-muted-foreground">
-          Des balades courtes, à pied, vers un, deux ou trois lieux. En chemin : les habitants, les
-          événements et les bâtiments qui ont fait le quartier, avec leurs sources.
+        <p className="text-muted-foreground mt-4 text-lg">
+          Des balades courtes, à pied, vers un, deux ou trois lieux. En chemin :
+          les habitants, les événements et les bâtiments qui ont fait le
+          quartier, avec leurs sources.
         </p>
+        <Link
+          href="/recevoir-une-balade"
+          className="bg-primary text-primary-foreground focus-visible:outline-primary mt-6 inline-flex min-h-12 cursor-pointer items-center rounded-md px-5 py-3 font-semibold hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2"
+        >
+          Recevoir une balade près de chez moi
+        </Link>
       </section>
 
       <section aria-labelledby="balades-titre">
@@ -27,22 +34,28 @@ export default async function HomePage() {
           Les balades
         </h2>
         {walks.length === 0 ? (
-          <p className="text-muted-foreground">Les premières balades arrivent bientôt.</p>
+          <p className="text-muted-foreground">
+            Les premières balades arrivent bientôt.
+          </p>
         ) : (
           <ul className="grid gap-4">
             {walks.map((w) => (
               <li key={w.slug}>
                 <Link
                   href={`/balades/${w.slug}`}
-                  className="block cursor-pointer rounded-xl border border-border bg-card p-5 transition-colors hover:border-primary focus-visible:outline-2 focus-visible:outline-primary"
+                  className="border-border bg-card hover:border-primary focus-visible:outline-primary block cursor-pointer rounded-xl border p-5 transition-colors focus-visible:outline-2"
                 >
                   <div className="flex flex-wrap items-center gap-2">
                     <h3 className="text-lg font-semibold">{w.title}</h3>
-                    {w.status === "draft" && <Badge variant="outline">Brouillon</Badge>}
+                    {w.status === "draft" && (
+                      <Badge variant="outline">Brouillon</Badge>
+                    )}
                   </div>
-                  <p className="mt-1 text-sm text-muted-foreground">
+                  <p className="text-muted-foreground mt-1 text-sm">
                     {w.neighborhood} ·{" "}
-                    <span className="font-semibold text-primary">{formatDuration(w.durationMinutes)}</span>{" "}
+                    <span className="text-primary font-semibold">
+                      {formatDuration(w.durationMinutes)}
+                    </span>{" "}
                     · {formatDistance(w.distanceMeters)}
                   </p>
                 </Link>

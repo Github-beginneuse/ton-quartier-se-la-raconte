@@ -2,6 +2,7 @@ import { createCallerFactory, createTRPCRouter } from "~/server/api/trpc";
 
 import { healthcheckRouter } from "~/server/api/routers/healthcheck";
 import { walkRouter } from "~/server/api/routers/walk";
+import { walkRequestRouter } from "~/server/api/routers/walk-request";
 /**
  * This is the primary router for your server.
  *
@@ -10,6 +11,7 @@ import { walkRouter } from "~/server/api/routers/walk";
 export const appRouter = createTRPCRouter({
   healthcheck: healthcheckRouter,
   walk: walkRouter,
+  walkRequest: walkRequestRouter,
 });
 
 // export type definition of API

@@ -36,6 +36,16 @@ export default function PrivacyPolicyPage() {
             liste exhaustive figure dans la section <em>Sous-traitants</em> ci-dessous, où chaque
             destinataire indique précisément les données qu’il traite et pour quelle finalité.
           </p>
+          <p>
+            <strong>Demande de balade test</strong> (page « Recevoir une balade ») : nous collectons
+            votre adresse e-mail, le point de départ que vous indiquez (une rue, une place ou un
+            carrefour, et non votre adresse complète) et, si vous le précisez, un lieu que vous
+            aimeriez voir. Ces données servent uniquement à préparer votre balade et à vous envoyer
+            son lien par e-mail. Elles reposent sur votre consentement, donné en cochant la case du
+            formulaire. Elles sont conservées jusqu’à la fin de la phase de test, et au plus 12 mois
+            après votre demande, puis supprimées. Elles sont stockées chez Neon (base de données,
+            Union européenne) et les e-mails sont envoyés par Brevo.
+          </p>
         </Section>
 
         <Section title="3. Base légale du traitement">

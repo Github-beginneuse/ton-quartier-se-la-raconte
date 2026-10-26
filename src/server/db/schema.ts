@@ -87,3 +87,18 @@ export const placesRelations = relations(places, ({ one }) => ({
 export const sourcesRelations = relations(sources, ({ one }) => ({
   walk: one(walks, { fields: [sources.walkId], references: [walks.id] }),
 }));
+
+/**
+ * Demandes de balade test (page /recevoir-une-balade).
+ * Données personnelles : uniquement le nécessaire (pas d'adresse complète, une rue ou
+ * un carrefour). Conservation : jusqu'à la fin du test, au plus 12 mois après
+ * l'inscription, puis suppression (voir CLAUDE.md, « Données personnelles »).
+ */
+export const walkRequests = createTable("walk_request", (d) => ({
+  id: d.integer().primaryKey().generatedByDefaultAsIdentity(),
+  email: d.varchar({ length: 254 }).notNull(),
+  startPlace: d.varchar({ length: 200 }).notNull(),
+  placeToSee: d.varchar({ length: 500 }),
+  consentAt: d.timestamp({ withTimezone: true }).notNull(),
+  createdAt: d.timestamp({ withTimezone: true }).notNull().defaultNow(),
+}));
