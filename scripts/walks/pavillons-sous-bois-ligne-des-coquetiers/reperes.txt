@@ -1,0 +1,108 @@
+## Aller (1015 m)
+
+position | type | nom | virage en y entrant | identifiant proposé
+0 m | rue | Allée Émile Zola | tout droit (on la croise ou on y entre sans tourner) | allee-emile-zola
+0 m | lieu à 39 m | Église Notre-Dame-de-Lourdes |  | eglise-notre-dame-de-lourdes
+40 m | rue | Allée du Chevalier de la Barre | tout droit (on la croise ou on y entre sans tourner) | allee-du-chevalier-de-la-barre
+95 m | rue | Allée Balzac | tout droit (on la croise ou on y entre sans tourner) | allee-balzac
+215 m | rue | Allée du Garde Chasse | légèrement à droite | allee-du-garde-chasse
+215 m | rue | Rond-Point du 11 Novembre 1918 et du 8 Mai 1945 | légèrement à droite | rond-point-du-11-novembre-1918-et-du-8-mai-1945
+225 m | rue | Allée Jean-Baptiste Clément | légèrement à droite | allee-jean-baptiste-clement
+230 m | rue | Allée Ledru Rollin | légèrement à droite | allee-ledru-rollin
+400 m | lieu à 63 m | Les Pavillons-sous-Bois |  | les-pavillons-sous-bois
+445 m | rue | Allée Pierre et Marie Curie | légèrement à gauche | allee-pierre-et-marie-curie
+460 m | rue | Allée Robillard | légèrement à gauche | allee-robillard
+465 m | rue | Place Roger Salengro | légèrement à gauche | place-roger-salengro
+500 m | rue | Allée Henri Barbusse | légèrement à gauche | allee-henri-barbusse
+544 m | lieu à 37 m | École primaire Robillard |  | ecole-primaire-robillard
+555 m | rue | Allée Jules Auffret | tout droit (on la croise ou on y entre sans tourner) | allee-jules-auffret
+780 m | rue | Avenue du Président Wilson | tout droit (on la croise ou on y entre sans tourner) | avenue-du-president-wilson
+835 m | rue | Allée Voltaire | tout droit (on la croise ou on y entre sans tourner) | allee-voltaire
+895 m | rue | Allée Huguette | tout droit (on la croise ou on y entre sans tourner) | allee-huguette
+930 m | rue | Allée Maurice | tout droit (on la croise ou on y entre sans tourner) | allee-maurice
+1005 m | rue | Boulevard Louis Pasteur | tout droit (on la croise ou on y entre sans tourner) | boulevard-louis-pasteur
+1015 m | lieu à 52 m | Garage automobile Renault |  | garage-automobile-renault
+1015 m | lieu à 104 m | Groupe Scolaire Sainte Louise de Marillac |  | groupe-scolaire-sainte-louise-de-marillac
+
+### Virages (Aller)
+
+position | virage | rue où l'on se trouve juste après
+240 m | légèrement à droite (51°) | Allée Ledru Rollin
+465 m | légèrement à gauche (38°) | Place Roger Salengro
+520 m | légèrement à gauche (38°) | Allée Henri Barbusse
+
+## Retour (1250 m)
+
+position | type | nom | virage en y entrant | identifiant proposé
+0 m | rue | Allée Henri Barbusse | tout droit (on la croise ou on y entre sans tourner) | allee-henri-barbusse-retour
+0 m | rue | Boulevard Louis Pasteur | tout droit (on la croise ou on y entre sans tourner) | boulevard-louis-pasteur-retour
+0 m | lieu à 52 m | Garage automobile Renault |  | garage-automobile-renault
+19 m | lieu à 103 m | Groupe Scolaire Sainte Louise de Marillac |  | groupe-scolaire-sainte-louise-de-marillac
+39 m | lieu à 56 m | Lycée professionnel privé Jeanne la Lorraine |  | lycee-professionnel-prive-jeanne-la-lorraine
+75 m | rue | Allée Maurice | tout droit (on la croise ou on y entre sans tourner) | allee-maurice-retour
+165 m | rue | Allée du Trésor Perdu | à gauche | allee-du-tresor-perdu
+265 m | rue | Allée Jean-Jacques Rousseau | tout droit (on la croise ou on y entre sans tourner) | allee-jean-jacques-rousseau
+330 m | rue | Allée Voltaire | tout droit (on la croise ou on y entre sans tourner) | allee-voltaire-retour
+385 m | rue | Allée de Bouvines | tout droit (on la croise ou on y entre sans tourner) | allee-de-bouvines
+385 m | rue | Avenue du Président Wilson | tout droit (on la croise ou on y entre sans tourner) | avenue-du-president-wilson-retour
+610 m | rue | Allée Jules Auffret | tout droit (on la croise ou on y entre sans tourner) | allee-jules-auffret-retour
+700 m | rue | Allée Robillard | à droite | allee-robillard-retour
+805 m | rue | Allée Jean-Baptiste Clément | à gauche | allee-jean-baptiste-clement-retour
+830 m | rue | Allée des Arquebuses | à gauche | allee-des-arquebuses
+960 m | rue | Allée du Chevalier de la Barre | à gauche | allee-du-chevalier-de-la-barre-retour
+1095 m | rue | Allée Édouard Vaillant | tout droit (on la croise ou on y entre sans tourner) | allee-edouard-vaillant
+1185 m | rue | Allée Émile Zola | à droite | allee-emile-zola-retour
+1250 m | lieu à 39 m | Église Notre-Dame-de-Lourdes |  | eglise-notre-dame-de-lourdes
+
+### Virages (Retour)
+
+position | virage | rue où l'on se trouve juste après
+175 m | à gauche (89°) | Allée du Trésor Perdu
+715 m | à droite (83°) | Allée Robillard
+820 m | à gauche (116°) | Allée des Arquebuses
+850 m | légèrement à droite (56°) | Allée des Arquebuses
+970 m | à gauche (85°) | Allée du Chevalier de la Barre
+1200 m | à droite (61°) | Allée Émile Zola
+
+## À copier dans walk.mjs (ne garder que les lieux dont parle le texte)
+
+export const anchors = {
+  "allee-emile-zola": { label: "Allée Émile Zola", lat: 48.908794, lng: 2.503474 },
+  "eglise-notre-dame-de-lourdes": { label: "Église Notre-Dame-de-Lourdes", lat: 48.908880, lng: 2.503990 },
+  "allee-du-chevalier-de-la-barre": { label: "Allée du Chevalier de la Barre", lat: 48.908445, lng: 2.503609 },
+  "allee-balzac": { label: "Allée Balzac", lat: 48.907966, lng: 2.503796 },
+  "allee-du-garde-chasse": { label: "Allée du Garde Chasse", lat: 48.906923, lng: 2.504216 },
+  "rond-point-du-11-novembre-1918-et-du-8-mai-1945": { label: "Rond-Point du 11 Novembre 1918 et du 8 Mai 1945", lat: 48.906923, lng: 2.504216 },
+  "allee-jean-baptiste-clement": { label: "Allée Jean-Baptiste Clément", lat: 48.906836, lng: 2.504251 },
+  "allee-ledru-rollin": { label: "Allée Ledru Rollin", lat: 48.906807, lng: 2.504285 },
+  "les-pavillons-sous-bois": { label: "Les Pavillons-sous-Bois", lat: 48.905531, lng: 2.505669 },
+  "allee-pierre-et-marie-curie": { label: "Allée Pierre et Marie Curie", lat: 48.904997, lng: 2.504995 },
+  "allee-robillard": { label: "Allée Robillard", lat: 48.904865, lng: 2.505040 },
+  "place-roger-salengro": { label: "Place Roger Salengro", lat: 48.904824, lng: 2.505063 },
+  "allee-henri-barbusse": { label: "Allée Henri Barbusse", lat: 48.904647, lng: 2.505456 },
+  "ecole-primaire-robillard": { label: "École primaire Robillard", lat: 48.904902, lng: 2.505959 },
+  "allee-jules-auffret": { label: "Allée Jules Auffret", lat: 48.904582, lng: 2.506161 },
+  "avenue-du-president-wilson": { label: "Avenue du Président Wilson", lat: 48.903628, lng: 2.508843 },
+  "allee-voltaire": { label: "Allée Voltaire", lat: 48.903377, lng: 2.509491 },
+  "allee-huguette": { label: "Allée Huguette", lat: 48.903102, lng: 2.510197 },
+  "allee-maurice": { label: "Allée Maurice", lat: 48.902941, lng: 2.510609 },
+  "boulevard-louis-pasteur": { label: "Boulevard Louis Pasteur", lat: 48.902598, lng: 2.511492 },
+  "garage-automobile-renault": { label: "Garage automobile Renault", lat: 48.902280, lng: 2.512188 },
+  "groupe-scolaire-sainte-louise-de-marillac": { label: "Groupe Scolaire Sainte Louise de Marillac", lat: 48.902170, lng: 2.512917 },
+  "allee-henri-barbusse-retour": { label: "Allée Henri Barbusse", lat: 48.902551, lng: 2.511611 },
+  "boulevard-louis-pasteur-retour": { label: "Boulevard Louis Pasteur", lat: 48.902551, lng: 2.511611 },
+  "lycee-professionnel-prive-jeanne-la-lorraine": { label: "Lycée professionnel privé Jeanne la Lorraine", lat: 48.902560, lng: 2.512545 },
+  "allee-maurice-retour": { label: "Allée Maurice", lat: 48.903110, lng: 2.512184 },
+  "allee-du-tresor-perdu": { label: "Allée du Trésor Perdu", lat: 48.903787, lng: 2.512859 },
+  "allee-jean-jacques-rousseau": { label: "Allée Jean-Jacques Rousseau", lat: 48.904310, lng: 2.511908 },
+  "allee-voltaire-retour": { label: "Allée Voltaire", lat: 48.904633, lng: 2.511167 },
+  "allee-de-bouvines": { label: "Allée de Bouvines", lat: 48.904907, lng: 2.510540 },
+  "avenue-du-president-wilson-retour": { label: "Avenue du Président Wilson", lat: 48.904907, lng: 2.510540 },
+  "allee-jules-auffret-retour": { label: "Allée Jules Auffret", lat: 48.906024, lng: 2.507973 },
+  "allee-robillard-retour": { label: "Allée Robillard", lat: 48.906474, lng: 2.506950 },
+  "allee-jean-baptiste-clement-retour": { label: "Allée Jean-Baptiste Clément", lat: 48.907245, lng: 2.507443 },
+  "allee-des-arquebuses": { label: "Allée des Arquebuses", lat: 48.907360, lng: 2.507350 },
+  "allee-du-chevalier-de-la-barre-retour": { label: "Allée du Chevalier de la Barre", lat: 48.908346, lng: 2.506722 },
+  "allee-edouard-vaillant": { label: "Allée Édouard Vaillant", lat: 48.908225, lng: 2.505039 },
+  "allee-emile-zola-retour": { label: "Allée Émile Zola", lat: 48.908321, lng: 2.503822 },
+};
