@@ -32,6 +32,11 @@ const WALK_AUDIO: Record<string, Partial<Record<AudioPart, AudioTrack>>> = {
     "sur-place": track("daudet-blandan", "2-sur-place", 330, 2.6),
     retour: track("daudet-blandan", "3-retour", 711, 5.7),
   },
+  "grenoble-sainte-claire": {
+    aller: track("grenoble-sainte-claire", "1-aller", 919, 7.4),
+    "sur-place": track("grenoble-sainte-claire", "2-sur-place", 227, 1.8),
+    retour: track("grenoble-sainte-claire", "3-retour", 630, 5),
+  },
 };
 
 export function getWalkAudio(slug: string) {
