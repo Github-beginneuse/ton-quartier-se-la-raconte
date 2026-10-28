@@ -1,0 +1,97 @@
+## Aller (653 m)
+
+position | type | nom | virage en y entrant | identifiant proposé
+0 m | rue | Allée Émile Zola | tout droit (on la croise ou on y entre sans tourner) | allee-emile-zola
+0 m | lieu à 39 m | Église Notre-Dame-de-Lourdes |  | eglise-notre-dame-de-lourdes
+30 m | rue | Avenue Aristide Briand | tout droit (on la croise ou on y entre sans tourner) | avenue-aristide-briand
+45 m | rue | Allée Louis Calmanovic | tout droit (on la croise ou on y entre sans tourner) | allee-louis-calmanovic
+105 m | lieu à 47 m | Crèche Départementale Marcelin Berthelot |  | creche-departementale-marcelin-berthelot
+110 m | rue | Allée Marcelin Berthelot | tout droit (on la croise ou on y entre sans tourner) | allee-marcelin-berthelot
+123 m | lieu à 41 m | École maternelle Marguerite Léopold |  | ecole-maternelle-marguerite-leopold
+270 m | rue | Allée du Colonel Fabien | à droite | allee-du-colonel-fabien
+270 m | rue | Allée Gabriel | à droite | allee-gabriel
+350 m | rue | Allée Cabrolier | à gauche | allee-cabrolier
+355 m | rue | Allée des Mésanges | à gauche | allee-des-mesanges
+530 m | rue | Allée Hippolyte Vincent | tout droit (on la croise ou on y entre sans tourner) | allee-hippolyte-vincent
+610 m | rue | Impasse des Mésanges | tout droit (on la croise ou on y entre sans tourner) | impasse-des-mesanges
+630 m | rue | Piste cyclable de l'Ourcq | tout droit (on la croise ou on y entre sans tourner) | piste-cyclable-de-l-ourcq
+640 m | rue | Chemin de halage du canal de l'Ourcq | tout droit (on la croise ou on y entre sans tourner) | chemin-de-halage-du-canal-de-l-ourcq
+653 m | lieu à 96 m | École élémentaire Jules Verne |  | ecole-elementaire-jules-verne
+653 m | lieu à 84 m | École primaire d'application Jules Verne |  | ecole-primaire-d-application-jules-verne
+
+### Virages (Aller)
+
+position | virage | rue où l'on se trouve juste après
+285 m | à droite (85°) | Allée du Colonel Fabien
+370 m | à gauche (86°) | Allée des Mésanges
+
+## Retour (1445 m)
+
+position | type | nom | virage en y entrant | identifiant proposé
+0 m | rue | Piste cyclable de l'Ourcq | tout droit (on la croise ou on y entre sans tourner) | piste-cyclable-de-l-ourcq-retour
+0 m | rue | Chemin de halage du canal de l'Ourcq | tout droit (on la croise ou on y entre sans tourner) | chemin-de-halage-du-canal-de-l-ourcq-retour
+0 m | lieu à 96 m | École élémentaire Jules Verne |  | ecole-elementaire-jules-verne
+0 m | lieu à 84 m | École primaire d'application Jules Verne |  | ecole-primaire-d-application-jules-verne
+375 m | rue | Allée du Canal | à gauche | allee-du-canal
+390 m | rue | Passerelle Anatole-France | légèrement à droite | passerelle-anatole-france
+410 m | rue | Avenue du Général Leclerc | légèrement à droite | avenue-du-general-leclerc
+456 m | lieu à 116 m | Collège Anatole France |  | college-anatole-france
+670 m | rue | Allée du Colonel Fabien | à gauche | allee-du-colonel-fabien-retour
+748 m | lieu à 47 m | École primaire Jean Macé |  | ecole-primaire-jean-mace
+827 m | lieu à 89 m | École élémentaire Julie-Victoire Daubié |  | ecole-elementaire-julie-victoire-daubie
+960 m | rue | Allée Jean Macé | tout droit (on la croise ou on y entre sans tourner) | allee-jean-mace
+1035 m | rue | Allée Robert Schmitt | à droite | allee-robert-schmitt
+1220 m | rue | Avenue Aristide Briand | à gauche | avenue-aristide-briand-retour
+1275 m | rue | Allée des Sansonnets | tout droit (on la croise ou on y entre sans tourner) | allee-des-sansonnets
+1342 m | lieu à 51 m | Crèche Départementale Marcelin Berthelot |  | creche-departementale-marcelin-berthelot
+1375 m | rue | Allée Louis Calmanovic | à droite | allee-louis-calmanovic-retour
+1380 m | rue | Allée Émile Zola | à droite | allee-emile-zola-retour
+1390 m | lieu à 78 m | École maternelle Marguerite Léopold |  | ecole-maternelle-marguerite-leopold
+1445 m | lieu à 39 m | Église Notre-Dame-de-Lourdes |  | eglise-notre-dame-de-lourdes
+
+### Virages (Retour)
+
+position | virage | rue où l'on se trouve juste après
+360 m | à gauche (73°) | Allée du Canal
+390 m | légèrement à droite (39°) | Avenue du Général Leclerc
+675 m | à gauche (102°) | Allée du Colonel Fabien
+1045 m | à droite (89°) | Allée Robert Schmitt
+1230 m | à gauche (86°) | Avenue Aristide Briand
+1390 m | à droite (92°) | Allée Émile Zola
+
+## À copier dans walk.mjs (ne garder que les lieux dont parle le texte)
+
+export const anchors = {
+  "allee-emile-zola": { label: "Allée Émile Zola", lat: 48.908794, lng: 2.503474 },
+  "eglise-notre-dame-de-lourdes": { label: "Église Notre-Dame-de-Lourdes", lat: 48.908880, lng: 2.503990 },
+  "avenue-aristide-briand": { label: "Avenue Aristide Briand", lat: 48.909055, lng: 2.503372 },
+  "allee-louis-calmanovic": { label: "Allée Louis Calmanovic", lat: 48.909187, lng: 2.503325 },
+  "creche-departementale-marcelin-berthelot": { label: "Crèche Départementale Marcelin Berthelot", lat: 48.909617, lng: 2.502512 },
+  "allee-marcelin-berthelot": { label: "Allée Marcelin Berthelot", lat: 48.909756, lng: 2.503124 },
+  "ecole-maternelle-marguerite-leopold": { label: "École maternelle Marguerite Léopold", lat: 48.909947, lng: 2.503628 },
+  "allee-du-colonel-fabien": { label: "Allée du Colonel Fabien", lat: 48.911100, lng: 2.502402 },
+  "allee-gabriel": { label: "Allée Gabriel", lat: 48.911100, lng: 2.502402 },
+  "allee-cabrolier": { label: "Allée Cabrolier", lat: 48.911498, lng: 2.503104 },
+  "allee-des-mesanges": { label: "Allée des Mésanges", lat: 48.911520, lng: 2.503164 },
+  "allee-hippolyte-vincent": { label: "Allée Hippolyte Vincent", lat: 48.912853, lng: 2.502275 },
+  "impasse-des-mesanges": { label: "Impasse des Mésanges", lat: 48.913482, lng: 2.501745 },
+  "piste-cyclable-de-l-ourcq": { label: "Piste cyclable de l'Ourcq", lat: 48.913640, lng: 2.501613 },
+  "chemin-de-halage-du-canal-de-l-ourcq": { label: "Chemin de halage du canal de l'Ourcq", lat: 48.913718, lng: 2.501545 },
+  "ecole-elementaire-jules-verne": { label: "École élémentaire Jules Verne", lat: 48.914586, lng: 2.500869 },
+  "ecole-primaire-d-application-jules-verne": { label: "École primaire d'application Jules Verne", lat: 48.914473, lng: 2.500893 },
+  "piste-cyclable-de-l-ourcq-retour": { label: "Piste cyclable de l'Ourcq", lat: 48.913813, lng: 2.501453 },
+  "chemin-de-halage-du-canal-de-l-ourcq-retour": { label: "Chemin de halage du canal de l'Ourcq", lat: 48.913813, lng: 2.501453 },
+  "allee-du-canal": { label: "Allée du Canal", lat: 48.911211, lng: 2.498395 },
+  "passerelle-anatole-france": { label: "Passerelle Anatole-France", lat: 48.911111, lng: 2.498357 },
+  "avenue-du-general-leclerc": { label: "Avenue du Général Leclerc", lat: 48.910969, lng: 2.498190 },
+  "college-anatole-france": { label: "Collège Anatole France", lat: 48.911247, lng: 2.496522 },
+  "allee-du-colonel-fabien-retour": { label: "Allée du Colonel Fabien", lat: 48.909084, lng: 2.496155 },
+  "ecole-primaire-jean-mace": { label: "École primaire Jean Macé", lat: 48.908903, lng: 2.497335 },
+  "ecole-elementaire-julie-victoire-daubie": { label: "École élémentaire Julie-Victoire Daubié", lat: 48.908920, lng: 2.498556 },
+  "allee-jean-mace": { label: "Allée Jean Macé", lat: 48.910201, lng: 2.499558 },
+  "allee-robert-schmitt": { label: "Allée Robert Schmitt", lat: 48.910531, lng: 2.500453 },
+  "avenue-aristide-briand-retour": { label: "Avenue Aristide Briand", lat: 48.909062, lng: 2.501166 },
+  "allee-des-sansonnets": { label: "Allée des Sansonnets", lat: 48.909039, lng: 2.501771 },
+  "allee-louis-calmanovic-retour": { label: "Allée Louis Calmanovic", lat: 48.909243, lng: 2.503104 },
+  "allee-emile-zola-retour": { label: "Allée Émile Zola", lat: 48.909255, lng: 2.503170 },
+};
