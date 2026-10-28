@@ -1,0 +1,69 @@
+## Aller (704 m)
+
+position | type | nom | virage en y entrant | identifiant proposé
+0 m | rue | Allée Émile Zola | tout droit (on la croise ou on y entre sans tourner) | allee-emile-zola
+0 m | lieu à 39 m | Église Notre-Dame-de-Lourdes |  | eglise-notre-dame-de-lourdes
+40 m | rue | Allée du Chevalier de la Barre | à droite | allee-du-chevalier-de-la-barre
+190 m | rue | Allée du Garde Chasse | tout droit (on la croise ou on y entre sans tourner) | allee-du-garde-chasse
+315 m | rue | Passage des Fleurs | tout droit (on la croise ou on y entre sans tourner) | passage-des-fleurs
+365 m | rue | Rue des Écoles | tout droit (on la croise ou on y entre sans tourner) | rue-des-ecoles
+435 m | rue | Allée Pierre et Marie Curie | légèrement à droite | allee-pierre-et-marie-curie
+610 m | rue | Avenue Aristide Briand | légèrement à gauche | avenue-aristide-briand
+612 m | lieu à 106 m | École primaire Jean Macé |  | ecole-primaire-jean-mace
+704 m | lieu à 24 m | Pavillon de garde |  | pavillon-de-garde
+
+### Virages (Aller)
+
+position | virage | rue où l'on se trouve juste après
+50 m | à droite (105°) | Allée du Chevalier de la Barre
+450 m | légèrement à droite (45°) | Allée Pierre et Marie Curie
+630 m | légèrement à gauche (42°) | Avenue Aristide Briand
+
+## Retour (956 m)
+
+position | type | nom | virage en y entrant | identifiant proposé
+0 m | rue | Avenue Jean Jaurès | tout droit (on la croise ou on y entre sans tourner) | avenue-jean-jaures
+0 m | rue | Allée Edmond Richer | tout droit (on la croise ou on y entre sans tourner) | allee-edmond-richer
+0 m | lieu à 28 m | Pavillon de garde |  | pavillon-de-garde
+100 m | rue | Allée Xavier Privas | tout droit (on la croise ou on y entre sans tourner) | allee-xavier-privas
+400 m | rue | Allée Jean-Baptiste Clément | à gauche | allee-jean-baptiste-clement
+475 m | rue | Allée Pierre et Marie Curie | tout droit (on la croise ou on y entre sans tourner) | allee-pierre-et-marie-curie-retour
+680 m | rue | Allée Ledru Rollin | tout droit (on la croise ou on y entre sans tourner) | allee-ledru-rollin
+680 m | rue | Rond-Point du 11 Novembre 1918 et du 8 Mai 1945 | tout droit (on la croise ou on y entre sans tourner) | rond-point-du-11-novembre-1918-et-du-8-mai-1945
+685 m | rue | Allée du Garde Chasse | tout droit (on la croise ou on y entre sans tourner) | allee-du-garde-chasse-retour
+690 m | rue | Allée Émile Zola | tout droit (on la croise ou on y entre sans tourner) | allee-emile-zola-retour
+835 m | rue | Allée Balzac | tout droit (on la croise ou on y entre sans tourner) | allee-balzac
+890 m | rue | Allée du Chevalier de la Barre | tout droit (on la croise ou on y entre sans tourner) | allee-du-chevalier-de-la-barre-retour
+956 m | lieu à 39 m | Église Notre-Dame-de-Lourdes |  | eglise-notre-dame-de-lourdes
+
+### Virages (Retour)
+
+position | virage | rue où l'on se trouve juste après
+415 m | à gauche (90°) | Allée Jean-Baptiste Clément
+720 m | à gauche (116°) | Allée Émile Zola
+
+## À copier dans walk.mjs (ne garder que les lieux dont parle le texte)
+
+export const anchors = {
+  "allee-emile-zola": { label: "Allée Émile Zola", lat: 48.908794, lng: 2.503474 },
+  "eglise-notre-dame-de-lourdes": { label: "Église Notre-Dame-de-Lourdes", lat: 48.908880, lng: 2.503990 },
+  "allee-du-chevalier-de-la-barre": { label: "Allée du Chevalier de la Barre", lat: 48.908445, lng: 2.503609 },
+  "allee-du-garde-chasse": { label: "Allée du Garde Chasse", lat: 48.908021, lng: 2.501880 },
+  "passage-des-fleurs": { label: "Passage des Fleurs", lat: 48.907694, lng: 2.500249 },
+  "rue-des-ecoles": { label: "Rue des Écoles", lat: 48.907573, lng: 2.499590 },
+  "allee-pierre-et-marie-curie": { label: "Allée Pierre et Marie Curie", lat: 48.907396, lng: 2.498671 },
+  "avenue-aristide-briand": { label: "Avenue Aristide Briand", lat: 48.908087, lng: 2.496594 },
+  "ecole-primaire-jean-mace": { label: "École primaire Jean Macé", lat: 48.908903, lng: 2.497335 },
+  "pavillon-de-garde": { label: "Pavillon de garde", lat: 48.907745, lng: 2.495415 },
+  "avenue-jean-jaures": { label: "Avenue Jean Jaurès", lat: 48.907681, lng: 2.495791 },
+  "allee-edmond-richer": { label: "Allée Edmond Richer", lat: 48.907681, lng: 2.495791 },
+  "allee-xavier-privas": { label: "Allée Xavier Privas", lat: 48.907235, lng: 2.496979 },
+  "allee-jean-baptiste-clement": { label: "Allée Jean-Baptiste Clément", lat: 48.905881, lng: 2.500530 },
+  "allee-pierre-et-marie-curie-retour": { label: "Allée Pierre et Marie Curie", lat: 48.906121, lng: 2.501330 },
+  "allee-ledru-rollin": { label: "Allée Ledru Rollin", lat: 48.906680, lng: 2.504002 },
+  "rond-point-du-11-novembre-1918-et-du-8-mai-1945": { label: "Rond-Point du 11 Novembre 1918 et du 8 Mai 1945", lat: 48.906680, lng: 2.504002 },
+  "allee-du-garde-chasse-retour": { label: "Allée du Garde Chasse", lat: 48.906693, lng: 2.504067 },
+  "allee-emile-zola-retour": { label: "Allée Émile Zola", lat: 48.906707, lng: 2.504132 },
+  "allee-balzac": { label: "Allée Balzac", lat: 48.907740, lng: 2.503888 },
+  "allee-du-chevalier-de-la-barre-retour": { label: "Allée du Chevalier de la Barre", lat: 48.908218, lng: 2.503696 },
+};

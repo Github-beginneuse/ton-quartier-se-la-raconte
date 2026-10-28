@@ -99,6 +99,16 @@ out(
     `moins position du lieu (négatif = on n’y est pas encore).`,
 );
 
+// Un repère au milieu d'un paragraphe n'est ni compris ni retiré : il serait affiché et lu.
+for (const [part, nom] of PARTS) {
+  for (const p of walk[part].split(/\n\s*\n/).map((x) => readTags(x.trim()))) {
+    if (/\{[^}\n]*\}/.test(p.text)) {
+      problemes++;
+      out(`Repère au milieu d’un paragraphe (${nom}) : « ${p.text.slice(0, 50)}… ». Le mettre en tête d’un paragraphe.`);
+    }
+  }
+}
+
 for (const [part, nom, mp3Name] of PARTS) {
   const paragraphes = walk[part]
     .split(/\n\s*\n/)
