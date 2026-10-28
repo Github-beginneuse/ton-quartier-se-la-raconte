@@ -73,7 +73,9 @@ Chaque rue, chaque lieu suit le même déroulé :
 
 ## 8. Après la fabrication de l’audio
 
-- Le script de fabrication refait automatiquement les morceaux mal reconnus ou anormalement lents (bruit ou long silence probable), puis liste à la fin ceux qui restent douteux : les réécouter.
+- Le script de fabrication coupe la traîne de bruit que la voix ajoute parfois après le texte, refait automatiquement les morceaux mal reconnus ou anormalement lents (bruit ou long silence probable), puis liste à la fin ceux qui restent douteux : les réécouter.
+- Le nom d’un morceau ne dépend que de son texte : après une correction, seuls les morceaux modifiés sont refaits, pas toute la balade.
+- Un blanc ou un bruit entendu après coup se retouche sans tout refaire : `python C:\DEV\voix-locale\retoucher_morceaux.py <balade>` coupe la traîne des morceaux trop lents (en vérifiant qu’aucun mot n’est perdu), ou les range dans `morceaux\a-refaire\` ; on relance ensuite `fabriquer_audio.py`, qui refait ces morceaux et réassemble les MP3. Les originaux sont gardés dans `morceaux\avant-retouche\`.
 - **Marche test** : noter l’heure de départ, quelques heures de passage, l’heure d’arrivée, et chaque décalage entendu (« le numéro 150 est annoncé alors que je suis au 120 »). Vérifier les paragraphes « À vérifier sur place ». On corrige ensuite avec l’outil de mise en espace.
 
 ## Exemple

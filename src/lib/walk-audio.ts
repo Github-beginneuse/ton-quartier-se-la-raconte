@@ -33,9 +33,9 @@ const WALK_AUDIO: Record<string, Partial<Record<AudioPart, AudioTrack>>> = {
     retour: track("daudet-blandan", "3-retour", 711, 5.7),
   },
   "grenoble-sainte-claire": {
-    aller: track("grenoble-sainte-claire", "1-aller", 919, 7.4),
+    aller: track("grenoble-sainte-claire", "1-aller", 884, 7.1),
     "sur-place": track("grenoble-sainte-claire", "2-sur-place", 227, 1.8),
-    retour: track("grenoble-sainte-claire", "3-retour", 630, 5),
+    retour: track("grenoble-sainte-claire", "3-retour", 617, 4.9),
   },
 };
 
