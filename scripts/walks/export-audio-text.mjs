@@ -87,6 +87,7 @@ const PRONONCIATIONS = [
   [/\bCRS\b/g, "cé, erre, esse"],
   [/\bDRD\b/g, "dé, erre, dé"],
   [/\bSLSS\b/g, "esse, elle, esse, esse"],
+  [/\bRER\b/g, "erre, eu, erre"],
 ];
 
 function forSpeech(text) {

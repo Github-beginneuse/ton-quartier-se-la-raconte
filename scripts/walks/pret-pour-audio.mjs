@@ -101,7 +101,14 @@ const sigles = new Set();
 for (const [k] of PARTS) {
   for (const m of stripAnchors(walk[k]).matchAll(/\b[A-Z]{2,}[0-9]*\b/g)) if (!/^[IVXLC]+$/.test(m[0])) sigles.add(m[0]);
 }
-section("Pas de sigle sans explication (liste à vérifier)", sigles.size === 0, sigles.size ? [`Sigles trouvés : ${[...sigles].join(", ")}. Vérifier qu'ils sont expliqués, et ajoutés à PRONONCIATIONS s'il faut les épeler.`] : []);
+// Un sigle présent dans la liste PRONONCIATIONS de l'export est épelé à l'oral ; reste à vérifier qu'il est expliqué.
+const prononciations = readFileSync(fileURLToPath(new URL("export-audio-text.mjs", import.meta.url)), "utf8");
+const nonEpeles = [...sigles].filter((s) => !prononciations.includes(`\\b${s}\\b`));
+section(
+  "Sigles épelés à l'oral (liste PRONONCIATIONS) ; leur explication reste à vérifier",
+  nonEpeles.length === 0,
+  sigles.size ? [`Sigles trouvés : ${[...sigles].join(", ")}.${nonEpeles.length ? ` À ajouter à PRONONCIATIONS : ${nonEpeles.join(", ")}.` : ""}`] : [],
+);
 
 // 6. Écriture pour l'oreille : parenthèses, tirets cadratins, apostrophes droites, paragraphes trop longs.
 const ecriture = [];

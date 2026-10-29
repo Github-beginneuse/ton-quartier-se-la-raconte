@@ -1,0 +1,125 @@
+# De la rue d’Héliopolis à l’Arc de Triomphe : une victoire, deux maréchaux, une môme et un compositeur
+
+*Brouillon à relire. Rien n’est encore en ligne.*
+
+**Consigne de sécurité.** Restez sur les trottoirs et traversez aux passages piétons, en particulier le boulevard Pereire et l’avenue des Ternes, très passante. À l’arrivée, ne traversez jamais la place de l’Étoile : pour rejoindre l’Arc de Triomphe, prenez le passage souterrain depuis les Champs-Élysées ou l’avenue de la Grande-Armée.
+
+## En chemin
+
+### Rue d’Héliopolis
+
+Regardez la plaque de la rue : rue d’Héliopolis. Héliopolis, c’est loin d’ici. C’est en Égypte, tout près du Caire. Et c’est le nom d’une bataille.
+
+Bonaparte a quitté l’Égypte, et il a confié son armée au général Kléber. Celui-ci veut ramener ses soldats en France, avec les honneurs. Il négocie, et un accord est signé. Mais les Britanniques ne le respectent pas. Alors Kléber refuse de capituler. Face à lui, l’armée ottomane marche sur Le Caire, dont la population s’est soulevée. Le 20 mars 1800, il l’attaque près d’Héliopolis, et la bat. Puis il rentre au Caire, et réprime l’insurrection.
+
+Cette rue n’a pas toujours été parisienne. Elle s’appelait la rue de la Fontaine-des-Ternes, et elle faisait partie de Neuilly. Elle est rattachée à Paris en 1863, et ne prend son nom de victoire que plus tard.
+
+Cette balade vous emmène, en une vingtaine de minutes, jusqu’à la place de l’Étoile. En chemin : deux maréchaux, un charpentier de génie, une chanteuse des rues et un compositeur. Et à l’arrivée, un mot à retrouver. Ce mot, c’est Héliopolis. Gardez-le en tête.
+
+### Rue Rennequin
+
+Mettez-vous en route. Partez vers le début de la rue, du côté du numéro 1, jusqu’à la rue Guillaume-Tell, à quelques pas. Traversez-la, et continuez tout droit en face, dans la rue Rennequin.
+
+Cette rue porte le nom d’un charpentier venu de Liège, au dix-septième siècle : Rennequin Sualem, que les Français appelaient Samuel Rennequin. Un homme qui ne savait pas signer son nom : ses contrats, il les signait d’une croix. Et pourtant, c’est lui qui a conçu l’une des merveilles du règne de Louis XIV : la machine de Marly.
+
+Sur la Seine, à Bougival, la machine fait tourner quatorze roues. Elles montent l’eau du fleuve de cent soixante-trois mètres, jusqu’aux bassins et aux fontaines du château de Marly et du parc de Versailles. À ses débuts, elle élève six mille mètres cubes d’eau par jour.
+
+On raconte que Louis XIV, émerveillé, lui demanda comment il était parvenu à une telle chose. Et que Rennequin, qui ne parlait que le wallon, répondit : « Tot tusant, Sire. » En réfléchissant, Sire. Sur sa tombe, ses descendants ont fait graver qu’il était le seul inventeur de la machine de Marly.
+
+Vous arrivez au boulevard Pereire. Traversez-le prudemment, aux passages piétons : il a deux chaussées, une de chaque côté d’une promenade.
+
+Les Pereire, ce sont deux frères, Émile et Isaac, de grands entrepreneurs du dix-neuvième siècle : la banque, l’immobilier, et surtout les chemins de fer. Au milieu des années 1850, ils construisent ici une ligne de train, la ligne d’Auteuil. Les communes de l’époque leur offrent les terrains, à une condition : tracer un boulevard de chaque côté de la voie. Le train passe dans une tranchée, sans aucun passage à niveau. Et ce boulevard devient la première rue tracée dans cette campagne encore vide de maisons.
+
+À la fin des années 1980, la tranchée est recouverte : le RER C, le réseau express régional, remplace la vieille ligne, et une promenade prend la place du ciel ouvert. La rue Rennequin donne d’ailleurs accès à deux de ces promenades, qui portent les noms de deux résistantes : Gilberte Brossolette et Rosemonde Pujol.
+
+Sous l’Occupation, ce boulevard a failli changer de nom. Les frères Pereire étaient juifs. Le directeur d’un institut antisémite propose alors de le rebaptiser du nom d’un agitateur antisémite, Édouard Drumont. Le projet n’aboutit pas. Et c’est sur ce même boulevard, un peu plus loin, que la grande tragédienne Sarah Bernhardt est morte, en 1923. Un jeune compositeur y a aussi vécu, au tout début du vingtième siècle : Maurice Ravel. Gardez son nom, vous le retrouverez à l’arrivée.
+
+### Avenue Niel
+
+Au bout de la rue Rennequin, prenez à droite la large avenue Niel, et suivez-la tout droit.
+
+**À vérifier sur place.** Au numéro 83, regardez l’immeuble en pierre de taille : il a été construit en 1904 par les frères Perret. L’aîné, Auguste Perret, deviendra l’un des premiers grands spécialistes du béton armé.
+
+En face, au numéro 84, un immeuble de 1910 a reçu un prix au concours de façades de la Ville de Paris. Un peu plus loin, au numéro 46, a vécu Mistinguett, la meneuse de revue, chanteuse et actrice. Née à Enghien-les-Bains, elle mourra à Bougival, là même où tournait la machine de Rennequin.
+
+Le maréchal Niel, lui, est un homme du génie militaire : des sièges et des fortifications. Sorti de l’École polytechnique, il se distingue à la prise de Constantine, en Algérie, puis en Crimée. En 1859, en Italie, il se bat à Magenta, puis à Solférino, et Napoléon III le fait maréchal de France. Retenez ce nom de Magenta : il va revenir. Devenu ministre de la Guerre, Niel veut moderniser l’armée, malgré les oppositions. Il meurt en 1869, sans avoir achevé sa réforme.
+
+On le surnommait « le Poliorcète », d’un mot grec qui veut dire le preneur de villes. C’est lui qui dirige le siège de Sébastopol, en Crimée. C’est lui aussi qui donne aux fantassins français un excellent fusil, le Chassepot. Et bien avant, de 1840 à 1846, il avait dirigé les fortifications de Saint-Denis, au nord de Paris. À sa mort, son char funèbre, tiré par six chevaux, traverse Paris jusqu’aux Invalides.
+
+Cette avenue a longtemps porté un autre nom : l’avenue du Prince-Jérôme, en l’honneur du plus jeune frère de Napoléon Ier. Elle prend le nom du maréchal en 1875. Et elle a mis du temps à se faire : en 1886, il lui manque encore un morceau, de cent soixante-huit mètres, avant l’avenue des Ternes.
+
+Plus haut dans l’avenue, au numéro 98, en 1929, un huissier et un commissaire de police viennent expulser un marchand de cycles. Ils sont accueillis par un millier de commerçants, venus manifester leur solidarité, et leur colère.
+
+Vous croisez la rue Pierre-Demours. Pierre Demours était médecin oculiste, et propriétaire d’une partie des terrains. Au numéro 21 de cette rue jaillissait une source, exploitée au dix-neuvième siècle. Et ce bout de rue est très ancien : il figure déjà sur un plan de 1730.
+
+Les Ternes, justement : d’où vient ce nom ? Au Moyen Âge, il y avait ici une ferme qui appartenait à l’évêque de Paris, hors de la ville : une villa externa, une ferme extérieure. Externa, puis Estern, puis Ternes : c’est l’explication la plus souvent admise. Autour de cette ferme, puis d’un château, un hameau se forme.
+
+Ce château des Ternes a eu des habitants illustres. Au seizième siècle, il est bâti pour Pierre Habert, poète et calligraphe, valet de chambre du roi Henri III. Plus tard, le grand prédicateur Bossuet y a vécu, et le marquis de Galliffet y donne des fêtes magnifiques.
+
+À la Révolution, le hameau est rattaché à la toute nouvelle commune de Neuilly. Puis, vers 1840, on construit autour de la capitale une enceinte fortifiée, qui coupe Neuilly en deux. Le hameau se retrouve à l’intérieur des fortifications. Et en 1863, Paris l’annexe : il devient le soixante-cinquième quartier de la ville.
+
+C’est aussi aux Ternes, à l’entrée du parc du château, qu’un drame frappe la famille royale. Le 13 juillet 1842, le fils aîné du roi Louis-Philippe, le duc d’Orléans, meurt après un accident de voiture à cheval. En sa mémoire, la paroisse du quartier porte son prénom : Saint-Ferdinand des Ternes. L’entrée du parc donnait sur une route au nom étrange : la route de la Révolte. On raconte que Louis XV l’avait fait restaurer pour contourner Paris, fâché contre les Parisiens. Elle était en si mauvais état que le cortège funèbre de Louis XIV s’y était embourbé.
+
+Au numéro 17, le 21 mai 1894, une bombe est déposée devant une porte. Ce jour-là, on vient d’exécuter un anarchiste, Émile Henry. La porte est celle de l’ancien appartement de l’abbé Garnier, qui dirigeait un journal catholique et nationaliste.
+
+L’avenue a aussi sa part de romans et de chansons. En 1935, un journal allemand publie en feuilleton un roman dont le titre veut dire « Le Secret de l’avenue Niel ». Ses auteurs, Marcel Allain et Pierre Souvestre, sont les créateurs de Fantômas, le génie du crime insaisissable, né en 1911. Et une chanson de Mireille et Jean Nohain évoque un entresol de l’avenue.
+
+Au bout de l’avenue Niel, vous allez traverser l’avenue des Ternes. C’était la grande rue du hameau, sur la vieille route de Saint-Germain. Sous la Révolution, on l’a même appelée la route de la Montagne-du-Bon-Air. Dans les années 1950, on a élargi sa chaussée pour les voitures, au détriment des trottoirs. Au numéro 16, un traiteur, la Maison Pou, est installé depuis 1830. Et au numéro 25, un Monoprix a remplacé un Prisunic, l’un des premiers magasins d’alimentation en libre-service de France.
+
+Sur votre gauche, au bout de l’avenue Niel, voyez le grand bâtiment d’angle. Ce sont les anciens grands magasins « À l’économie ménagère », devenus les Magasins réunis, construits en 1912 par l’architecte Marcel Oudin. Depuis le début des années 1990, c’est une Fnac, venue de l’une des toutes premières, la Fnac Étoile.
+
+Vous arrivez sur l’avenue des Ternes, très passante. Traversez-la aux passages piétons, et continuez tout droit en face : c’est l’avenue Mac-Mahon.
+
+### Avenue Mac-Mahon
+
+Devant vous, l’avenue Mac-Mahon. Et au bout, déjà, l’Arc de Triomphe.
+
+Patrice de Mac Mahon descend d’une famille irlandaise, réfugiée en France à la fin du dix-septième siècle. Souvenez-vous de Magenta : en 1859, pendant la bataille, il pousse ses troupes en avant sans en avoir reçu l’ordre. Moitié par chance, moitié par audace et par flair. La victoire est française, et Napoléon III le fait maréchal, et duc de Magenta. Niel et Mac Mahon : deux maréchaux de la même bataille, dans deux avenues qui se suivent. Elles ont d’ailleurs porté le même nom, avenue du Prince-Jérôme.
+
+La suite est moins glorieuse. En 1870, contre la Prusse, il est battu en Alsace, puis blessé et fait prisonnier à Sedan. Mais trois ans plus tard, il devient président de la République. Élu par une majorité royaliste, il ne devait être qu’un président de transition, avant le retour d’un roi. Le roi n’est jamais revenu. C’est de son mandat que date le septennat, la présidence de sept ans. Et c’est pendant sa présidence, en 1875, que l’avenue reçoit son nom. Une avenue baptisée du nom d’un président en exercice, de son vivant !
+
+Au numéro 22 bis, de l’autre côté de l’avenue, le 8 octobre 1943, un résistant, Cesare Luccarini, lance une grenade dans un restaurant fréquenté par l’occupant. Elle n’explose pas. Il appartient au groupe de résistants que l’on connaîtra sous le nom de l’Affiche rouge.
+
+**À vérifier sur place.** Au numéro 33, au coin du passage des Acacias, levez les yeux : un ancien hôtel particulier, avec une marquise, et des têtes de caniche et de bouledogue qui sortent de la façade.
+
+**À vérifier sur place.** Juste après, au numéro 29, un immeuble de style néo-mauresque, inspiré de l’Orient, construit en 1902 pour un médecin. Et en face, au 18 bis, un chalet ! Construit en 1897, c’est aujourd’hui une crèche. On raconte qu’un guérisseur, le zouave Jacob, y aurait reçu ses patients.
+
+**À vérifier sur place.** Au numéro 19, l’immeuble porte en façade le nom de son architecte, Jacques Hermant, et sa date, 1896. Le marquis de Dion, l’un des pionniers de l’automobile, y a vécu.
+
+Un peu plus bas, de l’autre côté de l’avenue, voyez le coin de la rue Troyon. À l’automne 1935, une jeune chanteuse de dix-neuf ans chante ici, dans la rue. Un homme la remarque : Louis Leplée, qui dirige un cabaret élégant des Champs-Élysées, le Gerny’s. Elle chante surtout les chansons de Fréhel. Il l’engage, et lui trouve un nom de scène : la môme Piaf. Elle s’appelle Édith Gassion. Le monde entier la connaîtra sous le nom d’Édith Piaf.
+
+Au numéro 17, au coin de la rue du Général-Lanrezac, un immeuble Art déco de 1930. Le général Lanrezac, en août 1914, décide seul de faire reculer son armée, menacée d’encerclement, et il la sauve : près de trois cent mille hommes. Joffre le destitue. On reconnaîtra plus tard qu’il a sauvé le début de la guerre.
+
+Au numéro 13 a vécu le poète Jean Rameau, que l’on applaudissait au cabaret du Chat noir, à Montmartre. Et en face, au 6 bis, en 1965, un jeune couturier ouvre sa propre maison, dans une pièce de quarante mètres carrés, avec quatre ouvrières : Emanuel Ungaro.
+
+Au numéro 5, le cinéma Mac-Mahon. Il a ouvert en 1938, et c’est toujours l’un des hauts lieux de la cinéphilie parisienne : on y projette les grands films d’autrefois.
+
+L’avenue Mac-Mahon est longue de quatre cents mètres, et large de trente-six. Les voitures n’y roulent que vers l’Étoile ; dans l’autre sens, elle est réservée aux bus, aux taxis et aux vélos. Elle a été ouverte en deux fois : d’abord près de l’Étoile, en 1854, puis jusqu’à l’avenue des Ternes, en 1867. Et devant vous, l’Arc de Triomphe grandit à chaque pas.
+
+Mettez l’audio sur pause, et profitez de la vue jusqu’au bout de l’avenue. Reprenez l’écoute au coin de la rue de Tilsitt, la rue qui fait le tour de la place.
+
+Ne traversez pas vers la place : tournez à droite dans la rue de Tilsitt. Avec sa jumelle, la rue de Presbourg, elle forme un cercle parfait autour de la place. Son nom rappelle un traité signé par Napoléon en 1807, à Tilsit, en Prusse. Et ses hôtels particuliers ont tous été bâtis sur le même modèle, dessiné par l’architecte Hittorff. Le premier, au numéro 1, l’hôtel de Carcano, renfermait des tableaux de Delacroix et de Corot. C’est aujourd’hui l’ambassade du Qatar.
+
+Tournez encore à droite, dans l’avenue Carnot.
+
+Vous voici devant l’entrée de la station Charles-de-Gaulle–Étoile. Arrêtez-vous, et tournez-vous vers l’Arc de Triomphe.
+
+## Sur place
+
+### La place de l’Étoile
+
+L’avenue où vous êtes, l’avenue Carnot, est la plus courte des douze avenues de l’Étoile. Au printemps, ses arbres, des paulownias, se couvrent de fleurs violettes. Louis Aragon, dont la mère tenait une pension au numéro 20, l’appelait « l’avenue aux catalpas ». Il se trompait d’arbre.
+
+**À vérifier sur place.** Au numéro 4, juste ici, a vécu Maurice Ravel, de 1908 à 1917. Il y compose Ma mère l’Oye, et le ballet Daphnis et Chloé. Dans une lettre, il parle de son appartement : « une vue magnifique, un appartement délicieux ». Au numéro 6, une plaque rend hommage à Juan Bautista Alberdi, mort ici : il avait inspiré la constitution de l’Argentine.
+
+Douze avenues partent d’ici, en étoile : d’où le nom de place de l’Étoile. Elles ont été achevées sous le Second Empire, à l’époque du baron Haussmann. Autour de la place, les hôtels particuliers sont tous construits sur le même modèle : on les a appelés les hôtels des Maréchaux. Depuis 1970, après la mort du général de Gaulle, la place porte son nom. Mais tout le monde dit encore : l’Étoile.
+
+Et au centre, l’Arc de Triomphe. Au lendemain de la victoire d’Austerlitz, Napoléon promet à ses soldats : « Vous ne rentrerez dans vos foyers que sous des arcs de triomphe. » Le décret date de 1806. Mais il faudra trente ans pour achever l’Arc. Napoléon, lui, ne passera dessous qu’après sa mort : quand ses cendres reviennent à Paris, le cortège passe sous l’Arc.
+
+L’Arc a vu passer bien des histoires. Le corps de Victor Hugo y a été veillé toute une nuit, avant son entrée au Panthéon. Un aviateur, Charles Godefroy, est passé en avion sous la grande arche, en 1919. Et depuis 1921, un soldat inconnu, mort pendant la Première Guerre mondiale, repose sous l’Arc.
+
+Maintenant, levez les yeux vers le haut de l’Arc. Tout en haut, trente boucliers portent des noms de batailles de la Révolution et de l’Empire : Valmy, Arcole, Rivoli, les Pyramides… et Héliopolis. Le nom de la rue d’où vous êtes partis. Vous ne pourrez pas le lire d’ici, mais il est là-haut, gravé dans la pierre. Mettez l’audio sur pause, prenez le temps de regarder, puis reprenez l’écoute.
+
+Sous vos pieds, la station Charles-de-Gaulle–Étoile. Elle a ouvert en 1900. Pendant plus d’un mois, les rames de la toute nouvelle ligne 1 la traversaient sans s’arrêter. Aujourd’hui, trois lignes de métro et le RER A s’y croisent.
+
+**À vérifier sur place.** Pour rejoindre l’Arc de Triomphe, ne traversez jamais la place : un passage souterrain y mène, depuis les Champs-Élysées ou l’avenue de la Grande-Armée. Et pour prendre le métro ou le RER, l’entrée est là, avenue Carnot. C’est l’entrée accessible aux personnes en fauteuil roulant. Merci d’avoir fait ce chemin, de la rue d’Héliopolis jusqu’à Héliopolis.
