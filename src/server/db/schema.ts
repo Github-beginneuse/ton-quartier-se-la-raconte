@@ -14,6 +14,7 @@ export type LngLat = [number, number];
 /**
  * Une balade : un parcours fixe vers 1 à 3 lieux, avec un texte en trois temps
  * (aller : présentation, autour du lieu : le tour, retour : anecdotes).
+ * Une balade en aller simple a un retour vide (anecdotes = "") : la partie n'est pas affichée.
  * Une balade en "draft" n'apparaît jamais sur le site en ligne.
  */
 export const walks = createTable(

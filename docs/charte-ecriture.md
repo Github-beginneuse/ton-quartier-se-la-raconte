@@ -9,7 +9,7 @@ Une balade se lit (ou s’écoute) en marchant. Le texte est écrit **pour l’o
 
 ## 1. Deux étapes séparées
 
-1. **La fiche de recherche** : tous les faits trouvés, chacun avec sa source (lien, licence, date de consultation). Exhaustive, sans souci de style. C’est le réservoir.
+1. **La fiche de recherche** (`fiche-recherche.md` dans le dossier de la balade) : tous les faits trouvés, chacun avec sa source (lien, licence, date de consultation), rangés **par tronçon du trajet**, avec pour chaque tronçon le nombre de mots qu’il faut pour le couvrir (donné par `controle-trace.mjs`) et une estimation des mots que la matière permet. Les tronçons pauvres se voient avant d’écrire : on change de tracé, on cherche d’autres sources, ou on assume une pause en marchant. **L’autrice valide la fiche avant l’écriture.**
 2. **Le texte** : on ne prend dans le réservoir que ce qui sert une histoire. Un fait qui ne sert pas l’histoire reste dans la fiche, ou passe dans l’encadré écrit « Repères ».
 
 Règle inchangée : **aucun fait sans source**. Ce qui est incertain est dit comme tel (« la tradition raconte », « on ne sait pas »).
@@ -56,10 +56,13 @@ Chaque rue, chaque lieu suit le même déroulé :
 
 - Uniquement ce qui se voit **depuis la rue** : façades, plaques, toits, angles. Si l’on ne voit pas grand-chose, dire ce que l’on longe (« derrière ce mur, il y avait… »).
 - Repérer en chemin ce qui mérite un arrêt : monuments, plaques, écoles, œuvres (outil : `scripts/walks/pois-along-route.mjs`).
-- **Vérifier le tracé sur la carte avant d’écrire** : la rue réellement suivie (et non une rue parallèle), aucun passage à travers un bâtiment ou une cour privée.
+- **Vérifier le tracé sur la carte avant d’écrire** : la rue réellement suivie (et non une rue parallèle), aucun passage à travers un bâtiment ou une cour privée. D’abord le contrôle automatique, `node scripts/walks/controle-trace.mjs <slug>` : demi-tours, allers-retours dans une impasse, marche le long des rails ou sur un quai, voies privées, escaliers, grandes rues traversées. Puis la carte, soumise à l’autrice.
+- **Aller simple** (départ et arrivée différents) : pas de retour (`anecdotes` vide), l’arrêt « sur place » se fait à l’arrivée.
 - **Un détail visible pris dans OpenStreetMap ou Wikipédia** (plaque, inscription, sculpture) peut être faux ou avoir disparu. Tant que l’autrice ne l’a pas vu, son paragraphe porte le repère `{vérifier}` : le document de relecture affiche « À vérifier sur place », et on le vérifie pendant la marche test.
 
 ## 7. Avant de fabriquer l’audio
+
+`node scripts/walks/pret-pour-audio.mjs <slug>` remplit ce qui peut l’être automatiquement (mise en espace, contrôle du tracé, répétitions d’un même nom, dates par paragraphe, sigles, parenthèses, durée annoncée) et écrit `pret-pour-audio.md`. Le reste revient à l’autrice.
 
 - [ ] Chaque fait du texte a sa source.
 - [ ] Pas plus de deux dates par histoire.

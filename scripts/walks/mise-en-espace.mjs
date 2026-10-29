@@ -116,6 +116,8 @@ for (const [part, nom, mp3Name] of PARTS) {
     .filter(Boolean)
     .map(readTags);
   const totalMots = paragraphes.reduce((n, p) => n + words(p.text.replace(/^## /, "")), 0);
+  // Partie absente (aller simple : pas de retour) : rien à contrôler.
+  if (totalMots === 0) continue;
 
   const mp3 = new URL(`./public/audio/${slug}/${mp3Name}`, root);
   let motsParMinute = motsParMinuteDefaut;
@@ -154,11 +156,17 @@ for (const [part, nom, mp3Name] of PARTS) {
   let pos = 0;
   let arret = null; // position du lieu où l'on s'arrête, ou null si l'on marche
   let dernier = null;
+  let pauses = 0;
+  let sansAudioM = 0; // marche faite audio en pause, jusqu'aux repères {attendre}
   paragraphes.forEach((p, i) => {
     if (p.resume) arret = null;
     const a = p.place ? anchors[p.place] : null;
     const lieu = a ? positionDe(a) : null;
-    if (p.wait && lieu) pos = Math.max(pos, lieu.lieuM);
+    if (p.wait && lieu) {
+      pauses++;
+      sansAudioM += Math.max(0, lieu.lieuM - pos);
+      pos = Math.max(pos, lieu.lieuM);
+    }
     if (p.stop) arret = lieu ? lieu.lieuM : pos;
     if (p.unknown.length) {
       problemes++;
@@ -201,6 +209,7 @@ for (const [part, nom, mp3Name] of PARTS) {
       ? `Fin du texte à ${Math.round(pos)} m : il reste ${Math.round(resteM)} m, soit ${fmtMin(resteM / metresParMinute)} de marche sans audio.`
       : `Le texte couvre tout le tracé${pos >= longueur ? " (il peut même déborder à l’arrivée)" : ""}.`,
   );
+  if (pauses) out(`Pauses en marchant (${nom}) : ${pauses}, soit ${Math.round(sansAudioM)} m et ${fmtMin(sansAudioM / metresParMinute)} de marche sans audio.`);
 }
 
 out("");

@@ -103,14 +103,16 @@ out tags geom;`);
     break;
   }
 
-  // Rues : premier point du tracé (tous les 5 m) à moins de 15 m de la rue.
+  // Rues : premier point du tracé (tous les 5 m) à moins de 15 m de la rue. Les grandes avenues
+  // sont larges et, à Paris, on marche sur un trottoir dessiné à part : 25 m pour elles.
   const dense = [];
   for (let d = 0; d <= longueur; d += 5) dense.push(along(ligne, d, { units: "meters" }));
   const rues = new Map();
   for (const el of data.elements.filter((e) => e.type === "way" && e.tags.highway && e.geometry?.length > 1)) {
     const rue = lineString(el.geometry.map((g) => [g.lon, g.lat]));
+    const tolerance = ["trunk", "primary", "secondary", "tertiary"].includes(el.tags.highway) ? 25 : 15;
     for (let k = 0; k < dense.length; k++) {
-      if (nearestPointOnLine(rue, dense[k], { units: "meters" }).properties.dist < 15) {
+      if (nearestPointOnLine(rue, dense[k], { units: "meters" }).properties.dist < tolerance) {
         const known = rues.get(el.tags.name);
         if (!known || k * 5 < known.m) rues.set(el.tags.name, { m: k * 5, coord: dense[k].geometry.coordinates });
         break;

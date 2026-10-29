@@ -30,16 +30,18 @@ const part = (text) =>
     })
     .join("\n\n");
 
+// Une partie vide (aller simple : pas de retour) n'apparaît pas, comme sur le site.
+const sections = [
+  ["## En chemin", walk.intro],
+  ["## Sur place", walk.tour],
+  ["## Au retour", walk.anecdotes],
+].flatMap(([titre, texte]) => (part(texte) ? [titre, part(texte)] : []));
+
 const md = [
   `# ${walk.title}`,
   "*Brouillon à relire. Rien n’est encore en ligne.*",
   `**Consigne de sécurité.** ${walk.safetyNote}`,
-  "## En chemin (aller)",
-  part(walk.intro),
-  "## Sur place",
-  part(walk.tour),
-  "## Au retour",
-  part(walk.anecdotes),
+  ...sections,
 ].join("\n\n");
 
 writeFileSync(toPath(new URL("relecture.md", dir)), md + "\n", "utf8");

@@ -61,6 +61,9 @@ function Paragraphs({ text }: { text: string }) {
   );
 }
 
+/** Une balade en aller simple n'a pas de retour (texte vide), parfois pas d'arrêt sur place. */
+const hasText = (text: string) => text.replace(/^(?:\{[^}\n]*\}[ \t]*)+/gm, "").trim() !== "";
+
 export default async function WalkPage({ params }: Props) {
   const { slug } = await params;
   const walk = await getWalk(slug);
@@ -141,13 +144,15 @@ export default async function WalkPage({ params }: Props) {
           <Paragraphs text={walk.intro} />
         </section>
 
-        <section aria-labelledby="tour-titre" className="mt-10">
-          <h2 id="tour-titre" className="mb-3 text-xl font-semibold">
-            Sur place
-          </h2>
-          {audio?.["sur-place"] && <AudioPlayer track={audio["sur-place"]} label="sur place" />}
-          <Paragraphs text={walk.tour} />
-        </section>
+        {hasText(walk.tour) && (
+          <section aria-labelledby="tour-titre" className="mt-10">
+            <h2 id="tour-titre" className="mb-3 text-xl font-semibold">
+              Sur place
+            </h2>
+            {audio?.["sur-place"] && <AudioPlayer track={audio["sur-place"]} label="sur place" />}
+            <Paragraphs text={walk.tour} />
+          </section>
+        )}
 
         {walk.thingsToSpot && walk.thingsToSpot.length > 0 && (
           <section aria-labelledby="reperer-titre" className="mt-10">
@@ -162,13 +167,15 @@ export default async function WalkPage({ params }: Props) {
           </section>
         )}
 
-        <section aria-labelledby="retour-titre" className="mt-10">
-          <h2 id="retour-titre" className="mb-3 text-xl font-semibold">
-            Au retour
-          </h2>
-          {audio?.retour && <AudioPlayer track={audio.retour} label="au retour" />}
-          <Paragraphs text={walk.anecdotes} />
-        </section>
+        {hasText(walk.anecdotes) && (
+          <section aria-labelledby="retour-titre" className="mt-10">
+            <h2 id="retour-titre" className="mb-3 text-xl font-semibold">
+              Au retour
+            </h2>
+            {audio?.retour && <AudioPlayer track={audio.retour} label="au retour" />}
+            <Paragraphs text={walk.anecdotes} />
+          </section>
+        )}
 
         <section aria-labelledby="sources-titre" className="mt-12 border-t border-border pt-8">
           <h2 id="sources-titre" className="mb-3 text-xl font-semibold">

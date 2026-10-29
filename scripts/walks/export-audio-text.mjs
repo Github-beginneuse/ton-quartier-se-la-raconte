@@ -8,7 +8,7 @@
 //
 //   node scripts/walks/export-audio-text.mjs <slug> [dossier=C:/DEV/voix-locale/textes]
 
-import { mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { stripAnchors } from "./anchors.mjs";
@@ -133,6 +133,12 @@ const files = [
 ];
 for (const [name, text] of files) {
   const out = parts(text);
+  // Partie absente (aller simple : pas de retour) : pas de fichier, pour ne rien fabriquer.
+  if (!out) {
+    rmSync(join(outDir, name), { force: true });
+    console.log(`${join(outDir, name)} : partie absente, pas de fichier`);
+    continue;
+  }
   writeFileSync(join(outDir, name), out + "\n", "utf8");
   const words = out.split(/\s+/).filter(Boolean).length;
   console.log(`${join(outDir, name)} : ${out.split("\n\n").length} paragraphes, ${words} mots`);
