@@ -18,7 +18,7 @@ Cette balade vous emmène, en une vingtaine de minutes, jusqu’à la place de l
 
 ### Rue Rennequin
 
-Mettez-vous en route. Partez vers le début de la rue, du côté du numéro 1, jusqu’à la rue Guillaume-Tell, à quelques pas. Traversez-la, et continuez tout droit en face, dans la rue Rennequin.
+Mettez-vous en route : dos au numéro 3, partez sur votre droite. Au bout de la rue, traversez la rue Guillaume-Tell, et continuez tout droit dans la rue Rennequin.
 
 Cette rue porte le nom d’un charpentier venu de Liège, au dix-septième siècle : Rennequin Sualem, que les Français appelaient Samuel Rennequin. Un homme qui ne savait pas signer son nom : ses contrats, il les signait d’une croix. Et pourtant, c’est lui qui a conçu l’une des merveilles du règne de Louis XIV : la machine de Marly.
 
@@ -38,7 +38,7 @@ Sous l’Occupation, ce boulevard a failli changer de nom. Les frères Pereire �
 
 Au bout de la rue Rennequin, prenez à droite la large avenue Niel, et suivez-la tout droit.
 
-**À vérifier sur place.** Au numéro 83, regardez l’immeuble en pierre de taille : il a été construit en 1904 par les frères Perret. L’aîné, Auguste Perret, deviendra l’un des premiers grands spécialistes du béton armé.
+**[À voir pendant la marche test : dit par les sources, pas encore constaté sur place.]** Au numéro 83, regardez l’immeuble en pierre de taille : il a été construit en 1904 par les frères Perret. L’aîné, Auguste Perret, deviendra l’un des premiers grands spécialistes du béton armé.
 
 En face, au numéro 84, un immeuble de 1910 a reçu un prix au concours de façades de la Ville de Paris. Un peu plus loin, au numéro 46, a vécu Mistinguett, la meneuse de revue, chanteuse et actrice. Née à Enghien-les-Bains, elle mourra à Bougival, là même où tournait la machine de Rennequin.
 
@@ -80,11 +80,11 @@ La suite est moins glorieuse. En 1870, contre la Prusse, il est battu en Alsace,
 
 Au numéro 22 bis, de l’autre côté de l’avenue, le 8 octobre 1943, un résistant, Cesare Luccarini, lance une grenade dans un restaurant fréquenté par l’occupant. Elle n’explose pas. Il appartient au groupe de résistants que l’on connaîtra sous le nom de l’Affiche rouge.
 
-**À vérifier sur place.** Au numéro 33, au coin du passage des Acacias, levez les yeux : un ancien hôtel particulier, avec une marquise, et des têtes de caniche et de bouledogue qui sortent de la façade.
+**[À voir pendant la marche test : dit par les sources, pas encore constaté sur place.]** Au numéro 33, au coin du passage des Acacias, levez les yeux : un ancien hôtel particulier, avec une marquise, et des têtes de caniche et de bouledogue qui sortent de la façade.
 
-**À vérifier sur place.** Juste après, au numéro 29, un immeuble de style néo-mauresque, inspiré de l’Orient, construit en 1902 pour un médecin. Et en face, au 18 bis, un chalet ! Construit en 1897, c’est aujourd’hui une crèche. On raconte qu’un guérisseur, le zouave Jacob, y aurait reçu ses patients.
+**[À voir pendant la marche test : dit par les sources, pas encore constaté sur place.]** Juste après, au numéro 29, un immeuble de style néo-mauresque, inspiré de l’Orient, construit en 1902 pour un médecin. Et en face, au 18 bis, un chalet ! Construit en 1897, c’est aujourd’hui une crèche. On raconte qu’un guérisseur, le zouave Jacob, y aurait reçu ses patients.
 
-**À vérifier sur place.** Au numéro 19, l’immeuble porte en façade le nom de son architecte, Jacques Hermant, et sa date, 1896. Le marquis de Dion, l’un des pionniers de l’automobile, y a vécu.
+**[À voir pendant la marche test : dit par les sources, pas encore constaté sur place.]** Au numéro 19, l’immeuble porte en façade le nom de son architecte, Jacques Hermant, et sa date, 1896. Le marquis de Dion, l’un des pionniers de l’automobile, y a vécu.
 
 Un peu plus bas, de l’autre côté de l’avenue, voyez le coin de la rue Troyon. À l’automne 1935, une jeune chanteuse de dix-neuf ans chante ici, dans la rue. Un homme la remarque : Louis Leplée, qui dirige un cabaret élégant des Champs-Élysées, le Gerny’s. Elle chante surtout les chansons de Fréhel. Il l’engage, et lui trouve un nom de scène : la môme Piaf. Elle s’appelle Édith Gassion. Le monde entier la connaîtra sous le nom d’Édith Piaf.
 
@@ -110,7 +110,7 @@ Vous voici devant l’entrée de la station Charles-de-Gaulle–Étoile. Arrête
 
 L’avenue où vous êtes, l’avenue Carnot, est la plus courte des douze avenues de l’Étoile. Au printemps, ses arbres, des paulownias, se couvrent de fleurs violettes. Louis Aragon, dont la mère tenait une pension au numéro 20, l’appelait « l’avenue aux catalpas ». Il se trompait d’arbre.
 
-**À vérifier sur place.** Au numéro 4, juste ici, a vécu Maurice Ravel, de 1908 à 1917. Il y compose Ma mère l’Oye, et le ballet Daphnis et Chloé. Dans une lettre, il parle de son appartement : « une vue magnifique, un appartement délicieux ». Au numéro 6, une plaque rend hommage à Juan Bautista Alberdi, mort ici : il avait inspiré la constitution de l’Argentine.
+**[À voir pendant la marche test : dit par les sources, pas encore constaté sur place.]** Au numéro 4, juste ici, a vécu Maurice Ravel, de 1908 à 1917. Il y compose Ma mère l’Oye, et le ballet Daphnis et Chloé. Dans une lettre, il parle de son appartement : « une vue magnifique, un appartement délicieux ». Au numéro 6, une plaque rend hommage à Juan Bautista Alberdi, mort ici : il avait inspiré la constitution de l’Argentine.
 
 Douze avenues partent d’ici, en étoile : d’où le nom de place de l’Étoile. Elles ont été achevées sous le Second Empire, à l’époque du baron Haussmann. Autour de la place, les hôtels particuliers sont tous construits sur le même modèle : on les a appelés les hôtels des Maréchaux. Depuis 1970, après la mort du général de Gaulle, la place porte son nom. Mais tout le monde dit encore : l’Étoile.
 
@@ -121,5 +121,3 @@ L’Arc a vu passer bien des histoires. Le corps de Victor Hugo y a été veill�
 Maintenant, levez les yeux vers le haut de l’Arc. Tout en haut, trente boucliers portent des noms de batailles de la Révolution et de l’Empire : Valmy, Arcole, Rivoli, les Pyramides… et Héliopolis. Le nom de la rue d’où vous êtes partis. Vous ne pourrez pas le lire d’ici, mais il est là-haut, gravé dans la pierre. Mettez l’audio sur pause, prenez le temps de regarder, puis reprenez l’écoute.
 
 Sous vos pieds, la station Charles-de-Gaulle–Étoile. Elle a ouvert en 1900. Pendant plus d’un mois, les rames de la toute nouvelle ligne 1 la traversaient sans s’arrêter. Aujourd’hui, trois lignes de métro et le RER A s’y croisent.
-
-**À vérifier sur place.** Pour rejoindre l’Arc de Triomphe, ne traversez jamais la place : un passage souterrain y mène, depuis les Champs-Élysées ou l’avenue de la Grande-Armée. Et pour prendre le métro ou le RER, l’entrée est là, avenue Carnot. C’est l’entrée accessible aux personnes en fauteuil roulant. Merci d’avoir fait ce chemin, de la rue d’Héliopolis jusqu’à Héliopolis.

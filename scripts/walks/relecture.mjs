@@ -1,6 +1,6 @@
 // Écrit le document de relecture d'une balade : scripts/walks/<slug>/relecture.md, le texte tel
 // qu'il sera affiché et lu (repères de mise en espace retirés), sans les sources.
-// Un paragraphe marqué {vérifier} est précédé de « À vérifier sur place ».
+// Un paragraphe marqué {vérifier} est précédé d’une note : vrai selon les sources, mais pas encore constaté sur place.
 //
 //   node scripts/walks/relecture.mjs <slug>
 
@@ -26,7 +26,7 @@ const part = (text) =>
     .map((p) => {
       const { text: corps, verify } = readTags(p);
       if (corps.startsWith("## ")) return `### ${corps.slice(3)}`;
-      return verify ? `**À vérifier sur place.** ${corps}` : corps;
+      return verify ? `**[À voir pendant la marche test : dit par les sources, pas encore constaté sur place.]** ${corps}` : corps;
     })
     .join("\n\n");
 

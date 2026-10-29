@@ -41,7 +41,7 @@ Cette balade vous emmène, en une vingtaine de minutes, jusqu’à la place de l
 
 ## Rue Rennequin
 
-{@rue-rennequin}{reprise} Mettez-vous en route. Partez vers le début de la rue, du côté du numéro 1, jusqu’à la rue Guillaume-Tell, à quelques pas. Traversez-la, et continuez tout droit en face, dans la rue Rennequin.
+{@rue-rennequin}{reprise} Mettez-vous en route : dos au numéro 3, partez sur votre droite. Au bout de la rue, traversez la rue Guillaume-Tell, et continuez tout droit dans la rue Rennequin.
 
 Cette rue porte le nom d’un charpentier venu de Liège, au dix-septième siècle : Rennequin Sualem, que les Français appelaient Samuel Rennequin. Un homme qui ne savait pas signer son nom : ses contrats, il les signait d’une croix. Et pourtant, c’est lui qui a conçu l’une des merveilles du règne de Louis XIV : la machine de Marly.
 
@@ -140,9 +140,7 @@ L’Arc a vu passer bien des histoires. Le corps de Victor Hugo y a été veill�
 
 Maintenant, levez les yeux vers le haut de l’Arc. Tout en haut, trente boucliers portent des noms de batailles de la Révolution et de l’Empire : Valmy, Arcole, Rivoli, les Pyramides… et Héliopolis. Le nom de la rue d’où vous êtes partis. Vous ne pourrez pas le lire d’ici, mais il est là-haut, gravé dans la pierre. Mettez l’audio sur pause, prenez le temps de regarder, puis reprenez l’écoute.
 
-Sous vos pieds, la station Charles-de-Gaulle–Étoile. Elle a ouvert en 1900. Pendant plus d’un mois, les rames de la toute nouvelle ligne 1 la traversaient sans s’arrêter. Aujourd’hui, trois lignes de métro et le RER A s’y croisent.
-
-{vérifier} Pour rejoindre l’Arc de Triomphe, ne traversez jamais la place : un passage souterrain y mène, depuis les Champs-Élysées ou l’avenue de la Grande-Armée. Et pour prendre le métro ou le RER, l’entrée est là, avenue Carnot. C’est l’entrée accessible aux personnes en fauteuil roulant. Merci d’avoir fait ce chemin, de la rue d’Héliopolis jusqu’à Héliopolis.`,
+Sous vos pieds, la station Charles-de-Gaulle–Étoile. Elle a ouvert en 1900. Pendant plus d’un mois, les rames de la toute nouvelle ligne 1 la traversaient sans s’arrêter. Aujourd’hui, trois lignes de métro et le RER A s’y croisent.`,
   anecdotes: "",
 };
 
@@ -193,7 +191,7 @@ const WP = (title, path) => ({
 export const accessedOn = "2026-10-29";
 
 export const sources = [
-  { claim: "Tracé, longueurs, temps de marche, rues suivies et traversées ; entrées de la station et accès en fauteuil.", reference: "OpenStreetMap et calcul d’itinéraire piéton OSRM sur les données OpenStreetMap", url: "https://www.openstreetmap.org/#map=16/48.8800/2.2945", license: "ODbL" },
+  { claim: "Tracé, longueurs, temps de marche, rues suivies et traversées.", reference: "OpenStreetMap et calcul d’itinéraire piéton OSRM sur les données OpenStreetMap", url: "https://www.openstreetmap.org/#map=16/48.8800/2.2945", license: "ODbL" },
   { claim: "Rue d’Héliopolis : nom de la victoire de l’armée de Kléber du 20 mars 1800 ; ancienne rue de la Fontaine-des-Ternes, à Neuilly, rattachée à Paris en 1863 et renommée en 1877.", ...WP("Rue d’Héliopolis", "Rue_d%27H%C3%A9liopolis") },
   { claim: "Bataille d’Héliopolis : armée d’Orient confiée à Kléber après le départ de Bonaparte, accord d’évacuation non respecté par les Britanniques, victoire sur l’armée ottomane le 20 mars 1800, insurrection du Caire réprimée.", ...WP("Bataille d’Héliopolis (1800)", "Bataille_d%27H%C3%A9liopolis_(1800)") },
   { claim: "Rue Rennequin : nom du mécanicien liégeois Samuel Rennequin, constructeur de la machine de Marly ; accès aux promenades Gilberte-Brossolette et Rosemonde-Pujol, nommées pour deux résistantes.", ...WP("Rue Rennequin", "Rue_Rennequin") },

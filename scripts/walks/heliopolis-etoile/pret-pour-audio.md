@@ -2,7 +2,7 @@
 
 - [x] Le rapport de mise en espace ne signale plus de problème
   - Fin du texte à 1189 m : il reste 21 m, soit 0:17 de marche sans audio.
-  - Pauses en marchant (Aller) : 1, soit 96 m et 1:17 de marche sans audio.
+  - Pauses en marchant (Aller) : 1, soit 98 m et 1:19 de marche sans audio.
 - [ ] Le tracé a été contrôlé (controle-trace.mjs) : **à corriger**
   - - De 1205 m à 1205 m : escaliers (accessibilité : poussettes, fauteuils).
   - - 105 m : Boulevard Pereire (secondary)
@@ -30,6 +30,5 @@
 - En chemin : « Juste après, au numéro 29, un immeuble de style néo-mauresqu… »
 - En chemin : « Au numéro 19, l’immeuble porte en façade le nom de son archi… »
 - Sur place : « Au numéro 4, juste ici, a vécu Maurice Ravel, de 1908 à 1917… »
-- Sur place : « Pour rejoindre l’Arc de Triomphe, ne traversez jamais la pla… »
 
 **1 point(s) à corriger avant de fabriquer l'audio.**
