@@ -48,7 +48,10 @@ async function overpass(query) {
           body: "data=" + encodeURIComponent(query),
           signal: AbortSignal.timeout(70000),
         });
-        if (res.ok) return await res.json();
+        if (!res.ok) continue;
+        // Un serveur saturé peut répondre « OK » avec un résultat vide et une remarque d'erreur.
+        const json = await res.json();
+        if (json.elements?.length && !/error/i.test(json.remark ?? "")) return json;
       } catch {
         /* serveur suivant */
       }

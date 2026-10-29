@@ -69,7 +69,10 @@ async function overpass(query) {
           body: "data=" + encodeURIComponent(query),
           signal: AbortSignal.timeout(70000),
         });
-        if (res.ok) return await res.json();
+        if (!res.ok) continue;
+        // Un serveur saturé peut répondre « OK » avec un résultat vide et une remarque d'erreur.
+        const json = await res.json();
+        if (json.elements?.length && !/error/i.test(json.remark ?? "")) return json;
       } catch {
         /* serveur suivant */
       }
@@ -129,24 +132,38 @@ out tags geom;`);
     .map((e) => ({ tags: e.tags, coords: e.geometry.map((g) => [g.lon, g.lat]) }));
   voies.forEach((v) => (v.ligne = lineString(v.coords)));
   const routes = voies.filter((v) => v.tags.highway);
-  const rails = voies.filter((v) => ["rail", "tram", "light_rail", "subway", "narrow_gauge"].includes(v.tags.railway) && !v.tags.highway);
+  // Rails à l'air libre seulement : un tunnel passe sous nos pieds sans nous concerner.
+  const souterrain = (t) => (t.tunnel && t.tunnel !== "no") || Number(t.layer) < 0;
+  const rails = voies.filter((v) => ["rail", "tram", "light_rail", "subway", "narrow_gauge"].includes(v.tags.railway) && !v.tags.highway && !souterrain(v.tags));
   const quais = voies.filter((v) => v.tags.railway === "platform" || v.tags.public_transport === "platform");
   const distA = (v, c) => nearestPointOnLine(v.ligne, point(c), { units: "meters" }).properties.dist;
 
+  // Écart d'orientation entre deux directions, sans tenir compte du sens (0 à 90°).
+  const ecartOrientation = (a, b) => {
+    const d = Math.abs((((a - b) % 180) + 180) % 180);
+    return Math.min(d, 180 - d);
+  };
+
   // Pour chaque point : la voie empruntée, la rue (nommée), les rails tout proches.
-  const infos = dense.map((c) => {
+  const infos = dense.map((c, k) => {
+    const sens = bearing(dense[Math.max(0, k - 2)], dense[Math.min(dense.length - 1, k + 2)]);
     let surVoie = null;
     let dSur = Infinity;
     let rue = null;
-    let dRue = Infinity;
+    let score = Infinity;
     for (const v of routes) {
-      const d = distA(v, c);
-      if (d < dSur) [surVoie, dSur] = [v, d];
-      if (v.tags.name && !SANS_NOM.has(v.tags.highway) && d < dRue) [rue, dRue] = [v, d];
+      const proche = nearestPointOnLine(v.ligne, point(c), { units: "meters" }).properties;
+      if (proche.dist < dSur) [surVoie, dSur] = [v, proche.dist];
+      if (!v.tags.name || SANS_NOM.has(v.tags.highway) || proche.dist > RUE_PROCHE_M) continue;
+      // Près d'un carrefour, le trottoir est aussi proche de la rue transversale : on préfère
+      // la rue orientée comme la marche.
+      const i = Math.min(proche.index, v.coords.length - 2);
+      const s = proche.dist + (ecartOrientation(sens, bearing(v.coords[i], v.coords[i + 1])) > 35 ? 15 : 0);
+      if (s < score) [rue, score] = [v, s];
     }
     if (dSur > SUR_LA_VOIE_M) surVoie = null;
     // La rue où l'on marche : la voie empruntée si elle a un nom, sinon la rue nommée la plus proche.
-    const nomRue = surVoie?.tags.name ?? (dRue <= RUE_PROCHE_M ? rue.tags.name : null);
+    const nomRue = surVoie?.tags.name ?? rue?.tags.name ?? null;
     const rail = rails.find((v) => distA(v, c) <= LONGE_RAIL_M) ?? null;
     const quai = quais.find((v) => distA(v, c) <= 3) ?? null;
     return { surVoie, nomRue, rail, quai };
@@ -174,7 +191,8 @@ out tags geom;`);
   // Tronçons à problème : voie empruntée interdite, privée, en travaux, escaliers, le long des rails.
   const motif = (inf) => {
     const t = inf.surVoie?.tags ?? {};
-    if (inf.rail) return `le long d'une voie ferrée ou de tramway (${inf.rail.tags.railway}${inf.rail.tags.name ? `, ${inf.rail.tags.name}` : ""})`;
+    // Sur un pont, les rails passent dessous.
+    if (inf.rail && t.bridge !== "yes") return `le long d'une voie ferrée ou de tramway (${inf.rail.tags.railway}${inf.rail.tags.name ? `, ${inf.rail.tags.name}` : ""})`;
     if (t.highway === "steps") return "escaliers (accessibilité : poussettes, fauteuils)";
     if (t.highway === "construction") return "voie en travaux";
     if (["private", "no"].includes(t.access) || ["private", "no"].includes(t.foot)) return `voie privée ou interdite aux piétons (${t.name ?? t.highway})`;
