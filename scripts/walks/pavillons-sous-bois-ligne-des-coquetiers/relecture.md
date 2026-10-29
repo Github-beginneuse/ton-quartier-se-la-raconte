@@ -4,7 +4,7 @@
 
 **Consigne de sécurité.** Restez sur les trottoirs et traversez aux passages piétons, en particulier au rond-point de l’allée Émile-Zola et sur l’avenue du Président-Wilson. Le long du boulevard Louis-Pasteur passe le tramway : ne traversez les voies qu’aux passages prévus.
 
-## En chemin (aller)
+## En chemin
 
 ### Église Notre-Dame-de-Lourdes
 
@@ -46,7 +46,9 @@ Vous arrivez sur une petite place, la place Roger-Salengro. Prenez légèrement 
 
 ### Allée Henri-Barbusse
 
-Deux noms liés à la guerre de 1914. Henri Barbusse est un écrivain qui l’a faite dans les tranchées. Il l’a racontée dans un roman, « Le Feu », prix Goncourt en 1916. Devenu pacifiste, il fonde une association d’anciens combattants. Plus tard, il dirigera les pages littéraires de L’Humanité, le journal fondé par Jean Jaurès. Roger Salengro, lui, est fait prisonnier pendant cette même guerre. Vingt ans plus tard, il devient ministre de l’Intérieur du Front populaire, le gouvernement de Léon Blum. Des journaux d’extrême droite l’accusent alors, à tort, d’avoir déserté. Il ne supporte pas la calomnie, et se donne la mort, en 1936. À Lille, ses obsèques rassemblent une foule immense, et Léon Blum accuse les journaux de l’avoir tué.
+Deux noms liés à la guerre de 1914. Henri Barbusse est un écrivain qui l’a faite dans les tranchées. Il l’a racontée dans un roman, « Le Feu », prix Goncourt en 1916. Devenu pacifiste, il fonde une association d’anciens combattants. Plus tard, il dirigera les pages littéraires de L’Humanité, le journal fondé par Jean Jaurès.
+
+Roger Salengro, lui, est fait prisonnier pendant cette même guerre. Vingt ans plus tard, il devient ministre de l’Intérieur du Front populaire, le gouvernement de Léon Blum. Des journaux d’extrême droite l’accusent alors, à tort, d’avoir déserté. Il ne supporte pas la calomnie, et se donne la mort, en 1936. À Lille, ses obsèques rassemblent une foule immense, et Léon Blum accuse les journaux de l’avoir tué.
 
 Revenons à notre petit train. À quoi ressemble-t-il, à ses débuts ? En semaine, huit trains par jour. Le dimanche, deux seulement. Et toujours la même locomotive, l’Erstein, qui fait la navette d’un bout à l’autre de la ligne. Derrière elle, des voitures en bois. Celles de première et de deuxième classe ont dix-sept places par classe. Celles de troisième classe en ont cinquante, dont dix dans un compartiment réservé aux dames. Et qui a fourni l’essentiel de ce matériel ? La société Gargan, bien sûr.
 
@@ -56,9 +58,9 @@ Et Gargan, dans tout cela ? Pour lui, c’est la chute. Ses ateliers de Paris fo
 
 Son nom, pourtant, n’a pas disparu. Vous saurez comment au retour. Mais d’abord, allons voir ce que sa ligne est devenue.
 
-Continuez dans l’allée Henri-Barbusse. Vous allez traverser l’avenue du Président-Wilson : faites-le prudemment. Puis mettez l’audio sur pause, et suivez l’allée Henri-Barbusse jusqu’au bout. Reprenez l’écoute devant les rails.
+Continuez dans l’allée Henri-Barbusse. Vous allez traverser l’avenue du Président-Wilson : faites-le prudemment. Puis mettez l’audio sur pause, et suivez l’allée jusqu’au bout. Reprenez l’écoute devant les rails.
 
-Vous voici au bout de l’allée Henri-Barbusse, devant les rails. C’est la station Les Pavillons-sous-Bois. Arrêtez-vous.
+Vous voici au bout de l’allée, devant les rails. C’est la station Les Pavillons-sous-Bois. Arrêtez-vous.
 
 ## Sur place
 
@@ -70,7 +72,7 @@ Elle se trouve alors sur un chemin de terre qui va de Bondy au Raincy, au lieu-d
 
 **À vérifier sur place.** Ce bâtiment de 1914 a servi aux voyageurs pendant près de quatre-vingt-dix ans. Promis à la démolition, il a finalement été conservé, et l’association des Restos du cœur s’y est installée.
 
-Fin 2003, la ligne ferme. Pendant près de trois ans, des bus la remplacent, et les trajets s’allongent. Puis, en novembre 2006, elle rouvre, transformée. C’est la première ligne de France parcourue par des tram-trains. Un tram-train, c’est un véhicule dérivé du tramway, capable de rouler à la fois dans les rues d’une ville, comme un tramway, et sur une voie de chemin de fer, comme un train. Ici, il roule sur la voie de 1875, entièrement refaite. Mais à Gargan, la station suivante, une branche quitte la vieille ligne et part dans les rues, vers Clichy-sous-Bois et Montfermeil.
+Fin 2003, la ligne ferme. Pendant près de trois ans, des bus la remplacent, et les trajets s’allongent. Puis, en novembre 2006, elle rouvre, transformée. C’est la première ligne de France parcourue par des tram-trains. Un tram-train, c’est un véhicule dérivé du tramway, capable de rouler à la fois dans les rues d’une ville, comme un tramway, et sur une voie de chemin de fer, comme un train. Ici, il roule sur la voie d’origine, entièrement refaite. Mais à Gargan, la station suivante, une branche quitte la vieille ligne et part dans les rues, vers Clichy-sous-Bois et Montfermeil.
 
 Aux heures de pointe, un tram-train passe ici toutes les trois minutes. À l’ouverture de la ligne, il passait huit trains par jour. Si un tram arrive, regardez-le passer : il roule sur les traces de l’Erstein. Mettez l’audio sur pause, prenez le temps de regarder, puis reprenez l’écoute.
 
@@ -86,9 +88,9 @@ Puis, à partir de 1897, des trains vont directement jusqu’à la gare de l’E
 
 Les voyageurs affluent. En vingt ans, ceux de cette halte deviennent quatorze fois plus nombreux : plus de quatre cent cinquante mille par an, au début du vingtième siècle. Sur toute la ligne, le nombre de trains double en six ans. La voie unique est saturée. Les voyageurs se plaignent, et réclament au moins des abris sur les quais, pour attendre les trains dans de meilleures conditions.
 
-D’ailleurs, d’où vient ce surnom de ligne des Coquetiers ? D’une de ses stations, un peu plus au sud, à Villemomble : la station des Coquetiers. Elle se trouve près d’un très vieux chemin, le chemin des Coquetiers. Au Moyen Âge, les marchands d’œufs, les coquetiers, l’empruntaient avec les crémiers et les fromagers, pour aller vendre leurs produits au faubourg Saint-Antoine, à Paris.
+D’ailleurs, d’où vient ce surnom de ligne des Coquetiers ? D’une de ses stations, un peu plus au sud, à Villemomble : la station des Coquetiers. Elle tient son nom d’un très vieux chemin, tout proche. Au Moyen Âge, les marchands d’œufs, qu’on appelait les coquetiers, l’empruntaient avec les crémiers et les fromagers, pour aller vendre leurs produits au faubourg Saint-Antoine, à Paris.
 
-C’est aussi là, aux Coquetiers, qu’a lieu le seul accident grave de l’histoire de la ligne. Un soir de janvier 1912, un train attend que la voie unique se libère. Un autre train, parti dix minutes après lui, arrive trop vite, et le percute par l’arrière. Neuf voyageurs sont tués.
+C’est aussi à cette station qu’a lieu le seul accident grave de l’histoire de la ligne. Un soir de janvier 1912, un train attend que la voie unique se libère. Un autre train, parti dix minutes après lui, arrive trop vite, et le percute par l’arrière. Neuf voyageurs sont tués.
 
 ### Allée du Trésor-Perdu
 

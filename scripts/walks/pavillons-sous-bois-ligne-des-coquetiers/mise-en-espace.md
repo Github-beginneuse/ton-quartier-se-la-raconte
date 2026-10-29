@@ -4,7 +4,7 @@ Marche à 4.5 km/h. Trop tard : plus de 30 m après le lieu. Trop tôt : plus de
 
 ## Aller
 
-Texte : 1467 mots, 10:07 d’écoute (145 mots/min, estimé). Tracé : 1015 m, 13:32 de marche.
+Texte : 1465 mots, 10:06 d’écoute (145 mots/min, estimé). Tracé : 1015 m, 13:32 de marche.
 
 | # | Audio | Début du paragraphe | On est à | Lieu | Lieu à | Écart | Verdict |
 |---|---|---|---|---|---|---|---|
@@ -29,18 +29,20 @@ Texte : 1467 mots, 10:07 d’écoute (145 mots/min, estimé). Tracé : 1015 m, 1
 | 19 | 7:07 | Vous arrivez sur une petite place, la place Roger-… | 454 m | Place Roger-Salengro | 465 m | -11 m | ok |
 | 20 | 7:18 | → Allée Henri-Barbusse… | 468 m | | | | |
 | 21 | 7:19 | Deux noms liés à la guerre de 1914. Henri Barbusse… | 469 m | Allée Henri-Barbusse | 500 m | -31 m | ok |
-| 22 | 8:10 | Revenons à notre petit train. À quoi ressemble-t-i… | 533 m | | | | |
-| 23 | 8:45 | Mais l’affaire tourne mal. Dès la deuxième année, … | 577 m | | | | |
-| 24 | 9:05 | Et Gargan, dans tout cela ? Pour lui, c’est la chu… | 603 m | | | | |
-| 25 | 9:40 | Son nom, pourtant, n’a pas disparu. Vous saurez co… | 646 m | | | | |
-| 26 | 9:48 | Continuez dans l’allée Henri-Barbusse. Vous allez … | 656 m | | | | |
-| 27 | 10:00 | Vous voici au bout de l’allée Henri-Barbusse, deva… | 1005 m | Boulevard Louis-Pasteur, station Les Pavillons-sous-Bois | 1005 m | 0 m | ok |
+| 22 | 7:42 | Roger Salengro, lui, est fait prisonnier pendant c… | 498 m | | | | |
+| 23 | 8:10 | Revenons à notre petit train. À quoi ressemble-t-i… | 533 m | | | | |
+| 24 | 8:45 | Mais l’affaire tourne mal. Dès la deuxième année, … | 577 m | | | | |
+| 25 | 9:05 | Et Gargan, dans tout cela ? Pour lui, c’est la chu… | 603 m | | | | |
+| 26 | 9:40 | Son nom, pourtant, n’a pas disparu. Vous saurez co… | 646 m | | | | |
+| 27 | 9:48 | Continuez dans l’allée Henri-Barbusse. Vous allez … | 656 m | | | | |
+| 28 | 10:00 | Vous voici au bout de l’allée, devant les rails. C… | 1005 m | Boulevard Louis-Pasteur, station Les Pavillons-sous-Bois | 1005 m | 0 m | ok |
 
 Le texte couvre tout le tracé.
+Pauses en marchant (Aller) : 1, soit 334 m et 4:27 de marche sans audio.
 
 ## Sur place
 
-Texte : 374 mots, 2:35 d’écoute (145 mots/min, estimé). À l’arrêt.
+Texte : 373 mots, 2:34 d’écoute (145 mots/min, estimé). À l’arrêt.
 
 ## Retour
 
@@ -54,7 +56,7 @@ Texte : 1566 mots, 10:48 d’écoute (145 mots/min, estimé). Tracé : 1250 m, 1
 | 4 | 0:35 | Puis, à partir de 1897, des trains vont directemen… | 43 m | | | | |
 | 5 | 0:59 | Les voyageurs affluent. En vingt ans, ceux de cett… | 74 m | | | | |
 | 6 | 1:27 | D’ailleurs, d’où vient ce surnom de ligne des Coqu… | 109 m | | | | |
-| 7 | 1:53 | C’est aussi là, aux Coquetiers, qu’a lieu le seul … | 141 m | | | | |
+| 7 | 1:53 | C’est aussi à cette station qu’a lieu le seul acci… | 141 m | | | | |
 | 8 | 2:14 | → Allée du Trésor-Perdu… | 167 m | | | | |
 | 9 | 2:15 | Tournez à gauche dans l’allée du Trésor-Perdu. Un … | 169 m | Allée du Trésor-Perdu | 165 m | +4 m | ok |
 | 10 | 2:27 | Car la ville pousse tout autour de la voie. Et les… | 184 m | | | | |
@@ -81,5 +83,6 @@ Texte : 1566 mots, 10:48 d’écoute (145 mots/min, estimé). Tracé : 1250 m, 1
 | 31 | 10:21 | Vous voici revenus à l’église. En 1875, un petit t… | 1250 m | Église Notre-Dame-de-Lourdes | 1250 m | 0 m | ok |
 
 Le texte couvre tout le tracé (il peut même déborder à l’arrivée).
+Pauses en marchant (Retour) : 2, soit 474 m et 6:19 de marche sans audio.
 
 Aucun problème : le texte suit l’ordre du trajet, et chaque paragraphe est entendu au bon endroit.
