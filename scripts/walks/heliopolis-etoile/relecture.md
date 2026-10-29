@@ -8,7 +8,7 @@
 
 ### Rue d’Héliopolis
 
-Regardez la plaque de la rue : rue d’Héliopolis. Héliopolis, c’est loin d’ici. C’est en Égypte, tout près du Caire. Et c’est le nom d’une bataille.
+Vous êtes rue d’Héliopolis. Héliopolis, c’est loin d’ici. C’est en Égypte, tout près du Caire. Et c’est le nom d’une bataille.
 
 Bonaparte a quitté l’Égypte, et il a confié son armée au général Kléber. Celui-ci veut ramener ses soldats en France, avec les honneurs. Il négocie, et un accord est signé. Mais les Britanniques ne le respectent pas. Alors Kléber refuse de capituler. Face à lui, l’armée ottomane marche sur Le Caire, dont la population s’est soulevée. Le 20 mars 1800, il l’attaque près d’Héliopolis, et la bat. Puis il rentre au Caire, et réprime l’insurrection.
 
@@ -36,19 +36,17 @@ Sous l’Occupation, ce boulevard a failli changer de nom. Les frères Pereire �
 
 ### Avenue Niel
 
-Au bout de la rue Rennequin, prenez à droite la large avenue Niel, et suivez-la tout droit.
+Au bout de la rue Rennequin, regardez l’immeuble d’angle, sur votre gauche : c’est le numéro 83 de l’avenue Niel. Un immeuble en pierre de taille, construit en 1904 par les frères Perret. L’aîné, Auguste Perret, deviendra l’un des premiers grands spécialistes du béton armé. Et de l’autre côté de l’avenue, au numéro 84, un immeuble de 1910 a reçu un prix au concours de façades de la Ville de Paris.
 
-**[À voir pendant la marche test : dit par les sources, pas encore constaté sur place.]** Au numéro 83, regardez l’immeuble en pierre de taille : il a été construit en 1904 par les frères Perret. L’aîné, Auguste Perret, deviendra l’un des premiers grands spécialistes du béton armé.
+Prenez à droite la large avenue Niel, et suivez-la tout droit.
 
-En face, au numéro 84, un immeuble de 1910 a reçu un prix au concours de façades de la Ville de Paris. Un peu plus loin, au numéro 46, a vécu Mistinguett, la meneuse de revue, chanteuse et actrice. Née à Enghien-les-Bains, elle mourra à Bougival, là même où tournait la machine de Rennequin.
+Un peu plus loin, de l’autre côté de l’avenue, au numéro 46, a vécu Mistinguett, la meneuse de revue, chanteuse et actrice. Née à Enghien-les-Bains, elle mourra à Bougival, là même où tournait la machine de Rennequin.
 
 Le maréchal Niel, lui, est un homme du génie militaire : des sièges et des fortifications. Sorti de l’École polytechnique, il se distingue à la prise de Constantine, en Algérie, puis en Crimée. En 1859, en Italie, il se bat à Magenta, puis à Solférino, et Napoléon III le fait maréchal de France. Retenez ce nom de Magenta : il va revenir. Devenu ministre de la Guerre, Niel veut moderniser l’armée, malgré les oppositions. Il meurt en 1869, sans avoir achevé sa réforme.
 
 On le surnommait « le Poliorcète », d’un mot grec qui veut dire le preneur de villes. C’est lui qui dirige le siège de Sébastopol, en Crimée. C’est lui aussi qui donne aux fantassins français un excellent fusil, le Chassepot. Et bien avant, de 1840 à 1846, il avait dirigé les fortifications de Saint-Denis, au nord de Paris. À sa mort, son char funèbre, tiré par six chevaux, traverse Paris jusqu’aux Invalides.
 
 Cette avenue a longtemps porté un autre nom : l’avenue du Prince-Jérôme, en l’honneur du plus jeune frère de Napoléon Ier. Elle prend le nom du maréchal en 1875. Et elle a mis du temps à se faire : en 1886, il lui manque encore un morceau, de cent soixante-huit mètres, avant l’avenue des Ternes.
-
-Plus haut dans l’avenue, au numéro 98, en 1929, un huissier et un commissaire de police viennent expulser un marchand de cycles. Ils sont accueillis par un millier de commerçants, venus manifester leur solidarité, et leur colère.
 
 Vous croisez la rue Pierre-Demours. Pierre Demours était médecin oculiste, et propriétaire d’une partie des terrains. Au numéro 21 de cette rue jaillissait une source, exploitée au dix-neuvième siècle. Et ce bout de rue est très ancien : il figure déjà sur un plan de 1730.
 
@@ -59,6 +57,8 @@ Ce château des Ternes a eu des habitants illustres. Au seizième siècle, il es
 À la Révolution, le hameau est rattaché à la toute nouvelle commune de Neuilly. Puis, vers 1840, on construit autour de la capitale une enceinte fortifiée, qui coupe Neuilly en deux. Le hameau se retrouve à l’intérieur des fortifications. Et en 1863, Paris l’annexe : il devient le soixante-cinquième quartier de la ville.
 
 C’est aussi aux Ternes, à l’entrée du parc du château, qu’un drame frappe la famille royale. Le 13 juillet 1842, le fils aîné du roi Louis-Philippe, le duc d’Orléans, meurt après un accident de voiture à cheval. En sa mémoire, la paroisse du quartier porte son prénom : Saint-Ferdinand des Ternes. L’entrée du parc donnait sur une route au nom étrange : la route de la Révolte. On raconte que Louis XV l’avait fait restaurer pour contourner Paris, fâché contre les Parisiens. Elle était en si mauvais état que le cortège funèbre de Louis XIV s’y était embourbé.
+
+Revenons à l’avenue. Tout en haut, au numéro 98, en 1929, un huissier et un commissaire de police viennent expulser un marchand de cycles. Ils sont accueillis par un millier de commerçants, venus manifester leur solidarité, et leur colère.
 
 Au numéro 17, le 21 mai 1894, une bombe est déposée devant une porte. Ce jour-là, on vient d’exécuter un anarchiste, Émile Henry. La porte est celle de l’ancien appartement de l’abbé Garnier, qui dirigeait un journal catholique et nationaliste.
 
@@ -80,11 +80,13 @@ La suite est moins glorieuse. En 1870, contre la Prusse, il est battu en Alsace,
 
 Au numéro 22 bis, de l’autre côté de l’avenue, le 8 octobre 1943, un résistant, Cesare Luccarini, lance une grenade dans un restaurant fréquenté par l’occupant. Elle n’explose pas. Il appartient au groupe de résistants que l’on connaîtra sous le nom de l’Affiche rouge.
 
-**[À voir pendant la marche test : dit par les sources, pas encore constaté sur place.]** Au numéro 33, au coin du passage des Acacias, levez les yeux : un ancien hôtel particulier, avec une marquise, et des têtes de caniche et de bouledogue qui sortent de la façade.
+Au numéro 33, au coin du passage des Acacias, un ancien hôtel particulier, avec une marquise au-dessus de la porte. Levez les yeux, et cherchez sur sa façade des têtes de caniche et de bouledogue sculptées.
 
-**[À voir pendant la marche test : dit par les sources, pas encore constaté sur place.]** Juste après, au numéro 29, un immeuble de style néo-mauresque, inspiré de l’Orient, construit en 1902 pour un médecin. Et en face, au 18 bis, un chalet ! Construit en 1897, c’est aujourd’hui une crèche. On raconte qu’un guérisseur, le zouave Jacob, y aurait reçu ses patients.
+Juste après, au numéro 29, une façade étonnante, inspirée de l’Orient : de grosses pierres en relief, des fenêtres en arc, des visages sculptés. On dit ce style néo-mauresque. Elle a été construite en 1902 pour un médecin, Francisco Henríquez de Zubiría, vice-champion olympique de tir à la corde aux Jeux de Paris, en 1900.
 
-**[À voir pendant la marche test : dit par les sources, pas encore constaté sur place.]** Au numéro 19, l’immeuble porte en façade le nom de son architecte, Jacques Hermant, et sa date, 1896. Le marquis de Dion, l’un des pionniers de l’automobile, y a vécu.
+Et en face, au 18 bis, un chalet ! Construit en 1897, c’est aujourd’hui une crèche. On raconte qu’un guérisseur, le zouave Jacob, y aurait reçu ses patients.
+
+Au numéro 19, un immeuble de 1896, dessiné par l’architecte Jacques Hermant. Le marquis de Dion, l’un des pionniers de l’automobile, y a vécu.
 
 Un peu plus bas, de l’autre côté de l’avenue, voyez le coin de la rue Troyon. À l’automne 1935, une jeune chanteuse de dix-neuf ans chante ici, dans la rue. Un homme la remarque : Louis Leplée, qui dirige un cabaret élégant des Champs-Élysées, le Gerny’s. Elle chante surtout les chansons de Fréhel. Il l’engage, et lui trouve un nom de scène : la môme Piaf. Elle s’appelle Édith Gassion. Le monde entier la connaîtra sous le nom d’Édith Piaf.
 
@@ -98,7 +100,7 @@ L’avenue Mac-Mahon est longue de quatre cents mètres, et large de trente-six.
 
 Mettez l’audio sur pause, et profitez de la vue jusqu’au bout de l’avenue. Reprenez l’écoute au coin de la rue de Tilsitt, la rue qui fait le tour de la place.
 
-Ne traversez pas vers la place : tournez à droite dans la rue de Tilsitt. Avec sa jumelle, la rue de Presbourg, elle forme un cercle parfait autour de la place. Son nom rappelle un traité signé par Napoléon en 1807, à Tilsit, en Prusse. Et ses hôtels particuliers ont tous été bâtis sur le même modèle, dessiné par l’architecte Hittorff. Le premier, au numéro 1, l’hôtel de Carcano, renfermait des tableaux de Delacroix et de Corot. C’est aujourd’hui l’ambassade du Qatar.
+Ne traversez pas vers la place : tournez à droite dans la rue de Tilsitt. Avec sa jumelle, la rue de Presbourg, elle forme un cercle parfait autour de la place. Son nom rappelle un traité signé par Napoléon en 1807, à Tilsit, en Prusse. Et ses hôtels particuliers ont tous été bâtis sur le même modèle, dessiné par l’architecte Hittorff. L’un d’eux, au numéro 1, de l’autre côté de la place, l’hôtel de Carcano, renfermait des tableaux de Delacroix et de Corot. C’est aujourd’hui l’ambassade du Qatar.
 
 Tournez encore à droite, dans l’avenue Carnot.
 
@@ -110,7 +112,7 @@ Vous voici devant l’entrée de la station Charles-de-Gaulle–Étoile. Arrête
 
 L’avenue où vous êtes, l’avenue Carnot, est la plus courte des douze avenues de l’Étoile. Au printemps, ses arbres, des paulownias, se couvrent de fleurs violettes. Louis Aragon, dont la mère tenait une pension au numéro 20, l’appelait « l’avenue aux catalpas ». Il se trompait d’arbre.
 
-**[À voir pendant la marche test : dit par les sources, pas encore constaté sur place.]** Au numéro 4, juste ici, a vécu Maurice Ravel, de 1908 à 1917. Il y compose Ma mère l’Oye, et le ballet Daphnis et Chloé. Dans une lettre, il parle de son appartement : « une vue magnifique, un appartement délicieux ». Au numéro 6, une plaque rend hommage à Juan Bautista Alberdi, mort ici : il avait inspiré la constitution de l’Argentine.
+Au numéro 4, juste ici, a vécu Maurice Ravel, de 1908 à 1917. Il y compose Ma mère l’Oye, et le ballet Daphnis et Chloé. Dans une lettre, il parle de son appartement : « une vue magnifique, un appartement délicieux ». Au numéro 6 est mort Juan Bautista Alberdi, qui avait inspiré la constitution de l’Argentine.
 
 Douze avenues partent d’ici, en étoile : d’où le nom de place de l’Étoile. Elles ont été achevées sous le Second Empire, à l’époque du baron Haussmann. Autour de la place, les hôtels particuliers sont tous construits sur le même modèle : on les a appelés les hôtels des Maréchaux. Depuis 1970, après la mort du général de Gaulle, la place porte son nom. Mais tout le monde dit encore : l’Étoile.
 
