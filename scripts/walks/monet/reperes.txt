@@ -1,0 +1,217 @@
+## Aller (1822 m)
+
+position | type | nom | virage en y entrant | identifiant proposé
+0 m | rue | Rue de Milan | tout droit (on la croise ou on y entre sans tourner) | rue-de-milan
+0 m | lieu à 36 m | École Francaise Privée des Hautes Études Commerciales |  | ecole-francaise-privee-des-hautes-etudes-commerciales
+0 m | lieu à 57 m | École élémentaire privée La Trinité |  | ecole-elementaire-privee-la-trinite
+55 m | rue | Rue de Clichy | tout droit (on la croise ou on y entre sans tourner) | rue-de-clichy
+150 m | rue | Rue de Liège | tout droit (on la croise ou on y entre sans tourner) | rue-de-liege
+170 m | rue | Rue Moncey | à droite | rue-moncey
+177 m | lieu à 34 m | New Hotel Opera |  | new-hotel-opera
+280 m | rue | Square Moncey | tout droit (on la croise ou on y entre sans tourner) | square-moncey
+286 m | lieu à 13 m | Euridis Business School - École de commerce Paris |  | euridis-business-school-ecole-de-commerce-paris
+325 m | rue | Rue Blanche | à droite | rue-blanche
+335 m | rue | Rue La Bruyère | à droite | rue-la-bruyere
+420 m | lieu à 21 m | Église évangélique allemande de Paris « Christuskirche » |  | eglise-evangelique-allemande-de-paris-christuskirche
+464 m | lieu à 43 m | Criteo |  | criteo
+494 m | lieu à 31 m | Théâtre de Paris |  | theatre-de-paris
+583 m | lieu à 13 m | École Maternelle |  | ecole-maternelle
+590 m | rue | Rue Jean-Baptiste Pigalle | à droite | rue-jean-baptiste-pigalle
+600 m | rue | Rue de la Tour des Dames | à droite | rue-de-la-tour-des-dames
+600 m | rue | Rue de la Trinité | à droite | rue-de-la-trinite
+620 m | rue | Rue de Cheverus | à droite | rue-de-cheverus
+642 m | lieu à 22 m | École primaire Blanche |  | ecole-primaire-blanche
+675 m | rue | Rue Morlot | tout droit (on la croise ou on y entre sans tourner) | rue-morlot
+680 m | lieu à 17 m | École élémentaire Clichy |  | ecole-elementaire-clichy
+689 m | lieu à 54 m | Église de la Sainte-Trinité |  | eglise-de-la-sainte-trinite
+775 m | rue | Rue d'Athènes | tout droit (on la croise ou on y entre sans tourner) | rue-d-athenes
+800 m | lieu à 36 m | Casino de Paris |  | casino-de-paris
+906 m | lieu à 17 m | Neoma |  | neoma
+980 m | lieu à 19 m | ATN Hôtel |  | atn-hotel
+984 m | lieu à 91 m | ACPR Banque de France |  | acpr-banque-de-france
+999 m | lieu à 17 m | Villathéna |  | villathena
+1015 m | lieu à 46 m | Centre Médical Europe |  | centre-medical-europe
+1025 m | rue | Rue de Londres | tout droit (on la croise ou on y entre sans tourner) | rue-de-londres
+1035 m | rue | Rue d'Amsterdam | tout droit (on la croise ou on y entre sans tourner) | rue-d-amsterdam
+1040 m | rue | Impasse d'Amsterdam | tout droit (on la croise ou on y entre sans tourner) | impasse-d-amsterdam
+1170 m | lieu à 39 m | Cours Hattemer (École secondaire privée) |  | cours-hattemer-ecole-secondaire-privee
+1171 m | lieu à 10 m | École Primaire Privée Hattemer |  | ecole-primaire-privee-hattemer
+1305 m | rue | Place de l’Europe - Simone Veil | à gauche | place-de-l-europe-simone-veil
+1325 m | rue | Rue de Saint-Pétersbourg | à gauche | rue-de-saint-petersbourg
+1350 m | rue | Rue de Constantinople | à gauche | rue-de-constantinople
+1370 m | rue | Rue de Vienne | à gauche | rue-de-vienne
+1370 m | rue | Rue de Madrid | à gauche | rue-de-madrid
+1398 m | lieu à 56 m | École de conduite Paris 8ème |  | ecole-de-conduite-paris-8eme
+1401 m | lieu à 17 m | Édicule Guimard |  | edicule-guimard
+1470 m | rue | Rue de Rome | tout droit (on la croise ou on y entre sans tourner) | rue-de-rome
+1610 m | rue | Rue de Stockholm | tout droit (on la croise ou on y entre sans tourner) | rue-de-stockholm
+1695 m | lieu à 41 m | Lycée général et technologique Racine |  | lycee-general-et-technologique-racine
+1725 m | rue | Parking Saint-Lazare | tout droit (on la croise ou on y entre sans tourner) | parking-saint-lazare
+1785 m | rue | Rue Pasquier | tout droit (on la croise ou on y entre sans tourner) | rue-pasquier
+1795 m | lieu à 49 m | Best Western Premier Opéra Diamond |  | best-western-premier-opera-diamond
+1820 m | rue | Place Gabriel Péri | tout droit (on la croise ou on y entre sans tourner) | place-gabriel-peri
+1822 m | lieu à 20 m | Consigne à vie |  | consigne-a-vie
+
+### Virages (Aller)
+
+position | virage | rue où l'on se trouve juste après
+85 m | à gauche (83°) | Rue de Clichy
+185 m | à droite (87°) | Rue Moncey
+340 m | à droite (85°) | Rue La Bruyère
+605 m | à droite (83°) | Rue de Cheverus
+715 m | à droite (83°) | Rue Morlot
+805 m | à gauche (130°) | Rue d'Athènes
+835 m | légèrement à droite (50°) | Rue d'Athènes
+1330 m | à gauche (82°) | Rue de Constantinople
+1365 m | à gauche (68°) | Rue de Vienne
+1400 m | à gauche (85°) | Rue de Vienne
+1510 m | légèrement à gauche (47°) | Rue de Rome
+
+## Retour (1822 m)
+
+position | type | nom | virage en y entrant | identifiant proposé
+0 m | rue | Rue Pasquier | tout droit (on la croise ou on y entre sans tourner) | rue-pasquier-retour
+0 m | rue | Rue de Rome | tout droit (on la croise ou on y entre sans tourner) | rue-de-rome-retour
+0 m | rue | Place Gabriel Péri | tout droit (on la croise ou on y entre sans tourner) | place-gabriel-peri-retour
+0 m | lieu à 20 m | Consigne à vie |  | consigne-a-vie
+27 m | lieu à 49 m | Best Western Premier Opéra Diamond |  | best-western-premier-opera-diamond
+65 m | rue | Parking Saint-Lazare | tout droit (on la croise ou on y entre sans tourner) | parking-saint-lazare-retour
+127 m | lieu à 41 m | Lycée général et technologique Racine |  | lycee-general-et-technologique-racine
+185 m | rue | Rue de Stockholm | tout droit (on la croise ou on y entre sans tourner) | rue-de-stockholm-retour
+275 m | rue | Rue de Vienne | tout droit (on la croise ou on y entre sans tourner) | rue-de-vienne-retour
+395 m | rue | Place de l’Europe - Simone Veil | tout droit (on la croise ou on y entre sans tourner) | place-de-l-europe-simone-veil-retour
+400 m | rue | Rue de Madrid | à droite | rue-de-madrid-retour
+420 m | rue | Rue de Constantinople | à droite | rue-de-constantinople-retour
+421 m | lieu à 17 m | Édicule Guimard |  | edicule-guimard
+424 m | lieu à 56 m | École de conduite Paris 8ème |  | ecole-de-conduite-paris-8eme
+440 m | rue | Rue de Saint-Pétersbourg | à droite | rue-de-saint-petersbourg-retour
+455 m | rue | Rue de Londres | à droite | rue-de-londres-retour
+465 m | rue | Rue de Liège | à droite | rue-de-liege-retour
+651 m | lieu à 10 m | École Primaire Privée Hattemer |  | ecole-primaire-privee-hattemer
+652 m | lieu à 39 m | Cours Hattemer (École secondaire privée) |  | cours-hattemer-ecole-secondaire-privee
+755 m | rue | Rue d'Amsterdam | tout droit (on la croise ou on y entre sans tourner) | rue-d-amsterdam-retour
+760 m | rue | Impasse d'Amsterdam | tout droit (on la croise ou on y entre sans tourner) | impasse-d-amsterdam-retour
+760 m | rue | Rue d'Athènes | tout droit (on la croise ou on y entre sans tourner) | rue-d-athenes-retour
+807 m | lieu à 46 m | Centre Médical Europe |  | centre-medical-europe
+823 m | lieu à 17 m | Villathéna |  | villathena
+838 m | lieu à 91 m | ACPR Banque de France |  | acpr-banque-de-france
+842 m | lieu à 19 m | ATN Hôtel |  | atn-hotel
+916 m | lieu à 17 m | Neoma |  | neoma
+980 m | rue | Rue de Clichy | tout droit (on la croise ou on y entre sans tourner) | rue-de-clichy-retour
+1022 m | lieu à 36 m | Casino de Paris |  | casino-de-paris
+1100 m | rue | Rue de la Trinité | à gauche | rue-de-la-trinite-retour
+1125 m | rue | Rue Morlot | à gauche | rue-morlot-retour
+1133 m | lieu à 54 m | Église de la Sainte-Trinité |  | eglise-de-la-sainte-trinite
+1142 m | lieu à 17 m | École élémentaire Clichy |  | ecole-elementaire-clichy
+1180 m | rue | Rue de Cheverus | tout droit (on la croise ou on y entre sans tourner) | rue-de-cheverus-retour
+1180 m | lieu à 22 m | École primaire Blanche |  | ecole-primaire-blanche
+1200 m | rue | Rue Blanche | à gauche | rue-blanche-retour
+1210 m | rue | Rue de la Tour des Dames | à gauche | rue-de-la-tour-des-dames-retour
+1210 m | rue | Rue Jean-Baptiste Pigalle | à gauche | rue-jean-baptiste-pigalle-retour
+1239 m | lieu à 13 m | École Maternelle |  | ecole-maternelle
+1328 m | lieu à 31 m | Théâtre de Paris |  | theatre-de-paris
+1358 m | lieu à 43 m | Criteo |  | criteo
+1402 m | lieu à 21 m | Église évangélique allemande de Paris « Christuskirche » |  | eglise-evangelique-allemande-de-paris-christuskirche
+1460 m | rue | Rue La Bruyère | à gauche | rue-la-bruyere-retour
+1470 m | rue | Rue Moncey | à gauche | rue-moncey-retour
+1520 m | rue | Square Moncey | tout droit (on la croise ou on y entre sans tourner) | square-moncey-retour
+1536 m | lieu à 13 m | Euridis Business School - École de commerce Paris |  | euridis-business-school-ecole-de-commerce-paris
+1645 m | lieu à 34 m | New Hotel Opera |  | new-hotel-opera
+1730 m | rue | Rue de Milan | à droite | rue-de-milan-retour
+1822 m | lieu à 36 m | École Francaise Privée des Hautes Études Commerciales |  | ecole-francaise-privee-des-hautes-etudes-commerciales
+1822 m | lieu à 57 m | École élémentaire privée La Trinité |  | ecole-elementaire-privee-la-trinite
+
+### Virages (Retour)
+
+position | virage | rue où l'on se trouve juste après
+310 m | légèrement à droite (50°) | Rue de Vienne
+425 m | à droite (86°) | Rue de Saint-Pétersbourg
+460 m | à droite (64°) | Rue de Liège
+495 m | à droite (86°) | Rue de Liège
+1020 m | à droite (126°) | Rue de Clichy
+1105 m | à gauche (80°) | Rue Morlot
+1215 m | à gauche (82°) | Rue de la Tour des Dames
+1480 m | à gauche (89°) | Rue Moncey
+1640 m | à gauche (90°) | Square Moncey
+1735 m | à droite (84°) | Rue de Milan
+
+## À copier dans walk.mjs (ne garder que les lieux dont parle le texte)
+
+export const anchors = {
+  "rue-de-milan": { label: "Rue de Milan", lat: 48.878906, lng: 2.328501 },
+  "ecole-francaise-privee-des-hautes-etudes-commerciales": { label: "École Francaise Privée des Hautes Études Commerciales", lat: 48.878735, lng: 2.328086 },
+  "ecole-elementaire-privee-la-trinite": { label: "École élémentaire privée La Trinité", lat: 48.879055, lng: 2.327761 },
+  "rue-de-clichy": { label: "Rue de Clichy", lat: 48.878986, lng: 2.329243 },
+  "rue-de-liege": { label: "Rue de Liège", lat: 48.879603, lng: 2.329319 },
+  "rue-moncey": { label: "Rue Moncey", lat: 48.879775, lng: 2.329236 },
+  "new-hotel-opera": { label: "New Hotel Opera", lat: 48.879818, lng: 2.328739 },
+  "square-moncey": { label: "Square Moncey", lat: 48.880054, lng: 2.330499 },
+  "euridis-business-school-ecole-de-commerce-paris": { label: "Euridis Business School - École de commerce Paris", lat: 48.879948, lng: 2.330613 },
+  "rue-blanche": { label: "Rue Blanche", lat: 48.880125, lng: 2.331105 },
+  "rue-la-bruyere": { label: "Rue La Bruyère", lat: 48.880137, lng: 2.331241 },
+  "eglise-evangelique-allemande-de-paris-christuskirche": { label: "Église évangélique allemande de Paris « Christuskirche »", lat: 48.879455, lng: 2.331083 },
+  "criteo": { label: "Criteo", lat: 48.879168, lng: 2.331961 },
+  "theatre-de-paris": { label: "Théâtre de Paris", lat: 48.878736, lng: 2.331098 },
+  "ecole-maternelle": { label: "École Maternelle", lat: 48.878000, lng: 2.331635 },
+  "rue-jean-baptiste-pigalle": { label: "Rue Jean-Baptiste Pigalle", lat: 48.877968, lng: 2.331832 },
+  "rue-de-la-tour-des-dames": { label: "Rue de la Tour des Dames", lat: 48.877880, lng: 2.331860 },
+  "rue-de-la-trinite": { label: "Rue de la Trinité", lat: 48.877880, lng: 2.331860 },
+  "rue-de-cheverus": { label: "Rue de Cheverus", lat: 48.877792, lng: 2.331690 },
+  "ecole-primaire-blanche": { label: "École primaire Blanche", lat: 48.878003, lng: 2.331446 },
+  "rue-morlot": { label: "Rue Morlot", lat: 48.877735, lng: 2.330983 },
+  "ecole-elementaire-clichy": { label: "École élémentaire Clichy", lat: 48.877810, lng: 2.330760 },
+  "eglise-de-la-sainte-trinite": { label: "Église de la Sainte-Trinité", lat: 48.877303, lng: 2.331388 },
+  "rue-d-athenes": { label: "Rue d'Athènes", lat: 48.878076, lng: 2.330217 },
+  "casino-de-paris": { label: "Casino de Paris", lat: 48.878448, lng: 2.330507 },
+  "neoma": { label: "Neoma", lat: 48.877934, lng: 2.328924 },
+  "atn-hotel": { label: "ATN Hôtel", lat: 48.877849, lng: 2.327919 },
+  "acpr-banque-de-france": { label: "ACPR Banque de France", lat: 48.877200, lng: 2.327967 },
+  "villathena": { label: "Villathéna", lat: 48.877852, lng: 2.327664 },
+  "centre-medical-europe": { label: "Centre Médical Europe", lat: 48.878395, lng: 2.327351 },
+  "rue-de-londres": { label: "Rue de Londres", lat: 48.877976, lng: 2.327283 },
+  "rue-d-amsterdam": { label: "Rue d'Amsterdam", lat: 48.877967, lng: 2.327147 },
+  "impasse-d-amsterdam": { label: "Impasse d'Amsterdam", lat: 48.877962, lng: 2.327079 },
+  "cours-hattemer-ecole-secondaire-privee": { label: "Cours Hattemer (École secondaire privée)", lat: 48.878689, lng: 2.325734 },
+  "ecole-primaire-privee-hattemer": { label: "École Primaire Privée Hattemer", lat: 48.878459, lng: 2.325548 },
+  "place-de-l-europe-simone-veil": { label: "Place de l’Europe - Simone Veil", lat: 48.878919, lng: 2.323852 },
+  "rue-de-saint-petersbourg": { label: "Rue de Saint-Pétersbourg", lat: 48.879063, lng: 2.323785 },
+  "rue-de-constantinople": { label: "Rue de Constantinople", lat: 48.879080, lng: 2.323512 },
+  "rue-de-vienne": { label: "Rue de Vienne", lat: 48.879102, lng: 2.323263 },
+  "rue-de-madrid": { label: "Rue de Madrid", lat: 48.879102, lng: 2.323263 },
+  "ecole-de-conduite-paris-8eme": { label: "École de conduite Paris 8ème", lat: 48.879086, lng: 2.322240 },
+  "edicule-guimard": { label: "Édicule Guimard", lat: 48.878874, lng: 2.322777 },
+  "rue-de-rome": { label: "Rue de Rome", lat: 48.878396, lng: 2.322798 },
+  "rue-de-stockholm": { label: "Rue de Stockholm", lat: 48.877290, lng: 2.322913 },
+  "lycee-general-et-technologique-racine": { label: "Lycée général et technologique Racine", lat: 48.876444, lng: 2.322771 },
+  "parking-saint-lazare": { label: "Parking Saint-Lazare", lat: 48.876315, lng: 2.323434 },
+  "rue-pasquier": { label: "Rue Pasquier", lat: 48.875805, lng: 2.323703 },
+  "best-western-premier-opera-diamond": { label: "Best Western Premier Opéra Diamond", lat: 48.875348, lng: 2.323390 },
+  "place-gabriel-peri": { label: "Place Gabriel Péri", lat: 48.875603, lng: 2.323937 },
+  "consigne-a-vie": { label: "Consigne à vie", lat: 48.875571, lng: 2.324227 },
+  "rue-pasquier-retour": { label: "Rue Pasquier", lat: 48.875588, lng: 2.323952 },
+  "rue-de-rome-retour": { label: "Rue de Rome", lat: 48.875588, lng: 2.323952 },
+  "place-gabriel-peri-retour": { label: "Place Gabriel Péri", lat: 48.875588, lng: 2.323952 },
+  "parking-saint-lazare-retour": { label: "Parking Saint-Lazare", lat: 48.876044, lng: 2.323580 },
+  "rue-de-stockholm-retour": { label: "Rue de Stockholm", lat: 48.877061, lng: 2.323034 },
+  "rue-de-vienne-retour": { label: "Rue de Vienne", lat: 48.877824, lng: 2.322626 },
+  "place-de-l-europe-simone-veil-retour": { label: "Place de l’Europe - Simone Veil", lat: 48.878738, lng: 2.323072 },
+  "rue-de-madrid-retour": { label: "Rue de Madrid", lat: 48.878778, lng: 2.323104 },
+  "rue-de-constantinople-retour": { label: "Rue de Constantinople", lat: 48.878922, lng: 2.322996 },
+  "rue-de-saint-petersbourg-retour": { label: "Rue de Saint-Pétersbourg", lat: 48.879016, lng: 2.323172 },
+  "rue-de-londres-retour": { label: "Rue de Londres", lat: 48.879114, lng: 2.323299 },
+  "rue-de-liege-retour": { label: "Rue de Liège", lat: 48.879115, lng: 2.323433 },
+  "rue-d-amsterdam-retour": { label: "Rue d'Amsterdam", lat: 48.877968, lng: 2.326766 },
+  "impasse-d-amsterdam-retour": { label: "Impasse d'Amsterdam", lat: 48.877953, lng: 2.326827 },
+  "rue-d-athenes-retour": { label: "Rue d'Athènes", lat: 48.877953, lng: 2.326827 },
+  "rue-de-clichy-retour": { label: "Rue de Clichy", lat: 48.878146, lng: 2.329772 },
+  "rue-de-la-trinite-retour": { label: "Rue de la Trinité", lat: 48.877631, lng: 2.330476 },
+  "rue-morlot-retour": { label: "Rue Morlot", lat: 48.877622, lng: 2.330752 },
+  "rue-de-cheverus-retour": { label: "Rue de Cheverus", lat: 48.877811, lng: 2.331404 },
+  "rue-blanche-retour": { label: "Rue Blanche", lat: 48.877787, lng: 2.331663 },
+  "rue-de-la-tour-des-dames-retour": { label: "Rue de la Tour des Dames", lat: 48.877812, lng: 2.331794 },
+  "rue-jean-baptiste-pigalle-retour": { label: "Rue Jean-Baptiste Pigalle", lat: 48.877812, lng: 2.331794 },
+  "rue-la-bruyere-retour": { label: "Rue La Bruyère", lat: 48.879958, lng: 2.331361 },
+  "rue-moncey-retour": { label: "Rue Moncey", lat: 48.880047, lng: 2.331354 },
+  "square-moncey-retour": { label: "Square Moncey", lat: 48.880090, lng: 2.330796 },
+  "rue-de-milan-retour": { label: "Rue de Milan", lat: 48.879114, lng: 2.329590 },
+};
