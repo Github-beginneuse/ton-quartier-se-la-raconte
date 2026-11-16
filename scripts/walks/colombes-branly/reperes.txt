@@ -1,0 +1,86 @@
+## Aller (1301 m)
+
+position | type | nom | virage en y entrant | identifiant proposé
+0 m | rue | Rue Branly | tout droit (on la croise ou on y entre sans tourner) | rue-branly
+22 m | lieu à 28 m | Résidence Esterel |  | residence-esterel
+60 m | rue | Rue Pierre Curie | à droite | rue-pierre-curie
+140 m | rue | Rue Édouard Vaillant | tout droit (on la croise ou on y entre sans tourner) | rue-edouard-vaillant
+230 m | rue | Rue Gabriel Péri | à droite | rue-gabriel-peri
+235 m | rue | Rue Lavoisier | à droite | rue-lavoisier
+255 m | lieu à 41 m | Église du Sacré-Cœur |  | eglise-du-sacre-c-ur
+310 m | rue | Avenue Trasbot | tout droit (on la croise ou on y entre sans tourner) | avenue-trasbot
+425 m | rue | Avenue du Plateau | tout droit (on la croise ou on y entre sans tourner) | avenue-du-plateau
+475 m | rue | Rue Moslard | à droite | rue-moslard
+524 m | lieu à 58 m | Groupe Scolaire Henri Martin |  | groupe-scolaire-henri-martin
+726 m | lieu à 60 m | Collège Paparemborde |  | college-paparemborde
+750 m | rue | Rue des Gros Grès | tout droit (on la croise ou on y entre sans tourner) | rue-des-gros-gres
+840 m | rue | Rue de Chatou | tout droit (on la croise ou on y entre sans tourner) | rue-de-chatou
+980 m | rue | Rue de l'Agriculture | tout droit (on la croise ou on y entre sans tourner) | rue-de-l-agriculture
+1025 m | rue | Rue d'Estienne d'Orves | à droite | rue-d-estienne-d-orves
+1100 m | rue | Avenue Joseph Binet | tout droit (on la croise ou on y entre sans tourner) | avenue-joseph-binet
+1128 m | lieu à 42 m | École Maternelle Anne Fanck |  | ecole-maternelle-anne-fanck
+1235 m | rue | Avenue Fernez | tout droit (on la croise ou on y entre sans tourner) | avenue-fernez
+1265 m | rue | Avenue Roncevaux | tout droit (on la croise ou on y entre sans tourner) | avenue-roncevaux
+1290 m | rue | Rue Colbert | tout droit (on la croise ou on y entre sans tourner) | rue-colbert
+
+### Virages (Aller)
+
+position | virage | rue où l'on se trouve juste après
+70 m | à droite (83°) | Rue Pierre Curie
+255 m | à droite (76°) | Rue Lavoisier
+485 m | à droite (85°) | Rue Moslard
+1045 m | à droite (68°) | Rue d'Estienne d'Orves
+
+## Retour (629 m)
+
+position | type | nom | virage en y entrant | identifiant proposé
+0 m | rue | Rue Colbert | tout droit (on la croise ou on y entre sans tourner) | rue-colbert-retour
+0 m | rue | Rue d'Estienne d'Orves | tout droit (on la croise ou on y entre sans tourner) | rue-d-estienne-d-orves-retour
+70 m | rue | Rue Cugnet | tout droit (on la croise ou on y entre sans tourner) | rue-cugnet
+170 m | rue | Rue de l'Agriculture | tout droit (on la croise ou on y entre sans tourner) | rue-de-l-agriculture-retour
+275 m | rue | Rue de Chatou | tout droit (on la croise ou on y entre sans tourner) | rue-de-chatou-retour
+385 m | rue | Rue des Gros Grès | à droite | rue-des-gros-gres-retour
+485 m | rue | Rue Pierre Curie | à gauche | rue-pierre-curie-retour
+545 m | rue | Rue Branly | à droite | rue-branly-retour
+608 m | lieu à 28 m | Résidence Esterel |  | residence-esterel
+
+### Virages (Retour)
+
+position | virage | rue où l'on se trouve juste après
+405 m | à droite (113°) | Rue des Gros Grès
+505 m | à gauche (101°) | Rue Pierre Curie
+555 m | à droite (83°) | Rue Branly
+
+## À copier dans walk.mjs (ne garder que les lieux dont parle le texte)
+
+export const anchors = {
+  "rue-branly": { label: "Rue Branly", lat: 48.915148, lng: 2.236242 },
+  "residence-esterel": { label: "Résidence Esterel", lat: 48.915339, lng: 2.235896 },
+  "rue-pierre-curie": { label: "Rue Pierre Curie", lat: 48.914994, lng: 2.235459 },
+  "rue-edouard-vaillant": { label: "Rue Édouard Vaillant", lat: 48.915527, lng: 2.234976 },
+  "rue-gabriel-peri": { label: "Rue Gabriel Péri", lat: 48.916283, lng: 2.234537 },
+  "rue-lavoisier": { label: "Rue Lavoisier", lat: 48.916325, lng: 2.234513 },
+  "eglise-du-sacre-c-ur": { label: "Église du Sacré-Cœur", lat: 48.916764, lng: 2.234022 },
+  "avenue-trasbot": { label: "Avenue Trasbot", lat: 48.916755, lng: 2.235047 },
+  "avenue-du-plateau": { label: "Avenue du Plateau", lat: 48.917274, lng: 2.236409 },
+  "rue-moslard": { label: "Rue Moslard", lat: 48.917489, lng: 2.237010 },
+  "groupe-scolaire-henri-martin": { label: "Groupe Scolaire Henri Martin", lat: 48.917471, lng: 2.238081 },
+  "college-paparemborde": { label: "Collège Paparemborde", lat: 48.915618, lng: 2.238982 },
+  "rue-des-gros-gres": { label: "Rue des Gros Grès", lat: 48.915300, lng: 2.238236 },
+  "rue-de-chatou": { label: "Rue de Chatou", lat: 48.914522, lng: 2.238571 },
+  "rue-de-l-agriculture": { label: "Rue de l'Agriculture", lat: 48.913314, lng: 2.239114 },
+  "rue-d-estienne-d-orves": { label: "Rue d'Estienne d'Orves", lat: 48.912925, lng: 2.239283 },
+  "avenue-joseph-binet": { label: "Avenue Joseph Binet", lat: 48.912464, lng: 2.238753 },
+  "ecole-maternelle-anne-fanck": { label: "École Maternelle Anne Fanck", lat: 48.912563, lng: 2.238074 },
+  "avenue-fernez": { label: "Avenue Fernez", lat: 48.911646, lng: 2.237389 },
+  "avenue-roncevaux": { label: "Avenue Roncevaux", lat: 48.911477, lng: 2.237069 },
+  "rue-colbert": { label: "Rue Colbert", lat: 48.911337, lng: 2.236801 },
+  "rue-colbert-retour": { label: "Rue Colbert", lat: 48.911277, lng: 2.236688 },
+  "rue-d-estienne-d-orves-retour": { label: "Rue d'Estienne d'Orves", lat: 48.911277, lng: 2.236688 },
+  "rue-cugnet": { label: "Rue Cugnet", lat: 48.911790, lng: 2.236250 },
+  "rue-de-l-agriculture-retour": { label: "Rue de l'Agriculture", lat: 48.912612, lng: 2.235701 },
+  "rue-de-chatou-retour": { label: "Rue de Chatou", lat: 48.913447, lng: 2.235069 },
+  "rue-des-gros-gres-retour": { label: "Rue des Gros Grès", lat: 48.914249, lng: 2.234409 },
+  "rue-pierre-curie-retour": { label: "Rue Pierre Curie", lat: 48.914494, lng: 2.235344 },
+  "rue-branly-retour": { label: "Rue Branly", lat: 48.914854, lng: 2.235360 },
+};
