@@ -1,0 +1,124 @@
+## Aller (681 m)
+
+position | type | nom | virage en y entrant | identifiant proposé
+0 m | rue | Rue George Sand | tout droit (on la croise ou on y entre sans tourner) | rue-george-sand
+20 m | rue | Rue de la Solidarité | tout droit (on la croise ou on y entre sans tourner) | rue-de-la-solidarite
+100 m | rue | Rue de l'Amitié | tout droit (on la croise ou on y entre sans tourner) | rue-de-l-amitie
+185 m | rue | Avenue Général Leclerc | à gauche | avenue-general-leclerc
+186 m | lieu à 42 m | Stations Fluides |  | stations-fluides
+190 m | rue | Avenue Paul Krüger | à gauche | avenue-paul-kruger
+220 m | rue | Boulevard Honoré de Balzac | à gauche | boulevard-honore-de-balzac
+240 m | rue | Rue Poizat | tout droit (on la croise ou on y entre sans tourner) | rue-poizat
+266 m | lieu à 31 m | CFR |  | cfr
+335 m | rue | Rue Guillotte | tout droit (on la croise ou on y entre sans tourner) | rue-guillotte
+421 m | lieu à 31 m | École primaire privé Immaculée Conception |  | ecole-primaire-prive-immaculee-conception
+446 m | lieu à 26 m | École primaire privée Immaculée-Conception |  | ecole-primaire-privee-immaculee-conception
+460 m | rue | Rue Antoine Primat | tout droit (on la croise ou on y entre sans tourner) | rue-antoine-primat
+498 m | lieu à 33 m | Lycée privé Immaculée-Conception |  | lycee-prive-immaculee-conception
+595 m | lieu à 30 m | Église de la Nativité |  | eglise-de-la-nativite
+610 m | rue | Place Jules Grandclément | tout droit (on la croise ou on y entre sans tourner) | place-jules-grandclement
+620 m | rue | Rue Léon Blum | à droite | rue-leon-blum
+668 m | lieu à 35 m | Auto ecole grandclément |  | auto-ecole-grandclement
+675 m | rue | Boulevard Eugène Réguillon | tout droit (on la croise ou on y entre sans tourner) | boulevard-eugene-reguillon
+681 m | lieu à 29 m | Le p'tit Clément |  | le-p-tit-clement
+
+### Virages (Aller)
+
+position | virage | rue où l'on se trouve juste après
+205 m | à gauche (74°) | Boulevard Honoré de Balzac
+640 m | à droite (81°) | Rue Léon Blum
+
+## Retour (1474 m)
+
+position | type | nom | virage en y entrant | identifiant proposé
+0 m | rue | Boulevard Eugène Réguillon | légèrement à gauche | boulevard-eugene-reguillon-retour
+0 m | lieu à 39 m | Auto ecole grandclément |  | auto-ecole-grandclement
+26 m | lieu à 14 m | Le p'tit Clément |  | le-p-tit-clement
+60 m | rue | Rue Léon Blum | tout droit (on la croise ou on y entre sans tourner) | rue-leon-blum-retour
+65 m | lieu à 64 m | Église de la Nativité |  | eglise-de-la-nativite
+65 m | rue | Cours Tolstoï | tout droit (on la croise ou on y entre sans tourner) | cours-tolstoi
+80 m | rue | Rue Docteur Frappaz | tout droit (on la croise ou on y entre sans tourner) | rue-docteur-frappaz
+100 m | rue | Place Jules Grandclément | tout droit (on la croise ou on y entre sans tourner) | place-jules-grandclement-retour
+108 m | lieu à 5 m | Fermata |  | fermata
+110 m | rue | Grandclément | tout droit (on la croise ou on y entre sans tourner) | grandclement
+141 m | lieu à 9 m | Jules Grandclément |  | jules-grandclement
+160 m | rue | Rue du 1er Mars 1943 | tout droit (on la croise ou on y entre sans tourner) | rue-du-1er-mars-1943
+187 m | lieu à 22 m | Villeurbanne Grandclément |  | villeurbanne-grandclement
+275 m | rue | Rue des Peupliers | tout droit (on la croise ou on y entre sans tourner) | rue-des-peupliers
+340 m | rue | Rue Persoz | tout droit (on la croise ou on y entre sans tourner) | rue-persoz
+392 m | lieu à 53 m | Temple Gudo-Ji |  | temple-gudo-ji
+435 m | rue | Petite Rue de la Rize | tout droit (on la croise ou on y entre sans tourner) | petite-rue-de-la-rize
+435 m | rue | Rue Bonneterre | tout droit (on la croise ou on y entre sans tourner) | rue-bonneterre
+500 m | rue | Rue Antonin Perrin | à gauche | rue-antonin-perrin
+505 m | rue | Avenue Auguste Blanqui | à gauche | avenue-auguste-blanqui
+604 m | lieu à 58 m | École Antonin Perrin |  | ecole-antonin-perrin
+609 m | lieu à 37 m | École élémentaire Antonin Perrin |  | ecole-elementaire-antonin-perrin
+675 m | rue | Rue Valentin Haüy | tout droit (on la croise ou on y entre sans tourner) | rue-valentin-hauy
+810 m | rue | Rue Jean Jaurès | tout droit (on la croise ou on y entre sans tourner) | rue-jean-jaures
+1083 m | lieu à 67 m | Villa Balzac |  | villa-balzac
+1180 m | rue | Boulevard Honoré de Balzac | tout droit (on la croise ou on y entre sans tourner) | boulevard-honore-de-balzac-retour
+1210 m | rue | Rue George Sand | à gauche | rue-george-sand-retour
+1231 m | lieu à 39 m | Les Précepteurs |  | les-precepteurs
+1305 m | rue | Rue de la Fraternité | tout droit (on la croise ou on y entre sans tourner) | rue-de-la-fraternite
+1360 m | rue | Rue Eugène Fournière | tout droit (on la croise ou on y entre sans tourner) | rue-eugene-fourniere
+1395 m | rue | Impasse Amblard | tout droit (on la croise ou on y entre sans tourner) | impasse-amblard
+
+### Virages (Retour)
+
+position | virage | rue où l'on se trouve juste après
+20 m | légèrement à gauche (39°) | Boulevard Eugène Réguillon
+520 m | à gauche (108°) | Avenue Auguste Blanqui
+1230 m | à gauche (116°) | Rue George Sand
+
+## À copier dans walk.mjs (ne garder que les lieux dont parle le texte)
+
+export const anchors = {
+  "rue-george-sand": { label: "Rue George Sand", lat: 45.755316, lng: 4.888702 },
+  "rue-de-la-solidarite": { label: "Rue de la Solidarité", lat: 45.755350, lng: 4.888955 },
+  "rue-de-l-amitie": { label: "Rue de l'Amitié", lat: 45.755473, lng: 4.889969 },
+  "avenue-general-leclerc": { label: "Avenue Général Leclerc", lat: 45.755606, lng: 4.891045 },
+  "stations-fluides": { label: "Stations Fluides", lat: 45.755234, lng: 4.891166 },
+  "avenue-paul-kruger": { label: "Avenue Paul Krüger", lat: 45.755614, lng: 4.891108 },
+  "boulevard-honore-de-balzac": { label: "Boulevard Honoré de Balzac", lat: 45.755791, lng: 4.891271 },
+  "rue-poizat": { label: "Rue Poizat", lat: 45.755969, lng: 4.891261 },
+  "cfr": { label: "CFR", lat: 45.756062, lng: 4.890833 },
+  "rue-guillotte": { label: "Rue Guillotte", lat: 45.756761, lng: 4.891138 },
+  "ecole-primaire-prive-immaculee-conception": { label: "École primaire privé Immaculée Conception", lat: 45.757499, lng: 4.890643 },
+  "ecole-primaire-privee-immaculee-conception": { label: "École primaire privée Immaculée-Conception", lat: 45.757726, lng: 4.890675 },
+  "rue-antoine-primat": { label: "Rue Antoine Primat", lat: 45.757875, lng: 4.890991 },
+  "lycee-prive-immaculee-conception": { label: "Lycée privé Immaculée-Conception", lat: 45.758180, lng: 4.890537 },
+  "eglise-de-la-nativite": { label: "Église de la Nativité", lat: 45.759052, lng: 4.890458 },
+  "place-jules-grandclement": { label: "Place Jules Grandclément", lat: 45.759214, lng: 4.890821 },
+  "rue-leon-blum": { label: "Rue Léon Blum", lat: 45.759303, lng: 4.890809 },
+  "auto-ecole-grandclement": { label: "Auto ecole grandclément", lat: 45.759589, lng: 4.891555 },
+  "boulevard-eugene-reguillon": { label: "Boulevard Eugène Réguillon", lat: 45.759586, lng: 4.891081 },
+  "le-p-tit-clement": { label: "Le p'tit Clément", lat: 45.759811, lng: 4.890766 },
+  "boulevard-eugene-reguillon-retour": { label: "Boulevard Eugène Réguillon", lat: 45.759638, lng: 4.891053 },
+  "rue-leon-blum-retour": { label: "Rue Léon Blum", lat: 45.759625, lng: 4.890373 },
+  "cours-tolstoi": { label: "Cours Tolstoï", lat: 45.759616, lng: 4.890310 },
+  "rue-docteur-frappaz": { label: "Rue Docteur Frappaz", lat: 45.759593, lng: 4.890119 },
+  "place-jules-grandclement-retour": { label: "Place Jules Grandclément", lat: 45.759560, lng: 4.889884 },
+  "fermata": { label: "Fermata", lat: 45.759514, lng: 4.889771 },
+  "grandclement": { label: "Grandclément", lat: 45.759561, lng: 4.889758 },
+  "jules-grandclement": { label: "Jules Grandclément", lat: 45.759583, lng: 4.889364 },
+  "rue-du-1er-mars-1943": { label: "Rue du 1er Mars 1943", lat: 45.759726, lng: 4.889159 },
+  "villeurbanne-grandclement": { label: "Villeurbanne Grandclément", lat: 45.759633, lng: 4.888732 },
+  "rue-des-peupliers": { label: "Rue des Peupliers", lat: 45.760046, lng: 4.887765 },
+  "rue-persoz": { label: "Rue Persoz", lat: 45.760292, lng: 4.887021 },
+  "temple-gudo-ji": { label: "Temple Gudo-Ji", lat: 45.760009, lng: 4.886156 },
+  "petite-rue-de-la-rize": { label: "Petite Rue de la Rize", lat: 45.760591, lng: 4.885874 },
+  "rue-bonneterre": { label: "Rue Bonneterre", lat: 45.760591, lng: 4.885874 },
+  "rue-antonin-perrin": { label: "Rue Antonin Perrin", lat: 45.760797, lng: 4.885090 },
+  "avenue-auguste-blanqui": { label: "Avenue Auguste Blanqui", lat: 45.760813, lng: 4.885030 },
+  "ecole-antonin-perrin": { label: "École Antonin Perrin", lat: 45.760061, lng: 4.884174 },
+  "ecole-elementaire-antonin-perrin": { label: "École élémentaire Antonin Perrin", lat: 45.760031, lng: 4.884447 },
+  "rue-valentin-hauy": { label: "Rue Valentin Haüy", lat: 45.759471, lng: 4.885025 },
+  "rue-jean-jaures": { label: "Rue Jean Jaurès", lat: 45.758348, lng: 4.885275 },
+  "villa-balzac": { label: "Villa Balzac", lat: 45.755994, lng: 4.886409 },
+  "boulevard-honore-de-balzac-retour": { label: "Boulevard Honoré de Balzac", lat: 45.755071, lng: 4.885672 },
+  "rue-george-sand-retour": { label: "Rue George Sand", lat: 45.754815, lng: 4.885731 },
+  "les-precepteurs": { label: "Les Précepteurs", lat: 45.754403, lng: 4.886078 },
+  "rue-de-la-fraternite": { label: "Rue de la Fraternité", lat: 45.754961, lng: 4.886598 },
+  "rue-eugene-fourniere": { label: "Rue Eugène Fournière", lat: 45.755120, lng: 4.887268 },
+  "impasse-amblard": { label: "Impasse Amblard", lat: 45.755184, lng: 4.887704 },
+};
