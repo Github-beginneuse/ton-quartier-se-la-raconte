@@ -21,17 +21,14 @@ const track = (slug: string, file: string, durationSeconds: number, sizeMegabyte
   sizeMegabytes,
 });
 
+// Balades dépubliées le 18/11/2026 (statut « draft » en base), MP3 retirés du site pour l'alléger.
+// Les MP3 sont gardés dans C:\DEV\voix-locale\audio\<slug>\. Pour republier : recopier les MP3
+// dans public/audio/<slug>/, remettre ces lignes dans WALK_AUDIO, repasser le statut à « published ».
+//   "daudet-montluc": aller 655 s 5 Mo, sur-place 239 s 1.8 Mo, retour 525 s 4 Mo
+//   "daudet-blandan": aller 824 s 6.6 Mo, sur-place 330 s 2.6 Mo, retour 711 s 5.7 Mo
+//   "heliopolis-etoile": aller 973 s 7.8 Mo, sur-place 170 s 1.4 Mo
+//   monet: aller 1307 s 10.5 Mo, sur-place 155 s 1.2 Mo
 const WALK_AUDIO: Record<string, Partial<Record<AudioPart, AudioTrack>>> = {
-  "daudet-montluc": {
-    aller: track("daudet-montluc", "1-aller", 655, 5),
-    "sur-place": track("daudet-montluc", "2-sur-place", 239, 1.8),
-    retour: track("daudet-montluc", "3-retour", 525, 4),
-  },
-  "daudet-blandan": {
-    aller: track("daudet-blandan", "1-aller", 824, 6.6),
-    "sur-place": track("daudet-blandan", "2-sur-place", 330, 2.6),
-    retour: track("daudet-blandan", "3-retour", 711, 5.7),
-  },
   "grenoble-sainte-claire": {
     aller: track("grenoble-sainte-claire", "1-aller", 884, 7.1),
     "sur-place": track("grenoble-sainte-claire", "2-sur-place", 227, 1.8),
@@ -41,14 +38,6 @@ const WALK_AUDIO: Record<string, Partial<Record<AudioPart, AudioTrack>>> = {
     aller: track("pavillons-sous-bois-la-fourche", "1-aller", 475, 3.8),
     "sur-place": track("pavillons-sous-bois-la-fourche", "2-sur-place", 180, 1.4),
     retour: track("pavillons-sous-bois-la-fourche", "3-retour", 308, 2.5),
-  },
-  "heliopolis-etoile": {
-    aller: track("heliopolis-etoile", "1-aller", 973, 7.8),
-    "sur-place": track("heliopolis-etoile", "2-sur-place", 170, 1.4),
-  },
-  monet: {
-    aller: track("monet", "1-aller", 1307, 10.5),
-    "sur-place": track("monet", "2-sur-place", 155, 1.2),
   },
   "colombes-branly": {
     aller: track("colombes-branly", "1-aller", 1094, 8.7),

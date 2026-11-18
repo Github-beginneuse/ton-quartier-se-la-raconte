@@ -56,19 +56,19 @@ export default function WalkRequestPage() {
           </li>
         </ol>
         <p className="text-muted-foreground mt-4 text-sm">
-          Pour vous faire une idée, essayez une balade déjà prête si vous habitez Lyon ou Grenoble :{" "}
+          Si vous habitez près de Rueil Malmaison ou de Villeurbanne, essayez une balade déjà prête :{" "}
           <Link
-            href="/balades/daudet-montluc"
+            href="/balades/rueil-napo-jo"
             className="cursor-pointer underline underline-offset-4"
           >
-            vers la prison de Montluc
+            vers la maison de Joséphine
           </Link>{" "}
           ou{" "}
           <Link
-            href="/balades/daudet-blandan"
+            href="/balades/villeurbanne-grandclement"
             className="cursor-pointer underline underline-offset-4"
           >
-            vers le parc Blandan
+            vers la place Grandclément
           </Link>
           .
         </p>
