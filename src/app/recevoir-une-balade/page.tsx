@@ -56,19 +56,19 @@ export default function WalkRequestPage() {
           </li>
         </ol>
         <p className="text-muted-foreground mt-4 text-sm">
-          Si vous habitez près de Rueil Malmaison ou de Villeurbanne, essayez une balade déjà prête :{" "}
+          Si vous habitez près de Rueil-Malmaison ou de Villeurbanne, essayez une balade déjà prête :{" "}
           <Link
             href="/balades/rueil-napo-jo"
             className="cursor-pointer underline underline-offset-4"
           >
-            vers la maison de Joséphine
+            autour de la maison de Joséphine de Beauharnais (Rueil-Malmaison)
           </Link>{" "}
           ou{" "}
           <Link
             href="/balades/villeurbanne-grandclement"
             className="cursor-pointer underline underline-offset-4"
           >
-            vers la place Grandclément
+            autour de la place Grandclément (Villeurbanne)
           </Link>
           .
         </p>
