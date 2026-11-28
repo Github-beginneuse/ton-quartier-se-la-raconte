@@ -88,6 +88,8 @@ const PRONONCIATIONS = [
   [/\bDRD\b/g, "dé, erre, dé"],
   [/\bSLSS\b/g, "esse, elle, esse, esse"],
   [/\bRER\b/g, "erre, eu, erre"],
+  // Noms propres mal lus à l'écoute (Beaumarchais, 27/11/2026).
+  [/\bMichel-Ange\b/g, "Mikel-Ange"],
   // Lettres isolées (blason de Rueil, initiales sur une façade) : écrites comme elles se disent.
   [/\b([Uu]n grand|[Uu]n|[Ll]e|du) N\b/g, "$1 enne"],
   [/\bun J et un H\b/g, "un ji et un ache"],
